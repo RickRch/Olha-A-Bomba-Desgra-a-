@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: olha-bomba-desgraca
+    runtime: node
+    plan: free
+    region: ohio
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: NODE_ENV
+        value: production
