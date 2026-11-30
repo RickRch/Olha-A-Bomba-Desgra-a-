@@ -1,0 +1,4735 @@
+{
+ "character": {
+  "id": "sururu",
+  "name": "Dona Sururu",
+  "primaryColor": "#7B3FC4",
+  "personality": "misteriosa, esperta e elegante"
+ },
+ "frame": {
+  "width": 256,
+  "height": 256
+ },
+ "anchor": {
+  "x": 128,
+  "y": 214,
+  "meaning": "ground contact point inside every frame"
+ },
+ "camera": {
+  "projection": "orthographic",
+  "pitchDegrees": 25.8,
+  "pixelsPerUnit": 64,
+  "yawDegrees": {
+   "down": 0.0,
+   "left": -72.0,
+   "up": 180.0,
+   "right": 72.0
+  },
+  "light": "fixed key light from upper left"
+ },
+ "directions": [
+  "down",
+  "left",
+  "up",
+  "right"
+ ],
+ "animations": {
+  "idle": {
+   "file": "spritesheets/sururu_idle.png",
+   "noTuftFile": "spritesheets/no_tuft/sururu_idle_notuft.png",
+   "frameCount": 8,
+   "fps": 8,
+   "loop": true,
+   "rows": {
+    "down": 0,
+    "left": 1,
+    "up": 2,
+    "right": 3
+   },
+   "frames": {
+    "down": [
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        125.6,
+        99.6
+       ],
+       "face": [
+        126.9,
+        152.6
+       ],
+       "leftWrist": [
+        154.7,
+        187.2
+       ],
+       "rightWrist": [
+        101.3,
+        187.2
+       ],
+       "leftFoot": [
+        140.6,
+        209.0
+       ],
+       "rightFoot": [
+        115.4,
+        209.0
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        125.6,
+        97.7
+       ],
+       "face": [
+        126.9,
+        150.8
+       ],
+       "leftWrist": [
+        155.2,
+        185.5
+       ],
+       "rightWrist": [
+        100.8,
+        185.5
+       ],
+       "leftFoot": [
+        140.6,
+        209.0
+       ],
+       "rightFoot": [
+        115.4,
+        209.0
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        127.0,
+        96.8
+       ],
+       "face": [
+        127.5,
+        150.1
+       ],
+       "leftWrist": [
+        155.4,
+        184.8
+       ],
+       "rightWrist": [
+        100.6,
+        184.8
+       ],
+       "leftFoot": [
+        140.6,
+        209.0
+       ],
+       "rightFoot": [
+        115.4,
+        209.0
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        129.1,
+        97.6
+       ],
+       "face": [
+        128.5,
+        150.8
+       ],
+       "leftWrist": [
+        155.2,
+        185.5
+       ],
+       "rightWrist": [
+        100.8,
+        185.5
+       ],
+       "leftFoot": [
+        140.6,
+        209.0
+       ],
+       "rightFoot": [
+        115.4,
+        209.0
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        130.4,
+        99.6
+       ],
+       "face": [
+        129.1,
+        152.6
+       ],
+       "leftWrist": [
+        154.7,
+        187.2
+       ],
+       "rightWrist": [
+        101.3,
+        187.2
+       ],
+       "leftFoot": [
+        140.6,
+        209.0
+       ],
+       "rightFoot": [
+        115.4,
+        209.0
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        130.4,
+        101.6
+       ],
+       "face": [
+        129.1,
+        154.4
+       ],
+       "leftWrist": [
+        154.3,
+        188.9
+       ],
+       "rightWrist": [
+        101.7,
+        188.9
+       ],
+       "leftFoot": [
+        140.6,
+        209.0
+       ],
+       "rightFoot": [
+        115.4,
+        209.0
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.9,
+        102.4
+       ],
+       "face": [
+        128.4,
+        155.1
+       ],
+       "leftWrist": [
+        154.1,
+        189.6
+       ],
+       "rightWrist": [
+        101.9,
+        189.6
+       ],
+       "leftFoot": [
+        140.6,
+        209.0
+       ],
+       "rightFoot": [
+        115.4,
+        209.0
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        127.0,
+        101.6
+       ],
+       "face": [
+        127.5,
+        154.4
+       ],
+       "leftWrist": [
+        154.3,
+        188.9
+       ],
+       "rightWrist": [
+        101.7,
+        188.9
+       ],
+       "leftFoot": [
+        140.6,
+        209.0
+       ],
+       "rightFoot": [
+        115.4,
+        209.0
+       ]
+      }
+     }
+    ],
+    "left": [
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        126.6,
+        98.4
+       ],
+       "face": [
+        89.3,
+        140.0
+       ],
+       "leftWrist": [
+        136.3,
+        198.3
+       ],
+       "rightWrist": [
+        119.7,
+        176.2
+       ],
+       "leftFoot": [
+        127.7,
+        212.9
+       ],
+       "rightFoot": [
+        119.9,
+        202.5
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        126.6,
+        96.5
+       ],
+       "face": [
+        89.4,
+        138.3
+       ],
+       "leftWrist": [
+        136.4,
+        196.8
+       ],
+       "rightWrist": [
+        119.6,
+        174.3
+       ],
+       "leftFoot": [
+        127.7,
+        212.9
+       ],
+       "rightFoot": [
+        119.9,
+        202.5
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        127.1,
+        96.2
+       ],
+       "face": [
+        89.7,
+        137.8
+       ],
+       "leftWrist": [
+        136.5,
+        196.1
+       ],
+       "rightWrist": [
+        119.5,
+        173.5
+       ],
+       "leftFoot": [
+        127.7,
+        212.9
+       ],
+       "rightFoot": [
+        119.9,
+        202.5
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        127.7,
+        97.9
+       ],
+       "face": [
+        89.9,
+        138.9
+       ],
+       "leftWrist": [
+        136.4,
+        196.8
+       ],
+       "rightWrist": [
+        119.6,
+        174.3
+       ],
+       "leftFoot": [
+        127.7,
+        212.9
+       ],
+       "rightFoot": [
+        119.9,
+        202.5
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.1,
+        100.5
+       ],
+       "face": [
+        90.0,
+        141.0
+       ],
+       "leftWrist": [
+        136.3,
+        198.3
+       ],
+       "rightWrist": [
+        119.7,
+        176.2
+       ],
+       "leftFoot": [
+        127.7,
+        212.9
+       ],
+       "rightFoot": [
+        119.9,
+        202.5
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.1,
+        102.4
+       ],
+       "face": [
+        89.9,
+        142.7
+       ],
+       "leftWrist": [
+        136.1,
+        199.7
+       ],
+       "rightWrist": [
+        119.9,
+        178.0
+       ],
+       "leftFoot": [
+        127.7,
+        212.9
+       ],
+       "rightFoot": [
+        119.9,
+        202.5
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        127.7,
+        102.6
+       ],
+       "face": [
+        89.6,
+        143.1
+       ],
+       "leftWrist": [
+        136.1,
+        200.3
+       ],
+       "rightWrist": [
+        119.9,
+        178.8
+       ],
+       "leftFoot": [
+        127.7,
+        212.9
+       ],
+       "rightFoot": [
+        119.9,
+        202.5
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        127.1,
+        100.9
+       ],
+       "face": [
+        89.4,
+        142.0
+       ],
+       "leftWrist": [
+        136.1,
+        199.7
+       ],
+       "rightWrist": [
+        119.9,
+        178.0
+       ],
+       "leftFoot": [
+        127.7,
+        212.9
+       ],
+       "rightFoot": [
+        119.9,
+        202.5
+       ]
+      }
+     }
+    ],
+    "up": [
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        130.4,
+        99.1
+       ],
+       "face": [
+        129.1,
+        117.5
+       ],
+       "leftWrist": [
+        101.3,
+        187.2
+       ],
+       "rightWrist": [
+        154.7,
+        187.2
+       ],
+       "leftFoot": [
+        115.4,
+        205.2
+       ],
+       "rightFoot": [
+        140.6,
+        205.2
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        130.4,
+        97.1
+       ],
+       "face": [
+        129.1,
+        115.9
+       ],
+       "leftWrist": [
+        100.8,
+        185.5
+       ],
+       "rightWrist": [
+        155.2,
+        185.5
+       ],
+       "leftFoot": [
+        115.4,
+        205.2
+       ],
+       "rightFoot": [
+        140.6,
+        205.2
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        129.0,
+        96.3
+       ],
+       "face": [
+        128.5,
+        115.2
+       ],
+       "leftWrist": [
+        100.6,
+        184.8
+       ],
+       "rightWrist": [
+        155.4,
+        184.8
+       ],
+       "leftFoot": [
+        115.4,
+        205.2
+       ],
+       "rightFoot": [
+        140.6,
+        205.2
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        126.9,
+        97.1
+       ],
+       "face": [
+        127.5,
+        115.9
+       ],
+       "leftWrist": [
+        100.8,
+        185.5
+       ],
+       "rightWrist": [
+        155.2,
+        185.5
+       ],
+       "leftFoot": [
+        115.4,
+        205.2
+       ],
+       "rightFoot": [
+        140.6,
+        205.2
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        125.6,
+        99.1
+       ],
+       "face": [
+        126.9,
+        117.5
+       ],
+       "leftWrist": [
+        101.3,
+        187.2
+       ],
+       "rightWrist": [
+        154.7,
+        187.2
+       ],
+       "leftFoot": [
+        115.4,
+        205.2
+       ],
+       "rightFoot": [
+        140.6,
+        205.2
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        125.6,
+        101.0
+       ],
+       "face": [
+        126.9,
+        119.2
+       ],
+       "leftWrist": [
+        101.7,
+        188.9
+       ],
+       "rightWrist": [
+        154.3,
+        188.9
+       ],
+       "leftFoot": [
+        115.4,
+        205.2
+       ],
+       "rightFoot": [
+        140.6,
+        205.2
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        127.1,
+        101.8
+       ],
+       "face": [
+        127.6,
+        119.9
+       ],
+       "leftWrist": [
+        101.9,
+        189.6
+       ],
+       "rightWrist": [
+        154.1,
+        189.6
+       ],
+       "leftFoot": [
+        115.4,
+        205.2
+       ],
+       "rightFoot": [
+        140.6,
+        205.2
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        129.0,
+        101.0
+       ],
+       "face": [
+        128.5,
+        119.2
+       ],
+       "leftWrist": [
+        101.7,
+        188.9
+       ],
+       "rightWrist": [
+        154.3,
+        188.9
+       ],
+       "leftFoot": [
+        115.4,
+        205.2
+       ],
+       "rightFoot": [
+        140.6,
+        205.2
+       ]
+      }
+     }
+    ],
+    "right": [
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        127.9,
+        100.5
+       ],
+       "face": [
+        166.0,
+        141.0
+       ],
+       "leftWrist": [
+        136.3,
+        176.2
+       ],
+       "rightWrist": [
+        119.7,
+        198.3
+       ],
+       "leftFoot": [
+        136.1,
+        202.5
+       ],
+       "rightFoot": [
+        128.3,
+        212.9
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        127.9,
+        98.5
+       ],
+       "face": [
+        165.9,
+        139.2
+       ],
+       "leftWrist": [
+        136.4,
+        174.3
+       ],
+       "rightWrist": [
+        119.6,
+        196.8
+       ],
+       "leftFoot": [
+        136.1,
+        202.5
+       ],
+       "rightFoot": [
+        128.3,
+        212.9
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.3,
+        97.0
+       ],
+       "face": [
+        166.0,
+        138.2
+       ],
+       "leftWrist": [
+        136.5,
+        173.5
+       ],
+       "rightWrist": [
+        119.5,
+        196.1
+       ],
+       "leftFoot": [
+        136.1,
+        202.5
+       ],
+       "rightFoot": [
+        128.3,
+        212.9
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.9,
+        97.0
+       ],
+       "face": [
+        166.4,
+        138.5
+       ],
+       "leftWrist": [
+        136.4,
+        174.3
+       ],
+       "rightWrist": [
+        119.6,
+        196.8
+       ],
+       "leftFoot": [
+        136.1,
+        202.5
+       ],
+       "rightFoot": [
+        128.3,
+        212.9
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        129.4,
+        98.4
+       ],
+       "face": [
+        166.7,
+        140.0
+       ],
+       "leftWrist": [
+        136.3,
+        176.2
+       ],
+       "rightWrist": [
+        119.7,
+        198.3
+       ],
+       "leftFoot": [
+        136.1,
+        202.5
+       ],
+       "rightFoot": [
+        128.3,
+        212.9
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        129.3,
+        100.4
+       ],
+       "face": [
+        166.8,
+        141.8
+       ],
+       "leftWrist": [
+        136.1,
+        178.0
+       ],
+       "rightWrist": [
+        119.9,
+        199.7
+       ],
+       "leftFoot": [
+        136.1,
+        202.5
+       ],
+       "rightFoot": [
+        128.3,
+        212.9
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.9,
+        101.8
+       ],
+       "face": [
+        166.7,
+        142.7
+       ],
+       "leftWrist": [
+        136.1,
+        178.8
+       ],
+       "rightWrist": [
+        119.9,
+        200.3
+       ],
+       "leftFoot": [
+        136.1,
+        202.5
+       ],
+       "rightFoot": [
+        128.3,
+        212.9
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.3,
+        101.8
+       ],
+       "face": [
+        166.3,
+        142.4
+       ],
+       "leftWrist": [
+        136.1,
+        178.0
+       ],
+       "rightWrist": [
+        119.9,
+        199.7
+       ],
+       "leftFoot": [
+        136.1,
+        202.5
+       ],
+       "rightFoot": [
+        128.3,
+        212.9
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "walk": {
+   "file": "spritesheets/sururu_walk.png",
+   "noTuftFile": "spritesheets/no_tuft/sururu_walk_notuft.png",
+   "frameCount": 8,
+   "fps": 12,
+   "loop": true,
+   "rows": {
+    "down": 0,
+    "left": 1,
+    "up": 2,
+    "right": 3
+   },
+   "frames": {
+    "down": [
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.0,
+        96.5
+       ],
+       "face": [
+        128.0,
+        150.2
+       ],
+       "leftWrist": [
+        154.2,
+        184.4
+       ],
+       "rightWrist": [
+        101.8,
+        184.4
+       ],
+       "leftFoot": [
+        140.6,
+        200.4
+       ],
+       "rightFoot": [
+        115.4,
+        209.0
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        127.5,
+        99.5
+       ],
+       "face": [
+        127.3,
+        152.8
+       ],
+       "leftWrist": [
+        153.9,
+        186.9
+       ],
+       "rightWrist": [
+        102.6,
+        183.0
+       ],
+       "leftFoot": [
+        140.3,
+        206.2
+       ],
+       "rightFoot": [
+        115.4,
+        204.7
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        127.3,
+        103.6
+       ],
+       "face": [
+        127.0,
+        156.5
+       ],
+       "leftWrist": [
+        153.4,
+        189.4
+       ],
+       "rightWrist": [
+        103.1,
+        184.1
+       ],
+       "leftFoot": [
+        140.6,
+        215.1
+       ],
+       "rightFoot": [
+        115.4,
+        202.9
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        127.5,
+        99.5
+       ],
+       "face": [
+        127.3,
+        152.8
+       ],
+       "leftWrist": [
+        153.9,
+        186.9
+       ],
+       "rightWrist": [
+        102.6,
+        183.0
+       ],
+       "leftFoot": [
+        140.6,
+        213.3
+       ],
+       "rightFoot": [
+        115.1,
+        199.8
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.0,
+        96.5
+       ],
+       "face": [
+        128.0,
+        150.2
+       ],
+       "leftWrist": [
+        154.2,
+        184.4
+       ],
+       "rightWrist": [
+        101.8,
+        184.4
+       ],
+       "leftFoot": [
+        140.6,
+        209.0
+       ],
+       "rightFoot": [
+        115.4,
+        200.4
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.5,
+        99.5
+       ],
+       "face": [
+        128.7,
+        152.8
+       ],
+       "leftWrist": [
+        153.4,
+        183.0
+       ],
+       "rightWrist": [
+        102.1,
+        186.9
+       ],
+       "leftFoot": [
+        140.6,
+        204.7
+       ],
+       "rightFoot": [
+        115.7,
+        206.2
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.7,
+        103.6
+       ],
+       "face": [
+        129.0,
+        156.5
+       ],
+       "leftWrist": [
+        152.9,
+        184.1
+       ],
+       "rightWrist": [
+        102.6,
+        189.4
+       ],
+       "leftFoot": [
+        140.6,
+        202.9
+       ],
+       "rightFoot": [
+        115.4,
+        215.1
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.5,
+        99.5
+       ],
+       "face": [
+        128.7,
+        152.8
+       ],
+       "leftWrist": [
+        153.4,
+        183.0
+       ],
+       "rightWrist": [
+        102.1,
+        186.9
+       ],
+       "leftFoot": [
+        140.9,
+        199.8
+       ],
+       "rightFoot": [
+        115.4,
+        213.3
+       ]
+      }
+     }
+    ],
+    "left": [
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        125.2,
+        95.6
+       ],
+       "face": [
+        88.3,
+        137.6
+       ],
+       "leftWrist": [
+        135.9,
+        195.2
+       ],
+       "rightWrist": [
+        119.7,
+        173.5
+       ],
+       "leftFoot": [
+        127.7,
+        204.3
+       ],
+       "rightFoot": [
+        119.9,
+        202.5
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        125.1,
+        98.4
+       ],
+       "face": [
+        87.8,
+        139.8
+       ],
+       "leftWrist": [
+        129.2,
+        195.5
+       ],
+       "rightWrist": [
+        126.6,
+        174.5
+       ],
+       "leftFoot": [
+        119.6,
+        207.5
+       ],
+       "rightFoot": [
+        129.3,
+        201.1
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        125.1,
+        102.5
+       ],
+       "face": [
+        87.5,
+        143.4
+       ],
+       "leftWrist": [
+        126.6,
+        197.0
+       ],
+       "rightWrist": [
+        129.1,
+        176.6
+       ],
+       "leftFoot": [
+        114.3,
+        214.8
+       ],
+       "rightFoot": [
+        133.3,
+        200.6
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        125.1,
+        98.4
+       ],
+       "face": [
+        87.8,
+        139.8
+       ],
+       "leftWrist": [
+        129.2,
+        195.5
+       ],
+       "rightWrist": [
+        126.6,
+        174.5
+       ],
+       "leftFoot": [
+        118.2,
+        214.2
+       ],
+       "rightFoot": [
+        127.9,
+        195.7
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        125.2,
+        95.6
+       ],
+       "face": [
+        88.3,
+        137.6
+       ],
+       "leftWrist": [
+        135.9,
+        195.2
+       ],
+       "rightWrist": [
+        119.7,
+        173.5
+       ],
+       "leftFoot": [
+        127.7,
+        212.9
+       ],
+       "rightFoot": [
+        119.9,
+        193.8
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        125.4,
+        98.8
+       ],
+       "face": [
+        88.3,
+        140.4
+       ],
+       "leftWrist": [
+        142.3,
+        195.5
+       ],
+       "rightWrist": [
+        113.2,
+        174.1
+       ],
+       "leftFoot": [
+        137.1,
+        211.6
+       ],
+       "rightFoot": [
+        112.0,
+        197.3
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        125.5,
+        103.0
+       ],
+       "face": [
+        88.1,
+        144.2
+       ],
+       "leftWrist": [
+        144.5,
+        197.1
+       ],
+       "rightWrist": [
+        110.9,
+        176.0
+       ],
+       "leftFoot": [
+        141.1,
+        211.0
+       ],
+       "rightFoot": [
+        106.5,
+        204.4
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        125.4,
+        98.8
+       ],
+       "face": [
+        88.3,
+        140.4
+       ],
+       "leftWrist": [
+        142.3,
+        195.5
+       ],
+       "rightWrist": [
+        113.2,
+        174.1
+       ],
+       "leftFoot": [
+        135.8,
+        206.4
+       ],
+       "rightFoot": [
+        110.4,
+        203.8
+       ]
+      }
+     }
+    ],
+    "up": [
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.0,
+        94.0
+       ],
+       "face": [
+        128.0,
+        113.8
+       ],
+       "leftWrist": [
+        101.8,
+        184.3
+       ],
+       "rightWrist": [
+        154.2,
+        184.3
+       ],
+       "leftFoot": [
+        115.4,
+        196.5
+       ],
+       "rightFoot": [
+        140.6,
+        205.2
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.5,
+        96.9
+       ],
+       "face": [
+        128.7,
+        116.2
+       ],
+       "leftWrist": [
+        102.1,
+        180.7
+       ],
+       "rightWrist": [
+        153.4,
+        188.9
+       ],
+       "leftFoot": [
+        115.7,
+        195.1
+       ],
+       "rightFoot": [
+        140.6,
+        209.5
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.7,
+        101.1
+       ],
+       "face": [
+        129.0,
+        119.8
+       ],
+       "leftWrist": [
+        102.6,
+        180.9
+       ],
+       "rightWrist": [
+        152.9,
+        192.1
+       ],
+       "leftFoot": [
+        115.4,
+        199.0
+       ],
+       "rightFoot": [
+        140.6,
+        211.3
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.5,
+        96.9
+       ],
+       "face": [
+        128.7,
+        116.2
+       ],
+       "leftWrist": [
+        102.1,
+        180.7
+       ],
+       "rightWrist": [
+        153.4,
+        188.9
+       ],
+       "leftFoot": [
+        115.4,
+        200.8
+       ],
+       "rightFoot": [
+        140.9,
+        203.3
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.0,
+        94.0
+       ],
+       "face": [
+        128.0,
+        113.8
+       ],
+       "leftWrist": [
+        101.8,
+        184.3
+       ],
+       "rightWrist": [
+        154.2,
+        184.3
+       ],
+       "leftFoot": [
+        115.4,
+        205.2
+       ],
+       "rightFoot": [
+        140.6,
+        196.5
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        127.5,
+        96.9
+       ],
+       "face": [
+        127.3,
+        116.2
+       ],
+       "leftWrist": [
+        102.6,
+        188.9
+       ],
+       "rightWrist": [
+        153.9,
+        180.7
+       ],
+       "leftFoot": [
+        115.4,
+        209.5
+       ],
+       "rightFoot": [
+        140.3,
+        195.1
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        127.3,
+        101.1
+       ],
+       "face": [
+        127.0,
+        119.8
+       ],
+       "leftWrist": [
+        103.1,
+        192.1
+       ],
+       "rightWrist": [
+        153.4,
+        180.9
+       ],
+       "leftFoot": [
+        115.4,
+        211.3
+       ],
+       "rightFoot": [
+        140.6,
+        199.0
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        127.5,
+        96.9
+       ],
+       "face": [
+        127.3,
+        116.2
+       ],
+       "leftWrist": [
+        102.6,
+        188.9
+       ],
+       "rightWrist": [
+        153.9,
+        180.7
+       ],
+       "leftFoot": [
+        115.1,
+        203.3
+       ],
+       "rightFoot": [
+        140.6,
+        200.8
+       ]
+      }
+     }
+    ],
+    "right": [
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        130.8,
+        95.6
+       ],
+       "face": [
+        167.7,
+        137.6
+       ],
+       "leftWrist": [
+        136.3,
+        173.5
+       ],
+       "rightWrist": [
+        120.1,
+        195.2
+       ],
+       "leftFoot": [
+        136.1,
+        193.8
+       ],
+       "rightFoot": [
+        128.3,
+        212.9
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        130.6,
+        98.8
+       ],
+       "face": [
+        167.7,
+        140.4
+       ],
+       "leftWrist": [
+        142.8,
+        174.1
+       ],
+       "rightWrist": [
+        113.7,
+        195.5
+       ],
+       "leftFoot": [
+        144.0,
+        197.3
+       ],
+       "rightFoot": [
+        118.9,
+        211.6
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        130.5,
+        103.0
+       ],
+       "face": [
+        167.9,
+        144.2
+       ],
+       "leftWrist": [
+        145.1,
+        176.0
+       ],
+       "rightWrist": [
+        111.5,
+        197.1
+       ],
+       "leftFoot": [
+        149.5,
+        204.4
+       ],
+       "rightFoot": [
+        114.9,
+        211.0
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        130.6,
+        98.8
+       ],
+       "face": [
+        167.7,
+        140.4
+       ],
+       "leftWrist": [
+        142.8,
+        174.1
+       ],
+       "rightWrist": [
+        113.7,
+        195.5
+       ],
+       "leftFoot": [
+        145.6,
+        203.8
+       ],
+       "rightFoot": [
+        120.2,
+        206.4
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        130.8,
+        95.6
+       ],
+       "face": [
+        167.7,
+        137.6
+       ],
+       "leftWrist": [
+        136.3,
+        173.5
+       ],
+       "rightWrist": [
+        120.1,
+        195.2
+       ],
+       "leftFoot": [
+        136.1,
+        202.5
+       ],
+       "rightFoot": [
+        128.3,
+        204.3
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        130.9,
+        98.4
+       ],
+       "face": [
+        168.2,
+        139.8
+       ],
+       "leftWrist": [
+        129.4,
+        174.5
+       ],
+       "rightWrist": [
+        126.8,
+        195.5
+       ],
+       "leftFoot": [
+        126.7,
+        201.1
+       ],
+       "rightFoot": [
+        136.4,
+        207.5
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        130.9,
+        102.5
+       ],
+       "face": [
+        168.5,
+        143.4
+       ],
+       "leftWrist": [
+        126.9,
+        176.6
+       ],
+       "rightWrist": [
+        129.4,
+        197.0
+       ],
+       "leftFoot": [
+        122.7,
+        200.6
+       ],
+       "rightFoot": [
+        141.7,
+        214.8
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        130.9,
+        98.4
+       ],
+       "face": [
+        168.2,
+        139.8
+       ],
+       "leftWrist": [
+        129.4,
+        174.5
+       ],
+       "rightWrist": [
+        126.8,
+        195.5
+       ],
+       "leftFoot": [
+        128.1,
+        195.7
+       ],
+       "rightFoot": [
+        137.8,
+        214.2
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "run": {
+   "file": "spritesheets/sururu_run.png",
+   "noTuftFile": "spritesheets/no_tuft/sururu_run_notuft.png",
+   "frameCount": 8,
+   "fps": 16,
+   "loop": true,
+   "rows": {
+    "down": 0,
+    "left": 1,
+    "up": 2,
+    "right": 3
+   },
+   "frames": {
+    "down": [
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.945,
+       "alpha": 0.93
+      },
+      "anchors": {
+       "headTop": [
+        128.0,
+        91.9
+       ],
+       "face": [
+        128.0,
+        145.7
+       ],
+       "leftWrist": [
+        155.6,
+        178.1
+       ],
+       "rightWrist": [
+        100.4,
+        178.1
+       ],
+       "leftFoot": [
+        139.6,
+        181.4
+       ],
+       "rightFoot": [
+        116.4,
+        198.6
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.961,
+       "alpha": 0.951
+      },
+      "anchors": {
+       "headTop": [
+        127.8,
+        98.2
+       ],
+       "face": [
+        127.6,
+        151.3
+       ],
+       "leftWrist": [
+        153.4,
+        184.5
+       ],
+       "rightWrist": [
+        102.7,
+        173.5
+       ],
+       "leftFoot": [
+        139.1,
+        194.6
+       ],
+       "rightFoot": [
+        116.4,
+        195.0
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        127.7,
+        108.1
+       ],
+       "face": [
+        127.5,
+        160.7
+       ],
+       "leftWrist": [
+        151.2,
+        190.9
+       ],
+       "rightWrist": [
+        104.6,
+        177.1
+       ],
+       "leftFoot": [
+        139.6,
+        218.5
+       ],
+       "rightFoot": [
+        116.4,
+        199.6
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.961,
+       "alpha": 0.951
+      },
+      "anchors": {
+       "headTop": [
+        127.8,
+        98.2
+       ],
+       "face": [
+        127.6,
+        151.3
+       ],
+       "leftWrist": [
+        153.4,
+        184.5
+       ],
+       "rightWrist": [
+        102.7,
+        173.5
+       ],
+       "leftFoot": [
+        139.6,
+        208.4
+       ],
+       "rightFoot": [
+        115.7,
+        186.3
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.945,
+       "alpha": 0.93
+      },
+      "anchors": {
+       "headTop": [
+        128.0,
+        91.9
+       ],
+       "face": [
+        128.0,
+        145.7
+       ],
+       "leftWrist": [
+        155.6,
+        178.1
+       ],
+       "rightWrist": [
+        100.4,
+        178.1
+       ],
+       "leftFoot": [
+        139.6,
+        198.6
+       ],
+       "rightFoot": [
+        116.4,
+        181.4
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.961,
+       "alpha": 0.951
+      },
+      "anchors": {
+       "headTop": [
+        128.2,
+        98.2
+       ],
+       "face": [
+        128.4,
+        151.3
+       ],
+       "leftWrist": [
+        153.3,
+        173.5
+       ],
+       "rightWrist": [
+        102.6,
+        184.5
+       ],
+       "leftFoot": [
+        139.6,
+        195.0
+       ],
+       "rightFoot": [
+        116.9,
+        194.6
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.3,
+        108.1
+       ],
+       "face": [
+        128.5,
+        160.7
+       ],
+       "leftWrist": [
+        151.4,
+        177.1
+       ],
+       "rightWrist": [
+        104.8,
+        190.9
+       ],
+       "leftFoot": [
+        139.6,
+        199.6
+       ],
+       "rightFoot": [
+        116.4,
+        218.5
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.961,
+       "alpha": 0.951
+      },
+      "anchors": {
+       "headTop": [
+        128.2,
+        98.2
+       ],
+       "face": [
+        128.4,
+        151.3
+       ],
+       "leftWrist": [
+        153.3,
+        173.5
+       ],
+       "rightWrist": [
+        102.6,
+        184.5
+       ],
+       "leftFoot": [
+        140.3,
+        186.3
+       ],
+       "rightFoot": [
+        116.4,
+        208.4
+       ]
+      }
+     }
+    ],
+    "left": [
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.945,
+       "alpha": 0.93
+      },
+      "anchors": {
+       "headTop": [
+        121.8,
+        89.9
+       ],
+       "face": [
+        84.9,
+        132.1
+       ],
+       "leftWrist": [
+        135.8,
+        189.3
+       ],
+       "rightWrist": [
+        118.7,
+        166.4
+       ],
+       "leftFoot": [
+        127.4,
+        184.8
+       ],
+       "rightFoot": [
+        120.2,
+        192.5
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.961,
+       "alpha": 0.951
+      },
+      "anchors": {
+       "headTop": [
+        121.9,
+        96.2
+       ],
+       "face": [
+        84.5,
+        137.5
+       ],
+       "leftWrist": [
+        123.9,
+        191.2
+       ],
+       "rightWrist": [
+        129.8,
+        166.1
+       ],
+       "leftFoot": [
+        115.2,
+        194.1
+       ],
+       "rightFoot": [
+        134.8,
+        193.5
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        122.1,
+        106.2
+       ],
+       "face": [
+        84.2,
+        146.7
+       ],
+       "leftWrist": [
+        120.2,
+        195.8
+       ],
+       "rightWrist": [
+        132.8,
+        171.2
+       ],
+       "leftFoot": [
+        106.7,
+        215.4
+       ],
+       "rightFoot": [
+        140.9,
+        199.9
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.961,
+       "alpha": 0.951
+      },
+      "anchors": {
+       "headTop": [
+        121.9,
+        96.2
+       ],
+       "face": [
+        84.5,
+        137.5
+       ],
+       "leftWrist": [
+        123.9,
+        191.2
+       ],
+       "rightWrist": [
+        129.8,
+        166.1
+       ],
+       "leftFoot": [
+        112.7,
+        207.2
+       ],
+       "rightFoot": [
+        131.3,
+        183.5
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.945,
+       "alpha": 0.93
+      },
+      "anchors": {
+       "headTop": [
+        121.8,
+        89.9
+       ],
+       "face": [
+        84.9,
+        132.1
+       ],
+       "leftWrist": [
+        135.8,
+        189.3
+       ],
+       "rightWrist": [
+        118.7,
+        166.4
+       ],
+       "leftFoot": [
+        127.4,
+        202.1
+       ],
+       "rightFoot": [
+        120.2,
+        175.2
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.961,
+       "alpha": 0.951
+      },
+      "anchors": {
+       "headTop": [
+        122.1,
+        96.4
+       ],
+       "face": [
+        84.8,
+        137.8
+       ],
+       "leftWrist": [
+        145.4,
+        187.0
+       ],
+       "rightWrist": [
+        108.3,
+        170.3
+       ],
+       "leftFoot": [
+        142.0,
+        203.1
+       ],
+       "rightFoot": [
+        108.3,
+        184.8
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        122.3,
+        106.4
+       ],
+       "face": [
+        84.5,
+        147.1
+       ],
+       "leftWrist": [
+        147.3,
+        190.6
+       ],
+       "rightWrist": [
+        105.8,
+        176.5
+       ],
+       "leftFoot": [
+        148.1,
+        209.6
+       ],
+       "rightFoot": [
+        99.5,
+        205.8
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.961,
+       "alpha": 0.951
+      },
+      "anchors": {
+       "headTop": [
+        122.1,
+        96.4
+       ],
+       "face": [
+        84.8,
+        137.8
+       ],
+       "leftWrist": [
+        145.4,
+        187.0
+       ],
+       "rightWrist": [
+        108.3,
+        170.3
+       ],
+       "leftFoot": [
+        138.9,
+        193.7
+       ],
+       "rightFoot": [
+        105.5,
+        197.6
+       ]
+      }
+     }
+    ],
+    "up": [
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.945,
+       "alpha": 0.93
+      },
+      "anchors": {
+       "headTop": [
+        128.0,
+        86.2
+       ],
+       "face": [
+        128.0,
+        106.3
+       ],
+       "leftWrist": [
+        100.4,
+        177.4
+       ],
+       "rightWrist": [
+        155.6,
+        177.4
+       ],
+       "leftFoot": [
+        116.4,
+        177.5
+       ],
+       "rightFoot": [
+        139.6,
+        194.8
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.961,
+       "alpha": 0.951
+      },
+      "anchors": {
+       "headTop": [
+        128.2,
+        92.7
+       ],
+       "face": [
+        128.4,
+        111.7
+       ],
+       "leftWrist": [
+        102.6,
+        173.6
+       ],
+       "rightWrist": [
+        153.3,
+        182.3
+       ],
+       "leftFoot": [
+        116.9,
+        179.7
+       ],
+       "rightFoot": [
+        139.6,
+        204.5
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.3,
+        102.9
+       ],
+       "face": [
+        128.5,
+        120.8
+       ],
+       "leftWrist": [
+        104.8,
+        177.2
+       ],
+       "rightWrist": [
+        151.4,
+        188.1
+       ],
+       "leftFoot": [
+        116.4,
+        195.7
+       ],
+       "rightFoot": [
+        139.6,
+        214.6
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.961,
+       "alpha": 0.951
+      },
+      "anchors": {
+       "headTop": [
+        128.2,
+        92.7
+       ],
+       "face": [
+        128.4,
+        111.7
+       ],
+       "leftWrist": [
+        102.6,
+        173.6
+       ],
+       "rightWrist": [
+        153.3,
+        182.3
+       ],
+       "leftFoot": [
+        116.4,
+        191.1
+       ],
+       "rightFoot": [
+        140.3,
+        192.9
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.945,
+       "alpha": 0.93
+      },
+      "anchors": {
+       "headTop": [
+        128.0,
+        86.2
+       ],
+       "face": [
+        128.0,
+        106.3
+       ],
+       "leftWrist": [
+        100.4,
+        177.4
+       ],
+       "rightWrist": [
+        155.6,
+        177.4
+       ],
+       "leftFoot": [
+        116.4,
+        194.8
+       ],
+       "rightFoot": [
+        139.6,
+        177.5
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.961,
+       "alpha": 0.951
+      },
+      "anchors": {
+       "headTop": [
+        127.8,
+        92.7
+       ],
+       "face": [
+        127.6,
+        111.7
+       ],
+       "leftWrist": [
+        102.7,
+        182.3
+       ],
+       "rightWrist": [
+        153.4,
+        173.6
+       ],
+       "leftFoot": [
+        116.4,
+        204.5
+       ],
+       "rightFoot": [
+        139.1,
+        179.7
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        127.7,
+        102.9
+       ],
+       "face": [
+        127.5,
+        120.8
+       ],
+       "leftWrist": [
+        104.6,
+        188.1
+       ],
+       "rightWrist": [
+        151.2,
+        177.2
+       ],
+       "leftFoot": [
+        116.4,
+        214.6
+       ],
+       "rightFoot": [
+        139.6,
+        195.7
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.961,
+       "alpha": 0.951
+      },
+      "anchors": {
+       "headTop": [
+        127.8,
+        92.7
+       ],
+       "face": [
+        127.6,
+        111.7
+       ],
+       "leftWrist": [
+        102.7,
+        182.3
+       ],
+       "rightWrist": [
+        153.4,
+        173.6
+       ],
+       "leftFoot": [
+        115.7,
+        192.9
+       ],
+       "rightFoot": [
+        139.6,
+        191.1
+       ]
+      }
+     }
+    ],
+    "right": [
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.945,
+       "alpha": 0.93
+      },
+      "anchors": {
+       "headTop": [
+        134.2,
+        89.9
+       ],
+       "face": [
+        171.1,
+        132.1
+       ],
+       "leftWrist": [
+        137.3,
+        166.4
+       ],
+       "rightWrist": [
+        120.2,
+        189.3
+       ],
+       "leftFoot": [
+        135.8,
+        175.2
+       ],
+       "rightFoot": [
+        128.6,
+        202.1
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.961,
+       "alpha": 0.951
+      },
+      "anchors": {
+       "headTop": [
+        133.9,
+        96.4
+       ],
+       "face": [
+        171.2,
+        137.8
+       ],
+       "leftWrist": [
+        147.7,
+        170.3
+       ],
+       "rightWrist": [
+        110.6,
+        187.0
+       ],
+       "leftFoot": [
+        147.7,
+        184.8
+       ],
+       "rightFoot": [
+        114.0,
+        203.1
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        133.7,
+        106.4
+       ],
+       "face": [
+        171.5,
+        147.1
+       ],
+       "leftWrist": [
+        150.2,
+        176.5
+       ],
+       "rightWrist": [
+        108.7,
+        190.6
+       ],
+       "leftFoot": [
+        156.5,
+        205.8
+       ],
+       "rightFoot": [
+        107.9,
+        209.6
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.961,
+       "alpha": 0.951
+      },
+      "anchors": {
+       "headTop": [
+        133.9,
+        96.4
+       ],
+       "face": [
+        171.2,
+        137.8
+       ],
+       "leftWrist": [
+        147.7,
+        170.3
+       ],
+       "rightWrist": [
+        110.6,
+        187.0
+       ],
+       "leftFoot": [
+        150.5,
+        197.6
+       ],
+       "rightFoot": [
+        117.1,
+        193.7
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.945,
+       "alpha": 0.93
+      },
+      "anchors": {
+       "headTop": [
+        134.2,
+        89.9
+       ],
+       "face": [
+        171.1,
+        132.1
+       ],
+       "leftWrist": [
+        137.3,
+        166.4
+       ],
+       "rightWrist": [
+        120.2,
+        189.3
+       ],
+       "leftFoot": [
+        135.8,
+        192.5
+       ],
+       "rightFoot": [
+        128.6,
+        184.8
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.961,
+       "alpha": 0.951
+      },
+      "anchors": {
+       "headTop": [
+        134.1,
+        96.2
+       ],
+       "face": [
+        171.5,
+        137.5
+       ],
+       "leftWrist": [
+        126.2,
+        166.1
+       ],
+       "rightWrist": [
+        132.1,
+        191.2
+       ],
+       "leftFoot": [
+        121.2,
+        193.5
+       ],
+       "rightFoot": [
+        140.8,
+        194.1
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        133.9,
+        106.2
+       ],
+       "face": [
+        171.8,
+        146.7
+       ],
+       "leftWrist": [
+        123.2,
+        171.2
+       ],
+       "rightWrist": [
+        135.8,
+        195.8
+       ],
+       "leftFoot": [
+        115.1,
+        199.9
+       ],
+       "rightFoot": [
+        149.3,
+        215.4
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.961,
+       "alpha": 0.951
+      },
+      "anchors": {
+       "headTop": [
+        134.1,
+        96.2
+       ],
+       "face": [
+        171.5,
+        137.5
+       ],
+       "leftWrist": [
+        126.2,
+        166.1
+       ],
+       "rightWrist": [
+        132.1,
+        191.2
+       ],
+       "leftFoot": [
+        124.7,
+        183.5
+       ],
+       "rightFoot": [
+        143.3,
+        207.2
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "death": {
+   "file": "spritesheets/sururu_death.png",
+   "noTuftFile": "spritesheets/no_tuft/sururu_death_notuft.png",
+   "frameCount": 12,
+   "fps": 12,
+   "loop": false,
+   "rows": {
+    "down": 0
+   },
+   "frames": {
+    "down": [
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.0,
+        99.6
+       ],
+       "face": [
+        128.0,
+        152.6
+       ],
+       "leftWrist": [
+        161.2,
+        181.2
+       ],
+       "rightWrist": [
+        94.8,
+        181.2
+       ],
+       "leftFoot": [
+        140.6,
+        209.0
+       ],
+       "rightFoot": [
+        115.4,
+        209.0
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.0,
+        116.5
+       ],
+       "face": [
+        128.0,
+        166.6
+       ],
+       "leftWrist": [
+        160.7,
+        192.5
+       ],
+       "rightWrist": [
+        95.3,
+        192.5
+       ],
+       "leftFoot": [
+        140.6,
+        209.0
+       ],
+       "rightFoot": [
+        115.4,
+        209.0
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.835,
+       "alpha": 0.79
+      },
+      "anchors": {
+       "headTop": [
+        137.2,
+        69.0
+       ],
+       "face": [
+        132.8,
+        124.8
+       ],
+       "leftWrist": [
+        162.8,
+        145.7
+       ],
+       "rightWrist": [
+        95.3,
+        139.7
+       ],
+       "leftFoot": [
+        142.3,
+        189.0
+       ],
+       "rightFoot": [
+        106.3,
+        185.8
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.725,
+       "alpha": 0.65
+      },
+      "anchors": {
+       "headTop": [
+        140.3,
+        67.1
+       ],
+       "face": [
+        134.1,
+        121.4
+       ],
+       "leftWrist": [
+        163.2,
+        140.2
+       ],
+       "rightWrist": [
+        94.5,
+        131.0
+       ],
+       "leftFoot": [
+        140.3,
+        178.4
+       ],
+       "rightFoot": [
+        104.5,
+        173.6
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.775,
+       "alpha": 0.678
+      },
+      "anchors": {
+       "headTop": [
+        109.5,
+        69.6
+       ],
+       "face": [
+        118.7,
+        120.6
+       ],
+       "leftWrist": [
+        161.9,
+        128.0
+       ],
+       "rightWrist": [
+        93.1,
+        143.5
+       ],
+       "leftFoot": [
+        155.2,
+        169.2
+       ],
+       "rightFoot": [
+        119.2,
+        177.5
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.059,
+       "alpha": 0.818
+      },
+      "anchors": {
+       "headTop": [
+        77.4,
+        95.1
+       ],
+       "face": [
+        101.0,
+        136.2
+       ],
+       "leftWrist": [
+        154.9,
+        125.0
+       ],
+       "rightWrist": [
+        105.0,
+        169.9
+       ],
+       "leftFoot": [
+        170.2,
+        165.0
+       ],
+       "rightFoot": [
+        144.1,
+        190.4
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.35,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        95.5,
+        168.9
+       ],
+       "face": [
+        118.0,
+        189.9
+       ],
+       "leftWrist": [
+        174.7,
+        149.1
+       ],
+       "rightWrist": [
+        165.2,
+        212.0
+       ],
+       "leftFoot": [
+        189.8,
+        173.7
+       ],
+       "rightFoot": [
+        186.9,
+        205.7
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.274,
+       "alpha": 0.916
+      },
+      "anchors": {
+       "headTop": [
+        66.8,
+        144.4
+       ],
+       "face": [
+        96.6,
+        168.8
+       ],
+       "leftWrist": [
+        162.0,
+        140.6
+       ],
+       "rightWrist": [
+        143.5,
+        196.6
+       ],
+       "leftFoot": [
+        185.6,
+        168.5
+       ],
+       "rightFoot": [
+        177.6,
+        199.6
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.35,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        82.1,
+        166.1
+       ],
+       "face": [
+        108.2,
+        186.9
+       ],
+       "leftWrist": [
+        168.2,
+        149.0
+       ],
+       "rightWrist": [
+        159.2,
+        208.8
+       ],
+       "leftFoot": [
+        189.8,
+        173.7
+       ],
+       "rightFoot": [
+        186.9,
+        205.7
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.35,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        77.7,
+        165.1
+       ],
+       "face": [
+        105.0,
+        185.9
+       ],
+       "leftWrist": [
+        163.9,
+        148.1
+       ],
+       "rightWrist": [
+        155.0,
+        207.6
+       ],
+       "leftFoot": [
+        189.8,
+        173.7
+       ],
+       "rightFoot": [
+        186.9,
+        205.7
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.35,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        78.6,
+        165.3
+       ],
+       "face": [
+        105.6,
+        186.1
+       ],
+       "leftWrist": [
+        166.5,
+        149.0
+       ],
+       "rightWrist": [
+        157.6,
+        208.0
+       ],
+       "leftFoot": [
+        181.6,
+        173.0
+       ],
+       "rightFoot": [
+        186.9,
+        205.7
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.35,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        77.7,
+        165.1
+       ],
+       "face": [
+        105.0,
+        185.9
+       ],
+       "leftWrist": [
+        166.1,
+        148.9
+       ],
+       "rightWrist": [
+        157.2,
+        207.9
+       ],
+       "leftFoot": [
+        189.8,
+        173.7
+       ],
+       "rightFoot": [
+        186.9,
+        205.7
+       ]
+      }
+     }
+    ]
+   },
+   "holdLastFrame": true
+  },
+  "victory": {
+   "file": "spritesheets/sururu_victory.png",
+   "noTuftFile": "spritesheets/no_tuft/sururu_victory_notuft.png",
+   "frameCount": 12,
+   "fps": 12,
+   "loop": true,
+   "rows": {
+    "down": 0
+   },
+   "frames": {
+    "down": [
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.0,
+        106.3
+       ],
+       "face": [
+        128.0,
+        158.2
+       ],
+       "leftWrist": [
+        158.1,
+        188.7
+       ],
+       "rightWrist": [
+        97.9,
+        188.7
+       ],
+       "leftFoot": [
+        140.6,
+        209.0
+       ],
+       "rightFoot": [
+        115.4,
+        209.0
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.0,
+        118.2
+       ],
+       "face": [
+        128.0,
+        168.0
+       ],
+       "leftWrist": [
+        154.4,
+        196.9
+       ],
+       "rightWrist": [
+        101.6,
+        196.9
+       ],
+       "leftFoot": [
+        140.6,
+        209.0
+       ],
+       "rightFoot": [
+        115.4,
+        209.0
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.879,
+       "alpha": 0.846
+      },
+      "anchors": {
+       "headTop": [
+        128.3,
+        73.4
+       ],
+       "face": [
+        146.5,
+        126.8
+       ],
+       "leftWrist": [
+        161.2,
+        141.8
+       ],
+       "rightWrist": [
+        94.8,
+        157.6
+       ],
+       "leftFoot": [
+        144.2,
+        192.5
+       ],
+       "rightFoot": [
+        118.1,
+        195.2
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.78,
+       "alpha": 0.72
+      },
+      "anchors": {
+       "headTop": [
+        128.6,
+        69.5
+       ],
+       "face": [
+        167.5,
+        106.3
+       ],
+       "leftWrist": [
+        127.0,
+        120.7
+       ],
+       "rightWrist": [
+        129.0,
+        149.8
+       ],
+       "leftFoot": [
+        134.1,
+        176.2
+       ],
+       "rightFoot": [
+        135.0,
+        185.6
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.736,
+       "alpha": 0.664
+      },
+      "anchors": {
+       "headTop": [
+        128.0,
+        71.4
+       ],
+       "face": [
+        128.0,
+        89.8
+       ],
+       "leftWrist": [
+        95.3,
+        132.5
+       ],
+       "rightWrist": [
+        160.7,
+        132.5
+       ],
+       "leftFoot": [
+        113.2,
+        175.3
+       ],
+       "rightFoot": [
+        142.8,
+        171.8
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.78,
+       "alpha": 0.72
+      },
+      "anchors": {
+       "headTop": [
+        127.4,
+        73.7
+       ],
+       "face": [
+        88.0,
+        109.8
+       ],
+       "leftWrist": [
+        127.6,
+        151.0
+       ],
+       "rightWrist": [
+        128.4,
+        122.1
+       ],
+       "leftFoot": [
+        121.3,
+        189.1
+       ],
+       "rightFoot": [
+        121.6,
+        172.8
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.879,
+       "alpha": 0.846
+      },
+      "anchors": {
+       "headTop": [
+        127.7,
+        78.5
+       ],
+       "face": [
+        109.8,
+        131.0
+       ],
+       "leftWrist": [
+        159.4,
+        154.2
+       ],
+       "rightWrist": [
+        96.6,
+        139.8
+       ],
+       "leftFoot": [
+        138.1,
+        198.6
+       ],
+       "rightFoot": [
+        111.8,
+        189.2
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.0,
+        116.5
+       ],
+       "face": [
+        128.0,
+        166.6
+       ],
+       "leftWrist": [
+        164.1,
+        187.8
+       ],
+       "rightWrist": [
+        91.9,
+        187.8
+       ],
+       "leftFoot": [
+        140.6,
+        209.0
+       ],
+       "rightFoot": [
+        115.4,
+        209.0
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        134.2,
+        93.1
+       ],
+       "face": [
+        130.9,
+        147.1
+       ],
+       "leftWrist": [
+        165.7,
+        163.7
+       ],
+       "rightWrist": [
+        88.5,
+        174.0
+       ],
+       "leftFoot": [
+        140.6,
+        209.0
+       ],
+       "rightFoot": [
+        115.4,
+        209.0
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.978,
+       "alpha": 0.972
+      },
+      "anchors": {
+       "headTop": [
+        119.0,
+        97.8
+       ],
+       "face": [
+        123.8,
+        150.5
+       ],
+       "leftWrist": [
+        167.5,
+        167.3
+       ],
+       "rightWrist": [
+        94.5,
+        158.5
+       ],
+       "leftFoot": [
+        140.6,
+        206.7
+       ],
+       "rightFoot": [
+        115.4,
+        206.7
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        133.9,
+        103.2
+       ],
+       "face": [
+        130.8,
+        155.5
+       ],
+       "leftWrist": [
+        164.7,
+        165.2
+       ],
+       "rightWrist": [
+        87.3,
+        174.9
+       ],
+       "leftFoot": [
+        140.6,
+        209.0
+       ],
+       "rightFoot": [
+        115.4,
+        209.0
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        119.0,
+        100.1
+       ],
+       "face": [
+        123.8,
+        152.8
+       ],
+       "leftWrist": [
+        167.5,
+        169.6
+       ],
+       "rightWrist": [
+        94.5,
+        160.8
+       ],
+       "leftFoot": [
+        140.6,
+        209.0
+       ],
+       "rightFoot": [
+        115.4,
+        209.0
+       ]
+      }
+     }
+    ]
+   },
+   "loopFrom": 8
+  }
+ },
+ "accessories": {
+  "cap": {
+   "slot": "head",
+   "hidesTuft": true,
+   "groundLiftPx": 0,
+   "wornSide": null,
+   "overlays": {
+    "idle": "accessories/overlays/idle/sururu_idle_acc_cap.png",
+    "walk": "accessories/overlays/walk/sururu_walk_acc_cap.png",
+    "run": "accessories/overlays/run/sururu_run_acc_cap.png",
+    "death": "accessories/overlays/death/sururu_death_acc_cap.png",
+    "victory": "accessories/overlays/victory/sururu_victory_acc_cap.png"
+   },
+   "layers": {
+    "main:down": "accessories/layers/head/sururu_acc_cap_down.png",
+    "main:left": "accessories/layers/head/sururu_acc_cap_left.png",
+    "main:up": "accessories/layers/head/sururu_acc_cap_up.png",
+    "main:right": "accessories/layers/head/sururu_acc_cap_right.png"
+   }
+  },
+  "crown": {
+   "slot": "head",
+   "hidesTuft": true,
+   "groundLiftPx": 0,
+   "wornSide": null,
+   "overlays": {
+    "idle": "accessories/overlays/idle/sururu_idle_acc_crown.png",
+    "walk": "accessories/overlays/walk/sururu_walk_acc_crown.png",
+    "run": "accessories/overlays/run/sururu_run_acc_crown.png",
+    "death": "accessories/overlays/death/sururu_death_acc_crown.png",
+    "victory": "accessories/overlays/victory/sururu_victory_acc_crown.png"
+   },
+   "layers": {
+    "main:down": "accessories/layers/head/sururu_acc_crown_down.png",
+    "main:left": "accessories/layers/head/sururu_acc_crown_left.png",
+    "main:up": "accessories/layers/head/sururu_acc_crown_up.png",
+    "main:right": "accessories/layers/head/sururu_acc_crown_right.png"
+   }
+  },
+  "tophat": {
+   "slot": "head",
+   "hidesTuft": true,
+   "groundLiftPx": 0,
+   "wornSide": null,
+   "overlays": {
+    "idle": "accessories/overlays/idle/sururu_idle_acc_tophat.png",
+    "walk": "accessories/overlays/walk/sururu_walk_acc_tophat.png",
+    "run": "accessories/overlays/run/sururu_run_acc_tophat.png",
+    "death": "accessories/overlays/death/sururu_death_acc_tophat.png",
+    "victory": "accessories/overlays/victory/sururu_victory_acc_tophat.png"
+   },
+   "layers": {
+    "main:down": "accessories/layers/head/sururu_acc_tophat_down.png",
+    "main:left": "accessories/layers/head/sururu_acc_tophat_left.png",
+    "main:up": "accessories/layers/head/sururu_acc_tophat_up.png",
+    "main:right": "accessories/layers/head/sururu_acc_tophat_right.png"
+   }
+  },
+  "bow": {
+   "slot": "head",
+   "hidesTuft": false,
+   "groundLiftPx": 0,
+   "wornSide": null,
+   "overlays": {
+    "idle": "accessories/overlays/idle/sururu_idle_acc_bow.png",
+    "walk": "accessories/overlays/walk/sururu_walk_acc_bow.png",
+    "run": "accessories/overlays/run/sururu_run_acc_bow.png",
+    "death": "accessories/overlays/death/sururu_death_acc_bow.png",
+    "victory": "accessories/overlays/victory/sururu_victory_acc_bow.png"
+   },
+   "layers": {
+    "main:down": "accessories/layers/head/sururu_acc_bow_down.png",
+    "main:left": "accessories/layers/head/sururu_acc_bow_left.png",
+    "main:up": "accessories/layers/head/sururu_acc_bow_up.png",
+    "main:right": "accessories/layers/head/sururu_acc_bow_right.png"
+   }
+  },
+  "headphones": {
+   "slot": "head",
+   "hidesTuft": true,
+   "groundLiftPx": 0,
+   "wornSide": null,
+   "overlays": {
+    "idle": "accessories/overlays/idle/sururu_idle_acc_headphones.png",
+    "walk": "accessories/overlays/walk/sururu_walk_acc_headphones.png",
+    "run": "accessories/overlays/run/sururu_run_acc_headphones.png",
+    "death": "accessories/overlays/death/sururu_death_acc_headphones.png",
+    "victory": "accessories/overlays/victory/sururu_victory_acc_headphones.png"
+   },
+   "layers": {
+    "main:down": "accessories/layers/head/sururu_acc_headphones_down.png",
+    "main:left": "accessories/layers/head/sururu_acc_headphones_left.png",
+    "main:up": "accessories/layers/head/sururu_acc_headphones_up.png",
+    "main:right": "accessories/layers/head/sururu_acc_headphones_right.png"
+   }
+  },
+  "antenna": {
+   "slot": "head",
+   "hidesTuft": false,
+   "groundLiftPx": 0,
+   "wornSide": null,
+   "overlays": {
+    "idle": "accessories/overlays/idle/sururu_idle_acc_antenna.png",
+    "walk": "accessories/overlays/walk/sururu_walk_acc_antenna.png",
+    "run": "accessories/overlays/run/sururu_run_acc_antenna.png",
+    "death": "accessories/overlays/death/sururu_death_acc_antenna.png",
+    "victory": "accessories/overlays/victory/sururu_victory_acc_antenna.png"
+   },
+   "layers": {
+    "main:down": "accessories/layers/head/sururu_acc_antenna_down.png",
+    "main:left": "accessories/layers/head/sururu_acc_antenna_left.png",
+    "main:up": "accessories/layers/head/sururu_acc_antenna_up.png",
+    "main:right": "accessories/layers/head/sururu_acc_antenna_right.png"
+   }
+  },
+  "halo": {
+   "slot": "head",
+   "hidesTuft": false,
+   "groundLiftPx": 0,
+   "wornSide": null,
+   "overlays": {
+    "idle": "accessories/overlays/idle/sururu_idle_acc_halo.png",
+    "walk": "accessories/overlays/walk/sururu_walk_acc_halo.png",
+    "run": "accessories/overlays/run/sururu_run_acc_halo.png",
+    "death": "accessories/overlays/death/sururu_death_acc_halo.png",
+    "victory": "accessories/overlays/victory/sururu_victory_acc_halo.png"
+   },
+   "layers": {
+    "main:down": "accessories/layers/head/sururu_acc_halo_down.png",
+    "main:left": "accessories/layers/head/sururu_acc_halo_left.png",
+    "main:up": "accessories/layers/head/sururu_acc_halo_up.png",
+    "main:right": "accessories/layers/head/sururu_acc_halo_right.png"
+   }
+  },
+  "ninja": {
+   "slot": "head",
+   "hidesTuft": false,
+   "groundLiftPx": 0,
+   "wornSide": null,
+   "overlays": {
+    "idle": "accessories/overlays/idle/sururu_idle_acc_ninja.png",
+    "walk": "accessories/overlays/walk/sururu_walk_acc_ninja.png",
+    "run": "accessories/overlays/run/sururu_run_acc_ninja.png",
+    "death": "accessories/overlays/death/sururu_death_acc_ninja.png",
+    "victory": "accessories/overlays/victory/sururu_victory_acc_ninja.png"
+   },
+   "layers": {
+    "main:down": "accessories/layers/head/sururu_acc_ninja_down.png",
+    "main:left": "accessories/layers/head/sururu_acc_ninja_left.png",
+    "main:up": "accessories/layers/head/sururu_acc_ninja_up.png",
+    "main:right": "accessories/layers/head/sururu_acc_ninja_right.png"
+   }
+  },
+  "mustache": {
+   "slot": "face",
+   "hidesTuft": false,
+   "groundLiftPx": 0,
+   "wornSide": null,
+   "overlays": {
+    "idle": "accessories/overlays/idle/sururu_idle_acc_mustache.png",
+    "walk": "accessories/overlays/walk/sururu_walk_acc_mustache.png",
+    "run": "accessories/overlays/run/sururu_run_acc_mustache.png",
+    "death": "accessories/overlays/death/sururu_death_acc_mustache.png",
+    "victory": "accessories/overlays/victory/sururu_victory_acc_mustache.png"
+   },
+   "layers": {
+    "main:down": "accessories/layers/face/sururu_acc_mustache_down.png",
+    "main:left": "accessories/layers/face/sururu_acc_mustache_left.png",
+    "main:up": "accessories/layers/face/sururu_acc_mustache_up.png",
+    "main:right": "accessories/layers/face/sururu_acc_mustache_right.png"
+   }
+  },
+  "glasses": {
+   "slot": "face",
+   "hidesTuft": false,
+   "groundLiftPx": 0,
+   "wornSide": null,
+   "overlays": {
+    "idle": "accessories/overlays/idle/sururu_idle_acc_glasses.png",
+    "walk": "accessories/overlays/walk/sururu_walk_acc_glasses.png",
+    "run": "accessories/overlays/run/sururu_run_acc_glasses.png",
+    "death": "accessories/overlays/death/sururu_death_acc_glasses.png",
+    "victory": "accessories/overlays/victory/sururu_victory_acc_glasses.png"
+   },
+   "layers": {
+    "main:down": "accessories/layers/face/sururu_acc_glasses_down.png",
+    "main:left": "accessories/layers/face/sururu_acc_glasses_left.png",
+    "main:up": "accessories/layers/face/sururu_acc_glasses_up.png",
+    "main:right": "accessories/layers/face/sururu_acc_glasses_right.png"
+   }
+  },
+  "monocle": {
+   "slot": "face",
+   "hidesTuft": false,
+   "groundLiftPx": 0,
+   "wornSide": null,
+   "overlays": {
+    "idle": "accessories/overlays/idle/sururu_idle_acc_monocle.png",
+    "walk": "accessories/overlays/walk/sururu_walk_acc_monocle.png",
+    "run": "accessories/overlays/run/sururu_run_acc_monocle.png",
+    "death": "accessories/overlays/death/sururu_death_acc_monocle.png",
+    "victory": "accessories/overlays/victory/sururu_victory_acc_monocle.png"
+   },
+   "layers": {
+    "main:down": "accessories/layers/face/sururu_acc_monocle_down.png",
+    "main:left": "accessories/layers/face/sururu_acc_monocle_left.png",
+    "main:up": "accessories/layers/face/sururu_acc_monocle_up.png",
+    "main:right": "accessories/layers/face/sururu_acc_monocle_right.png"
+   }
+  },
+  "mask": {
+   "slot": "face",
+   "hidesTuft": false,
+   "groundLiftPx": 0,
+   "wornSide": null,
+   "overlays": {
+    "idle": "accessories/overlays/idle/sururu_idle_acc_mask.png",
+    "walk": "accessories/overlays/walk/sururu_walk_acc_mask.png",
+    "run": "accessories/overlays/run/sururu_run_acc_mask.png",
+    "death": "accessories/overlays/death/sururu_death_acc_mask.png",
+    "victory": "accessories/overlays/victory/sururu_victory_acc_mask.png"
+   },
+   "layers": {
+    "main:down": "accessories/layers/face/sururu_acc_mask_down.png",
+    "main:left": "accessories/layers/face/sururu_acc_mask_left.png",
+    "main:up": "accessories/layers/face/sururu_acc_mask_up.png",
+    "main:right": "accessories/layers/face/sururu_acc_mask_right.png"
+   }
+  },
+  "bandage": {
+   "slot": "face",
+   "hidesTuft": false,
+   "groundLiftPx": 0,
+   "wornSide": null,
+   "overlays": {
+    "idle": "accessories/overlays/idle/sururu_idle_acc_bandage.png",
+    "walk": "accessories/overlays/walk/sururu_walk_acc_bandage.png",
+    "run": "accessories/overlays/run/sururu_run_acc_bandage.png",
+    "death": "accessories/overlays/death/sururu_death_acc_bandage.png",
+    "victory": "accessories/overlays/victory/sururu_victory_acc_bandage.png"
+   },
+   "layers": {
+    "main:down": "accessories/layers/face/sururu_acc_bandage_down.png",
+    "main:left": "accessories/layers/face/sururu_acc_bandage_left.png",
+    "main:up": "accessories/layers/face/sururu_acc_bandage_up.png",
+    "main:right": "accessories/layers/face/sururu_acc_bandage_right.png"
+   }
+  },
+  "watch": {
+   "slot": "arm",
+   "hidesTuft": false,
+   "groundLiftPx": 0,
+   "wornSide": "left",
+   "overlays": {
+    "idle": "accessories/overlays/idle/sururu_idle_acc_watch.png",
+    "walk": "accessories/overlays/walk/sururu_walk_acc_watch.png",
+    "run": "accessories/overlays/run/sururu_run_acc_watch.png",
+    "death": "accessories/overlays/death/sururu_death_acc_watch.png",
+    "victory": "accessories/overlays/victory/sururu_victory_acc_watch.png"
+   },
+   "layers": {
+    "left:down": "accessories/layers/arm/sururu_acc_watch_left_down.png",
+    "left:left": "accessories/layers/arm/sururu_acc_watch_left_left.png",
+    "left:up": "accessories/layers/arm/sururu_acc_watch_left_up.png",
+    "left:right": "accessories/layers/arm/sururu_acc_watch_left_right.png",
+    "right:down": "accessories/layers/arm/sururu_acc_watch_right_down.png",
+    "right:left": "accessories/layers/arm/sururu_acc_watch_right_left.png",
+    "right:up": "accessories/layers/arm/sururu_acc_watch_right_up.png",
+    "right:right": "accessories/layers/arm/sururu_acc_watch_right_right.png"
+   }
+  },
+  "smartdevice": {
+   "slot": "arm",
+   "hidesTuft": false,
+   "groundLiftPx": 0,
+   "wornSide": "left",
+   "overlays": {
+    "idle": "accessories/overlays/idle/sururu_idle_acc_smartdevice.png",
+    "walk": "accessories/overlays/walk/sururu_walk_acc_smartdevice.png",
+    "run": "accessories/overlays/run/sururu_run_acc_smartdevice.png",
+    "death": "accessories/overlays/death/sururu_death_acc_smartdevice.png",
+    "victory": "accessories/overlays/victory/sururu_victory_acc_smartdevice.png"
+   },
+   "layers": {
+    "left:down": "accessories/layers/arm/sururu_acc_smartdevice_left_down.png",
+    "left:left": "accessories/layers/arm/sururu_acc_smartdevice_left_left.png",
+    "left:up": "accessories/layers/arm/sururu_acc_smartdevice_left_up.png",
+    "left:right": "accessories/layers/arm/sururu_acc_smartdevice_left_right.png",
+    "right:down": "accessories/layers/arm/sururu_acc_smartdevice_right_down.png",
+    "right:left": "accessories/layers/arm/sururu_acc_smartdevice_right_left.png",
+    "right:up": "accessories/layers/arm/sururu_acc_smartdevice_right_up.png",
+    "right:right": "accessories/layers/arm/sururu_acc_smartdevice_right_right.png"
+   }
+  },
+  "boxinggloves": {
+   "slot": "arm",
+   "hidesTuft": false,
+   "groundLiftPx": 0,
+   "wornSide": "both",
+   "overlays": {
+    "idle": "accessories/overlays/idle/sururu_idle_acc_boxinggloves.png",
+    "walk": "accessories/overlays/walk/sururu_walk_acc_boxinggloves.png",
+    "run": "accessories/overlays/run/sururu_run_acc_boxinggloves.png",
+    "death": "accessories/overlays/death/sururu_death_acc_boxinggloves.png",
+    "victory": "accessories/overlays/victory/sururu_victory_acc_boxinggloves.png"
+   },
+   "layers": {
+    "left:down": "accessories/layers/arm/sururu_acc_boxinggloves_left_down.png",
+    "left:left": "accessories/layers/arm/sururu_acc_boxinggloves_left_left.png",
+    "left:up": "accessories/layers/arm/sururu_acc_boxinggloves_left_up.png",
+    "left:right": "accessories/layers/arm/sururu_acc_boxinggloves_left_right.png",
+    "right:down": "accessories/layers/arm/sururu_acc_boxinggloves_right_down.png",
+    "right:left": "accessories/layers/arm/sururu_acc_boxinggloves_right_left.png",
+    "right:up": "accessories/layers/arm/sururu_acc_boxinggloves_right_up.png",
+    "right:right": "accessories/layers/arm/sururu_acc_boxinggloves_right_right.png"
+   }
+  },
+  "bracelet": {
+   "slot": "arm",
+   "hidesTuft": false,
+   "groundLiftPx": 0,
+   "wornSide": "right",
+   "overlays": {
+    "idle": "accessories/overlays/idle/sururu_idle_acc_bracelet.png",
+    "walk": "accessories/overlays/walk/sururu_walk_acc_bracelet.png",
+    "run": "accessories/overlays/run/sururu_run_acc_bracelet.png",
+    "death": "accessories/overlays/death/sururu_death_acc_bracelet.png",
+    "victory": "accessories/overlays/victory/sururu_victory_acc_bracelet.png"
+   },
+   "layers": {
+    "left:down": "accessories/layers/arm/sururu_acc_bracelet_left_down.png",
+    "left:left": "accessories/layers/arm/sururu_acc_bracelet_left_left.png",
+    "left:up": "accessories/layers/arm/sururu_acc_bracelet_left_up.png",
+    "left:right": "accessories/layers/arm/sururu_acc_bracelet_left_right.png",
+    "right:down": "accessories/layers/arm/sururu_acc_bracelet_right_down.png",
+    "right:left": "accessories/layers/arm/sururu_acc_bracelet_right_left.png",
+    "right:up": "accessories/layers/arm/sururu_acc_bracelet_right_up.png",
+    "right:right": "accessories/layers/arm/sururu_acc_bracelet_right_right.png"
+   }
+  },
+  "sneakers": {
+   "slot": "feet",
+   "hidesTuft": false,
+   "groundLiftPx": 0,
+   "wornSide": "both",
+   "overlays": {
+    "idle": "accessories/overlays/idle/sururu_idle_acc_sneakers.png",
+    "walk": "accessories/overlays/walk/sururu_walk_acc_sneakers.png",
+    "run": "accessories/overlays/run/sururu_run_acc_sneakers.png",
+    "death": "accessories/overlays/death/sururu_death_acc_sneakers.png",
+    "victory": "accessories/overlays/victory/sururu_victory_acc_sneakers.png"
+   },
+   "layers": {
+    "left:down": "accessories/layers/feet/sururu_acc_sneakers_left_down.png",
+    "left:left": "accessories/layers/feet/sururu_acc_sneakers_left_left.png",
+    "left:up": "accessories/layers/feet/sururu_acc_sneakers_left_up.png",
+    "left:right": "accessories/layers/feet/sururu_acc_sneakers_left_right.png",
+    "right:down": "accessories/layers/feet/sururu_acc_sneakers_right_down.png",
+    "right:left": "accessories/layers/feet/sururu_acc_sneakers_right_left.png",
+    "right:up": "accessories/layers/feet/sururu_acc_sneakers_right_up.png",
+    "right:right": "accessories/layers/feet/sururu_acc_sneakers_right_right.png"
+   }
+  },
+  "boots": {
+   "slot": "feet",
+   "hidesTuft": false,
+   "groundLiftPx": 0,
+   "wornSide": "both",
+   "overlays": {
+    "idle": "accessories/overlays/idle/sururu_idle_acc_boots.png",
+    "walk": "accessories/overlays/walk/sururu_walk_acc_boots.png",
+    "run": "accessories/overlays/run/sururu_run_acc_boots.png",
+    "death": "accessories/overlays/death/sururu_death_acc_boots.png",
+    "victory": "accessories/overlays/victory/sururu_victory_acc_boots.png"
+   },
+   "layers": {
+    "left:down": "accessories/layers/feet/sururu_acc_boots_left_down.png",
+    "left:left": "accessories/layers/feet/sururu_acc_boots_left_left.png",
+    "left:up": "accessories/layers/feet/sururu_acc_boots_left_up.png",
+    "left:right": "accessories/layers/feet/sururu_acc_boots_left_right.png",
+    "right:down": "accessories/layers/feet/sururu_acc_boots_right_down.png",
+    "right:left": "accessories/layers/feet/sururu_acc_boots_right_left.png",
+    "right:up": "accessories/layers/feet/sururu_acc_boots_right_up.png",
+    "right:right": "accessories/layers/feet/sururu_acc_boots_right_right.png"
+   }
+  },
+  "rollerskates": {
+   "slot": "feet",
+   "hidesTuft": false,
+   "groundLiftPx": 6,
+   "wornSide": "both",
+   "overlays": {
+    "idle": "accessories/overlays/idle/sururu_idle_acc_rollerskates.png",
+    "walk": "accessories/overlays/walk/sururu_walk_acc_rollerskates.png",
+    "run": "accessories/overlays/run/sururu_run_acc_rollerskates.png",
+    "death": "accessories/overlays/death/sururu_death_acc_rollerskates.png",
+    "victory": "accessories/overlays/victory/sururu_victory_acc_rollerskates.png"
+   },
+   "layers": {
+    "left:down": "accessories/layers/feet/sururu_acc_rollerskates_left_down.png",
+    "left:left": "accessories/layers/feet/sururu_acc_rollerskates_left_left.png",
+    "left:up": "accessories/layers/feet/sururu_acc_rollerskates_left_up.png",
+    "left:right": "accessories/layers/feet/sururu_acc_rollerskates_left_right.png",
+    "right:down": "accessories/layers/feet/sururu_acc_rollerskates_right_down.png",
+    "right:left": "accessories/layers/feet/sururu_acc_rollerskates_right_left.png",
+    "right:up": "accessories/layers/feet/sururu_acc_rollerskates_right_up.png",
+    "right:right": "accessories/layers/feet/sururu_acc_rollerskates_right_right.png"
+   }
+  },
+  "shoes": {
+   "slot": "feet",
+   "hidesTuft": false,
+   "groundLiftPx": 0,
+   "wornSide": "both",
+   "overlays": {
+    "idle": "accessories/overlays/idle/sururu_idle_acc_shoes.png",
+    "walk": "accessories/overlays/walk/sururu_walk_acc_shoes.png",
+    "run": "accessories/overlays/run/sururu_run_acc_shoes.png",
+    "death": "accessories/overlays/death/sururu_death_acc_shoes.png",
+    "victory": "accessories/overlays/victory/sururu_victory_acc_shoes.png"
+   },
+   "layers": {
+    "left:down": "accessories/layers/feet/sururu_acc_shoes_left_down.png",
+    "left:left": "accessories/layers/feet/sururu_acc_shoes_left_left.png",
+    "left:up": "accessories/layers/feet/sururu_acc_shoes_left_up.png",
+    "left:right": "accessories/layers/feet/sururu_acc_shoes_left_right.png",
+    "right:down": "accessories/layers/feet/sururu_acc_shoes_right_down.png",
+    "right:left": "accessories/layers/feet/sururu_acc_shoes_right_left.png",
+    "right:up": "accessories/layers/feet/sururu_acc_shoes_right_up.png",
+    "right:right": "accessories/layers/feet/sururu_acc_shoes_right_right.png"
+   }
+  }
+ },
+ "drawOrder": [
+  "shadow",
+  "character",
+  "feet",
+  "arm",
+  "face",
+  "head"
+ ],
+ "shadow": {
+  "file": "parts/sururu_shadow.png",
+  "width": 128,
+  "height": 64,
+  "anchor": {
+   "x": 64,
+   "y": 32
+  }
+ },
+ "parts": {
+  "down": {
+   "drawOrder": [
+    "foot_left",
+    "foot_right",
+    "body",
+    "arm_left",
+    "arm_right",
+    "head",
+    "tuft",
+    "face"
+   ],
+   "files": {
+    "head": "parts/down/sururu_part_head_down.png",
+    "tuft": "parts/down/sururu_part_tuft_down.png",
+    "body": "parts/down/sururu_part_body_down.png",
+    "arm_left": "parts/down/sururu_part_arm_left_down.png",
+    "arm_right": "parts/down/sururu_part_arm_right_down.png",
+    "foot_left": "parts/down/sururu_part_foot_left_down.png",
+    "foot_right": "parts/down/sururu_part_foot_right_down.png",
+    "face-normal": "parts/down/sururu_part_face-normal_down.png",
+    "face-blink": "parts/down/sururu_part_face-blink_down.png",
+    "face-happy": "parts/down/sururu_part_face-happy_down.png",
+    "face-shock": "parts/down/sururu_part_face-shock_down.png",
+    "face-dead": "parts/down/sururu_part_face-dead_down.png"
+   },
+   "pivots": {
+    "head": [
+     126.9,
+     152.6
+    ],
+    "arm_left": [
+     154.7,
+     187.2
+    ],
+    "arm_right": [
+     101.3,
+     187.2
+    ],
+    "foot_left": [
+     140.6,
+     209.0
+    ],
+    "foot_right": [
+     115.4,
+     209.0
+    ]
+   }
+  },
+  "left": {
+   "drawOrder": [
+    "arm_right",
+    "foot_right",
+    "foot_left",
+    "body",
+    "head",
+    "tuft",
+    "face",
+    "arm_left"
+   ],
+   "files": {
+    "head": "parts/left/sururu_part_head_left.png",
+    "tuft": "parts/left/sururu_part_tuft_left.png",
+    "body": "parts/left/sururu_part_body_left.png",
+    "arm_left": "parts/left/sururu_part_arm_left_left.png",
+    "arm_right": "parts/left/sururu_part_arm_right_left.png",
+    "foot_left": "parts/left/sururu_part_foot_left_left.png",
+    "foot_right": "parts/left/sururu_part_foot_right_left.png",
+    "face-normal": "parts/left/sururu_part_face-normal_left.png",
+    "face-blink": "parts/left/sururu_part_face-blink_left.png",
+    "face-happy": "parts/left/sururu_part_face-happy_left.png",
+    "face-shock": "parts/left/sururu_part_face-shock_left.png",
+    "face-dead": "parts/left/sururu_part_face-dead_left.png"
+   },
+   "pivots": {
+    "head": [
+     89.3,
+     140.0
+    ],
+    "arm_left": [
+     136.3,
+     198.3
+    ],
+    "arm_right": [
+     119.7,
+     176.2
+    ],
+    "foot_left": [
+     127.7,
+     212.9
+    ],
+    "foot_right": [
+     119.9,
+     202.5
+    ]
+   }
+  },
+  "up": {
+   "drawOrder": [
+    "foot_left",
+    "foot_right",
+    "body",
+    "arm_left",
+    "arm_right",
+    "head",
+    "tuft"
+   ],
+   "files": {
+    "head": "parts/up/sururu_part_head_up.png",
+    "tuft": "parts/up/sururu_part_tuft_up.png",
+    "body": "parts/up/sururu_part_body_up.png",
+    "arm_left": "parts/up/sururu_part_arm_left_up.png",
+    "arm_right": "parts/up/sururu_part_arm_right_up.png",
+    "foot_left": "parts/up/sururu_part_foot_left_up.png",
+    "foot_right": "parts/up/sururu_part_foot_right_up.png",
+    "face-shock": "parts/up/sururu_part_face-shock_up.png"
+   },
+   "pivots": {
+    "head": [
+     129.1,
+     117.5
+    ],
+    "arm_left": [
+     101.3,
+     187.2
+    ],
+    "arm_right": [
+     154.7,
+     187.2
+    ],
+    "foot_left": [
+     115.4,
+     205.2
+    ],
+    "foot_right": [
+     140.6,
+     205.2
+    ]
+   }
+  },
+  "right": {
+   "drawOrder": [
+    "arm_left",
+    "foot_left",
+    "foot_right",
+    "body",
+    "head",
+    "tuft",
+    "face",
+    "arm_right"
+   ],
+   "files": {
+    "head": "parts/right/sururu_part_head_right.png",
+    "tuft": "parts/right/sururu_part_tuft_right.png",
+    "body": "parts/right/sururu_part_body_right.png",
+    "arm_left": "parts/right/sururu_part_arm_left_right.png",
+    "arm_right": "parts/right/sururu_part_arm_right_right.png",
+    "foot_left": "parts/right/sururu_part_foot_left_right.png",
+    "foot_right": "parts/right/sururu_part_foot_right_right.png",
+    "face-normal": "parts/right/sururu_part_face-normal_right.png",
+    "face-blink": "parts/right/sururu_part_face-blink_right.png",
+    "face-happy": "parts/right/sururu_part_face-happy_right.png",
+    "face-shock": "parts/right/sururu_part_face-shock_right.png",
+    "face-dead": "parts/right/sururu_part_face-dead_right.png"
+   },
+   "pivots": {
+    "head": [
+     166.0,
+     141.0
+    ],
+    "arm_left": [
+     136.3,
+     176.2
+    ],
+    "arm_right": [
+     119.7,
+     198.3
+    ],
+    "foot_left": [
+     136.1,
+     202.5
+    ],
+    "foot_right": [
+     128.3,
+     212.9
+    ]
+   }
+  }
+ }
+}
