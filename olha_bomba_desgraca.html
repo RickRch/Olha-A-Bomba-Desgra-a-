@@ -511,6 +511,19 @@
 
       <div id="lobbySlotsList" class="w-full space-y-1.5 text-left"></div>
 
+      <!-- Seletor Rápido de Herói e Chapéu no Lobby -->
+      <div class="w-full bg-amber-50 border-2 border-indigo-950 rounded-2xl p-2.5 text-left">
+        <div class="flex items-center justify-between mb-1.5">
+          <span class="text-[11px] font-bold uppercase text-indigo-950">🎭 Seu Herói na Sala:</span>
+          <span id="lobbySelectedHeroLabel" class="text-xs font-bold text-orange-600">Zé Caju 🌰</span>
+        </div>
+        <div id="lobbyHeroPicker" class="grid grid-cols-4 gap-1.5 mb-2"></div>
+        <div class="flex items-center justify-between gap-1.5">
+          <span class="text-[11px] font-bold uppercase text-indigo-950 shrink-0">🎩 Chapéu:</span>
+          <div id="lobbyHatPicker" class="flex flex-wrap gap-1 justify-end"></div>
+        </div>
+      </div>
+
       <div class="flex gap-2 w-full mt-1">
         <button id="lobbyStartBtn" class="hidden btn-arcade flex-1 bg-emerald-400 text-indigo-950 py-2.5 rounded-xl font-bold text-sm">
           ▶ Iniciar Partida!
@@ -1706,12 +1719,75 @@
         <div class="flex items-center gap-2">
           <span class="text-base">${ch.badge}</span>
           <span class="font-bold text-sm text-indigo-950">${s.name}</span>
+          <span class="text-[10px] font-bold text-indigo-700 bg-white/80 px-1.5 py-0.5 rounded-md border border-indigo-200">${ch.name}</span>
         </div>
         <span class="text-xs font-bold px-2 py-0.5 rounded-lg ${s.isHuman ? 'bg-emerald-400 text-indigo-950' : 'bg-slate-300 text-slate-700'}">
           ${idx === 0 ? 'HOST' : (s.isHuman ? 'ONLINE' : 'BOT')}
         </span>
       `;
       listEl.appendChild(div);
+    });
+
+    // Renderizar seletor rápido de Herói e Chapéu dentro do Lobby
+    const myCur = normalizeCustom(config.custom[0], 0);
+    config.custom[0] = myCur;
+    const myHero = CAST[myCur.charIdx] || CAST[0];
+    const heroLbl = document.getElementById('lobbySelectedHeroLabel');
+    if (heroLbl) heroLbl.textContent = `${myHero.name} ${myHero.badge}`;
+
+    const heroPicker = document.getElementById('lobbyHeroPicker');
+    if (heroPicker) {
+      heroPicker.innerHTML = '';
+      CAST.forEach((ch, idx) => {
+        const isSel = myCur.charIdx === idx;
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = `btn-arcade py-1 px-1 rounded-xl text-[10px] font-bold flex flex-col items-center ${isSel ? 'bg-yellow-300 btn-selected' : 'bg-white'}`;
+        b.innerHTML = `<span class="text-sm">${ch.badge}</span><span class="truncate w-full text-center">${ch.name}</span>`;
+        b.addEventListener('click', () => {
+          sfx.playClick();
+          myCur.charIdx = idx;
+          syncLobbyCustomUpdate();
+          renderLobbyModal();
+          renderMenuUI();
+        });
+        heroPicker.appendChild(b);
+      });
+    }
+
+    const hatPicker = document.getElementById('lobbyHatPicker');
+    if (hatPicker) {
+      hatPicker.innerHTML = '';
+      ACCESSORIES.head.slice(0, 7).forEach((ht) => {
+        const isSel = myCur.head === ht.id;
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = `btn-arcade px-1.5 py-0.5 rounded-lg text-xs font-bold ${isSel ? 'bg-yellow-300 btn-selected' : 'bg-white'}`;
+        b.textContent = ht.icon;
+        b.title = ht.label;
+        b.addEventListener('click', () => {
+          sfx.playClick();
+          myCur.head = ht.id;
+          syncLobbyCustomUpdate();
+          renderLobbyModal();
+          renderMenuUI();
+        });
+        hatPicker.appendChild(b);
+      });
+    }
+  }
+
+  function syncLobbyCustomUpdate() {
+    if (!MP.active || !MP.socket || !MP.socket.connected) return;
+    const updatedCustom = normalizeCustom(config.custom[0], 0);
+    if (MP.role === 'host' && MP.slots[0]) {
+      MP.slots[0].charIdx = updatedCustom.charIdx;
+      MP.slots[0].colorIdx = updatedCustom.charIdx;
+    }
+    MP.socket.emit('update_custom', {
+      clientId: MP.myId,
+      nickname: getMyNickname(),
+      custom: updatedCustom
     });
   }
 
@@ -1727,11 +1803,11 @@
       };
     });
 
-    socket.on('player_left', (data) => {
-      if (data && data.slot >= 1 && data.slot <= 3) {
-        MP.remotePlayers[data.slot].keys = { up: false, down: false, left: false, right: false };
-        MP.remotePlayers[data.slot].custom = null;
-        MP.remotePlayers[data.slot].nickname = '';
+    socket.on('player_custom_updated', (data) => {
+      if (!data || data.slot < 1 || data.slot > 3) return;
+      if (MP.remotePlayers[data.slot]) {
+        MP.remotePlayers[data.slot].custom = normalizeCustom(data.custom, data.slot);
+        if (data.nickname) MP.remotePlayers[data.slot].nickname = data.nickname;
       }
     });
 
@@ -3578,8 +3654,19 @@
     if (winner || alive.length === 0) {
       gameState = 'gameover';
       const activeP = players.filter(p => p.name !== 'Vazio');
-      const summary = activeP.map(p => `${p.name}: ❤️${Math.max(0, p.lives)} • ⭐${Math.floor(p.score)}`);
+      const mvpPlayer = [...activeP].sort((a, b) => (b.score * 100 + Math.max(0, b.lives) * 25) - (a.score * 100 + Math.max(0, a.lives) * 25))[0];
+      const summary = activeP.map(p => {
+        const isMvp = mvpPlayer && p.id === mvpPlayer.id;
+        return `${isMvp ? '👑 <b>[MVP]</b> ' : ''}${p.name}: ❤️${Math.max(0, p.lives)} • ⭐${Math.floor(p.score)}`;
+      });
       const awards = buildFunnyAwards();
+      if (mvpPlayer) {
+        awards.unshift(`👑 <b>MVP da Rodada:</b> ${mvpPlayer.name} (${Math.floor(mvpPlayer.score)} pts)`);
+        if (mvpPlayer.id === 0) {
+          userStats.coins += 3;
+          saveUserStats();
+        }
+      }
 
       if (winner) {
         if (seriesActive && winner.id >= 0 && winner.id < 4) {

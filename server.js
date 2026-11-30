@@ -231,6 +231,30 @@ io.on('connection', (socket) => {
     }
   });
 
+  socket.on('update_custom', (payload) => {
+    const code = socket.data.roomCode;
+    const slot = socket.data.slot;
+    const room = rooms.get(code);
+    if (!room || typeof slot !== 'number' || !room.slots[slot]) return;
+
+    const data = payload || {};
+    if (data.custom) room.slots[slot].custom = data.custom;
+    if (data.nickname) room.slots[slot].name = String(data.nickname).trim().substring(0, 12) || room.slots[slot].name;
+
+    if (slot >= 1) {
+      io.to(room.hostSocketId).emit('player_custom_updated', {
+        slot,
+        nickname: room.slots[slot].name,
+        custom: room.slots[slot].custom
+      });
+    }
+
+    io.to(code).emit('lobby_update', {
+      slots: buildLobbySlots(room),
+      config: room.config
+    });
+  });
+
   socket.on('start_game', (payload) => {
     const code = socket.data.roomCode;
     const room = rooms.get(code);
