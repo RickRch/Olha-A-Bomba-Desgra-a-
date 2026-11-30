@@ -69,12 +69,14 @@ function buildLobbySlots(room) {
       const charIdx = entry.custom && typeof entry.custom.charIdx === 'number'
         ? entry.custom.charIdx
         : (entry.custom && typeof entry.custom.colorIdx === 'number' ? entry.custom.colorIdx : idx);
+      const head = (entry.custom && entry.custom.head) || 'none';
       return {
         slot: idx,
         clientId: entry.clientId,
         name: entry.name || (idx === 0 ? 'P1 (Host)' : `P${idx + 1} (Amigo)`),
         charIdx,
         colorIdx: charIdx,
+        head,
         isHuman: true
       };
     }
@@ -84,6 +86,7 @@ function buildLobbySlots(room) {
       name: `Vaga ${idx + 1} (Bot)`,
       charIdx: idx,
       colorIdx: idx,
+      head: 'none',
       isHuman: false
     };
   });

@@ -1713,11 +1713,13 @@
     (MP.slots || []).forEach((s, idx) => {
       const charIdx = typeof s.charIdx === 'number' ? s.charIdx : (s.colorIdx || idx);
       const ch = CAST[charIdx % CAST.length] || CAST[idx];
+      const hatObj = ACCESSORIES.head.find(h => h.id === s.head);
+      const hatBadge = hatObj && hatObj.id !== 'none' ? ` ${hatObj.icon}` : '';
       const div = document.createElement('div');
       div.className = 'flex items-center justify-between px-3 py-2 rounded-xl border-2 border-indigo-950 ' + (s.isHuman ? 'bg-emerald-100' : 'bg-slate-100');
       div.innerHTML = `
         <div class="flex items-center gap-2">
-          <span class="text-base">${ch.badge}</span>
+          <span class="text-base">${ch.badge}${hatBadge}</span>
           <span class="font-bold text-sm text-indigo-950">${s.name}</span>
           <span class="text-[10px] font-bold text-indigo-700 bg-white/80 px-1.5 py-0.5 rounded-md border border-indigo-200">${ch.name}</span>
         </div>
@@ -1780,9 +1782,11 @@
   function syncLobbyCustomUpdate() {
     if (!MP.active || !MP.socket || !MP.socket.connected) return;
     const updatedCustom = normalizeCustom(config.custom[0], 0);
-    if (MP.role === 'host' && MP.slots[0]) {
-      MP.slots[0].charIdx = updatedCustom.charIdx;
-      MP.slots[0].colorIdx = updatedCustom.charIdx;
+    const myIdx = typeof MP.mySlot === 'number' ? MP.mySlot : 0;
+    if (MP.slots[myIdx]) {
+      MP.slots[myIdx].charIdx = updatedCustom.charIdx;
+      MP.slots[myIdx].colorIdx = updatedCustom.charIdx;
+      MP.slots[myIdx].head = updatedCustom.head;
     }
     MP.socket.emit('update_custom', {
       clientId: MP.myId,
@@ -1852,7 +1856,9 @@
       socket.on('lobby_update', (data) => {
         if (data && data.slots) {
           MP.slots = data.slots;
-          if (gameState === 'menu') renderLobbyModal();
+          if (!document.getElementById('lobbyModal').classList.contains('hidden')) {
+            renderLobbyModal();
+          }
         }
       });
 
@@ -1929,7 +1935,9 @@
             config.mode = data.config.mode || config.mode;
             config.difficulty = data.config.difficulty || config.difficulty;
           }
-          if (gameState === 'menu') renderLobbyModal();
+          if (!document.getElementById('lobbyModal').classList.contains('hidden')) {
+            renderLobbyModal();
+          }
         }
       });
 
