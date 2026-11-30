@@ -2667,7 +2667,8 @@
     else if (p.curse === 'fast') effectiveSpeed *= 1.48;
 
     const step = effectiveSpeed * dt;
-    const rad = 16;
+    // Caixa de colisão enxuta (27px dentro de corredor de 50px) para curvas super fluidas
+    const rad = 13.5;
 
     const myC = Math.floor(p.x / TILE_SIZE);
     const myR = Math.floor(p.y / TILE_SIZE);
@@ -2692,20 +2693,31 @@
       return corners.every(([cx, cy]) => !isTileSolid(Math.floor(cx / TILE_SIZE), Math.floor(cy / TILE_SIZE), curCell));
     };
 
+    // Deslize de quina inteligente (alinha ao corredor livre mesmo segurando diagonal)
+    let movedX = false;
     const nextX = p.x + dx * step;
-    if (canStand(nextX, p.y)) {
+    if (dx !== 0 && canStand(nextX, p.y)) {
       p.x = nextX;
+      movedX = true;
     } else if (dx !== 0) {
+      const targetC = myC + Math.sign(dx);
       const centerY = (myR + 0.5) * TILE_SIZE;
-      if (Math.abs(p.y - centerY) > 2) p.y += Math.sign(centerY - p.y) * Math.min(step, Math.abs(p.y - centerY));
+      if (!isTileSolid(targetC, myR, curCell) && Math.abs(p.y - centerY) > 1.5 && Math.abs(p.y - centerY) < TILE_SIZE * 0.65) {
+        p.y += Math.sign(centerY - p.y) * Math.min(step * 1.15, Math.abs(p.y - centerY));
+        if (canStand(nextX, p.y)) { p.x = nextX; movedX = true; }
+      }
     }
 
     const nextY = p.y + dy * step;
-    if (canStand(p.x, nextY)) {
+    if (dy !== 0 && canStand(p.x, nextY)) {
       p.y = nextY;
-    } else if (dy !== 0) {
+    } else if (dy !== 0 && !movedX) {
+      const targetR = myR + Math.sign(dy);
       const centerX = (myC + 0.5) * TILE_SIZE;
-      if (Math.abs(p.x - centerX) > 2) p.x += Math.sign(centerX - p.x) * Math.min(step, Math.abs(p.x - centerX));
+      if (!isTileSolid(myC, targetR, curCell) && Math.abs(p.x - centerX) > 1.5 && Math.abs(p.x - centerX) < TILE_SIZE * 0.65) {
+        p.x += Math.sign(centerX - p.x) * Math.min(step * 1.15, Math.abs(p.x - centerX));
+        if (canStand(p.x, nextY)) p.y = nextY;
+      }
     }
 
     p.walkPhase += dt * 14;
@@ -3009,14 +3021,14 @@
         if (inDanger && !dangerMap.has(`${cur.c},${cur.r}`) && cur.firstDir) {
           chosenDir = cur.firstDir;
           break;
-        }
-        if (!inDanger && cur.firstDir) {
-          const hasPowerup = powerups.some(pu => pu.c === cur.c && pu.r === cur.r && pu.type !== 'skull');
-          const hasCoin = coins.some(cn => cn.c === cur.c && cn.r === cur.r);
-          const hasZone = greenZones.some(z => z.c === cur.c && z.r === cur.r);
-          if (hasPowerup || hasCoin || hasZone) {
-            chosenDir = cur.firstDir;
-            break;
+          if (i === MP.mySlot) {
+            const dist = Math.hypot(sp.x - lp.x, sp.y - lp.y);
+            if (dist > 68) { lp.x = sp.x; lp.y = sp.y; }
+            else if (dist > 14) { lp.x += (sp.x - lp.x) * 0.16; lp.y += (sp.y - lp.y) * 0.16; }
+          } else {
+            lp.x += (sp.x - lp.x) * 0.55;
+            lp.y += (sp.y - lp.y) * 0.55;
+            lp.walkPhase = sp.walkPhase;
           }
         }
         const dirs = [[1, 0], [-1, 0], [0, 1], [0, -1]].sort(() => Math.random() - 0.5);
