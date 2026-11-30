@@ -7,7 +7,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <link rel="manifest" href="/manifest.json" />
-  <title>OLHA BOMBA, DESGRAÇA! - Edição Hero-Bomber v3.0</title>
+  <title>OLHA BOMBA, DESGRAÇA! - Edição Hero-Bomber v3.1</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -231,7 +231,7 @@
   <div id="menuScreen" class="w-full max-w-6xl px-2 sm:px-4 pt-1 flex flex-col gap-3.5">
     <header class="text-center py-1">
       <div class="inline-flex flex-wrap items-center justify-center gap-2 bg-gradient-to-r from-amber-300 via-yellow-300 to-orange-300 border-[3px] border-indigo-950 px-4 py-1 rounded-full text-xs font-bold uppercase tracking-wider shadow-[0_4px_0_#1e1b4b] mb-1.5">
-        <span>⚡ Edição Hero-Bomber v3.0 • Poderes Exclusivos + Fantasma + MD3</span>
+        <span>⚡ Edição Hero-Bomber v3.1 • Poderes Exclusivos + Fantasma + MD3</span>
         <button id="openTutorialBtn" class="bg-indigo-950 text-yellow-300 px-2 py-0.5 rounded-full text-[10px] hover:brightness-125">❓ Como Jogar</button>
       </div>
       <h1 class="logo-float title-stroke text-3xl sm:text-5xl md:text-6xl font-bold text-yellow-300 tracking-wide">
@@ -543,7 +543,7 @@
     </div>
   </div>
 
-  <!-- ==================== MODAL DE LOJA GRATUITA (MOEDAS DA ARENA) ==================== -->
+  <!-- ==================== MODAL DE LOJA GRATUITA ==================== -->
   <div id="shopModal" class="hidden fixed inset-0 bg-indigo-950/70 backdrop-blur-sm flex items-center justify-center p-4 z-50">
     <div class="panel-cartoon rounded-3xl p-6 max-w-md w-full">
       <div class="flex justify-between items-center mb-2">
@@ -1059,7 +1059,6 @@
   let lastHudSignature = '';
   let screenShake = 0;
 
-  // Placar MD3 (Melhor de 3)
   let seriesScores = [0, 0, 0, 0];
   let seriesActive = false;
 
@@ -1404,7 +1403,6 @@
         }
       });
 
-      // Efeitos de estado sobre o sprite real
       if (o.zombie) {
         targetCtx.fillStyle = 'rgba(34, 197, 94, 0.35)';
         targetCtx.beginPath(); targetCtx.arc(x, y, radius * 1.2, 0, Math.PI * 2); targetCtx.fill();
@@ -2177,8 +2175,10 @@
 
   // ==================== 8. CONTROLES (TECLADO + ANALÓGICO + PODER) ====================
   const keys = {};
+  const lastDirKeyTs = { up: 0, down: 0, left: 0, right: 0 };
   const touchStick = { active: false, pointerId: null, dx: 0, dy: 0 };
   let lastTouchBombTs = 0;
+  let lastSentDirSig = '';
 
   function getMyMovementVector() {
     if (touchStick.active) {
@@ -2188,27 +2188,35 @@
     const left = !!(keys['KeyA'] || keys['ArrowLeft']);
     const down = !!(keys['KeyS'] || keys['ArrowDown']);
     const up = !!(keys['KeyW'] || keys['ArrowUp']);
-    return {
-      dx: (right ? 1 : 0) - (left ? 1 : 0),
-      dy: (down ? 1 : 0) - (up ? 1 : 0)
-    };
+
+    let dx = 0;
+    if (right && left) dx = lastDirKeyTs.right >= lastDirKeyTs.left ? 1 : -1;
+    else dx = (right ? 1 : 0) - (left ? 1 : 0);
+
+    let dy = 0;
+    if (down && up) dy = lastDirKeyTs.down >= lastDirKeyTs.up ? 1 : -1;
+    else dy = (down ? 1 : 0) - (up ? 1 : 0);
+
+    return { dx, dy };
   }
 
   function getMyMovementKeys() {
     const v = getMyMovementVector();
     return {
-      up: v.dy < -0.28,
-      down: v.dy > 0.28,
-      left: v.dx < -0.28,
-      right: v.dx > 0.28
+      up: v.dy < -0.22,
+      down: v.dy > 0.22,
+      left: v.dx < -0.22,
+      right: v.dx > 0.22
     };
   }
 
   function sendClientInputNow(bombPressed, powerPressed) {
     if (!MP.active || MP.role !== 'client' || !MP.socket || !MP.socket.connected) return;
+    const mk = getMyMovementKeys();
+    lastSentDirSig = `${mk.up ? 1 : 0}${mk.down ? 1 : 0}${mk.left ? 1 : 0}${mk.right ? 1 : 0}`;
     MP.socket.emit('player_input', {
       clientId: MP.myId,
-      keys: getMyMovementKeys(),
+      keys: mk,
       bomb: !!bombPressed,
       power: !!powerPressed
     });
@@ -2234,6 +2242,14 @@
     const wasDown = !!keys[e.code];
     keys[e.code] = true;
 
+    if (!wasDown) {
+      const now = performance.now();
+      if (e.code === 'KeyW' || e.code === 'ArrowUp') lastDirKeyTs.up = now;
+      else if (e.code === 'KeyS' || e.code === 'ArrowDown') lastDirKeyTs.down = now;
+      else if (e.code === 'KeyA' || e.code === 'ArrowLeft') lastDirKeyTs.left = now;
+      else if (e.code === 'KeyD' || e.code === 'ArrowRight') lastDirKeyTs.right = now;
+    }
+
     if (e.code === 'Escape' && (gameState === 'playing' || gameState === 'paused')) {
       togglePause();
       return;
@@ -2244,7 +2260,7 @@
     if (MP.active && MP.role === 'client') {
       const isBombKey = (e.code === 'Space' || e.code === 'Enter') && !wasDown;
       const isPowerKey = (e.code === 'KeyE' || e.code === 'ShiftLeft' || e.code === 'ShiftRight') && !wasDown;
-      if (isBombKey || isPowerKey) sendClientInputNow(isBombKey, isPowerKey);
+      sendClientInputNow(isBombKey, isPowerKey);
     } else {
       if (e.code === 'Space' && !wasDown && players[0]) triggerPlayerAction(players[0]);
       if ((e.code === 'KeyE' || e.code === 'ShiftLeft') && !wasDown && players[0]) triggerHeroPower(players[0]);
@@ -2258,6 +2274,10 @@
     if (gameState === 'playing' && MP.active && MP.role === 'client') {
       sendClientInputNow(false, false);
     }
+  });
+
+  window.addEventListener('blur', () => {
+    for (const k in keys) keys[k] = false;
   });
 
   // ==================== 9. GERAÇÃO DO MAPA & HEROIS ====================
@@ -2396,7 +2416,6 @@
       usedCast.add(custom.charIdx);
       const hero = CAST[custom.charIdx] || CAST[0];
 
-      // Aplica Passivas Exclusivas + Modos
       let baseSpeed = 145 + (hero.id === 'pimentinha' ? 18 : 0);
       if (config.mutators.speed2x) baseSpeed *= 1.45;
       let baseRange = 2 + (hero.id === 'tita' ? 1 : 0);
@@ -2501,7 +2520,6 @@
     const r = Math.floor(p.y / TILE_SIZE);
 
     if (hero.id === 'zecaju') {
-      // Planta bomba de fragmentação (solta 2 mini-castanhas ao explodir)
       if (bombs.some(b => b.c === c && b.r === r)) return;
       p.powerCd = hero.powerCd;
       bombs.push({
@@ -2517,7 +2535,6 @@
       triggerSfx('skill');
       spawnFloatingText(p.x, p.y, '🌶️ RASTRO ARDIDO!', '#ef4444');
     } else if (hero.id === 'sirilele') {
-      // Pinote/Dash lateral ou na direção atual de 2 casas
       const dx = p.dirX || 1;
       const dy = p.dirY || 0;
       let destX = p.x, destY = p.y;
@@ -2536,7 +2553,6 @@
       triggerSfx('skill');
       spawnFloatingText(p.x, p.y, '🦀 PINOTE!', '#fb7185');
     } else if (hero.id === 'milagrosa') {
-      // Ativa escudo divino instantâneo
       p.powerCd = hero.powerCd;
       p.shield = true;
       p.invuln = Math.max(p.invuln, 1.5);
@@ -2573,7 +2589,6 @@
         spawnFloatingText((tc + 0.5) * TILE_SIZE, (tr + 0.5) * TILE_SIZE, '🌵 ESPINHOS!', '#4ade80');
       }
     } else if (hero.id === 'tapi') {
-      // Arremessa bomba sob os pés ou planta e arremessa
       let bombUnder = bombs.find(b => b.c === c && b.r === r);
       if (!bombUnder) {
         bombUnder = {
@@ -2612,7 +2627,6 @@
   function movePlayerWithSlide(p, dx, dy, dt) {
     if (p.trapped > 0) return;
 
-    // Fantasma Vingativo anda livremente pelas bordas/arena
     if (p.isGhost) {
       if (dx === 0 && dy === 0) return;
       const mag = Math.hypot(dx, dy);
@@ -2626,7 +2640,6 @@
 
     const hero = CAST[p.custom.charIdx] || CAST[0];
 
-    // Piso escorregadio na Serra Fria (Sururu é imune!)
     if (currentArena.effect === 'ice' && hero.id !== 'sururu') {
       if (dx !== 0 || dy !== 0) {
         p.vx += (dx - p.vx) * Math.min(1, dt * 6);
@@ -2660,7 +2673,6 @@
     const myR = Math.floor(p.y / TILE_SIZE);
     const curCell = { c: myC, r: myR };
 
-    // Chute de bomba
     if (p.canKick) {
       const targetC = myC + Math.sign(dx);
       const targetR = myR + Math.sign(dy);
@@ -2698,7 +2710,6 @@
 
     p.walkPhase += dt * 14;
 
-    // Rastro Ardido da Pimentinha
     if (p.fireTrailTimer > 0) {
       const nc = Math.floor(p.x / TILE_SIZE);
       const nr = Math.floor(p.y / TILE_SIZE);
@@ -2707,7 +2718,6 @@
       }
     }
 
-    // Portais
     if (portals.length === 2 && p.portalCd <= 0) {
       const cNow = Math.floor(p.x / TILE_SIZE);
       const rNow = Math.floor(p.y / TILE_SIZE);
@@ -2730,7 +2740,6 @@
   function triggerPlayerAction(p) {
     if (!p || p.trapped > 0 || p.bombCooldown > 0 || countdownTimer > 0) return;
 
-    // Fantasma Vingativo arremessa bomba a cada 8s!
     if (p.isGhost) {
       const tc = Math.max(1, Math.min(COLS - 2, Math.floor(p.x / TILE_SIZE)));
       const tr = Math.max(1, Math.min(ROWS - 2, Math.floor(p.y / TILE_SIZE)));
@@ -2751,7 +2760,6 @@
     const c = Math.floor(p.x / TILE_SIZE);
     const r = Math.floor(p.y / TILE_SIZE);
 
-    // Detonador Remoto (explode todas as bombas remotas do jogador)
     if (p.hasRemote) {
       const myRemotes = bombs.filter(b => b.ownerId === p.id && b.isRemote);
       if (myRemotes.length > 0) {
@@ -2761,7 +2769,6 @@
       }
     }
 
-    // Luva de Arremesso (pega bomba sob o pé e joga por cima dos blocos)
     if (p.canThrow) {
       const bombUnder = bombs.find(b => b.c === c && b.r === r && !b.isMine);
       if (bombUnder) {
@@ -2772,7 +2779,6 @@
       }
     }
 
-    // Armas especiais
     if (p.weapon === 'flamethrower' && p.weaponAmmo > 0) {
       p.weaponAmmo--;
       p.bombCooldown = 0.35;
@@ -2824,7 +2830,6 @@
       return;
     }
 
-    // Bomba normal
     const activeBombs = bombs.filter(b => b.ownerId === p.id && !b.isMine).length;
     if (activeBombs >= p.maxBombs) return;
     if (bombs.some(b => b.c === c && b.r === r)) return;
@@ -2879,7 +2884,6 @@
     spawnParticles((c + 0.5) * TILE_SIZE, (r + 0.5) * TILE_SIZE, b.isBubble ? '#38bdf8' : '#fb923c', 12);
     spawnShockwave((c + 0.5) * TILE_SIZE, (r + 0.5) * TILE_SIZE, (b.range + 0.7) * TILE_SIZE);
 
-    // Chuva de Castanha do Zé Caju: solta 2 mini-castanhas para os lados!
     if (b.isCluster) {
       [[1, 0], [-1, 0]].forEach(([dc, dr]) => {
         const tc = Math.max(1, Math.min(COLS - 2, c + dc * 2));
@@ -2978,7 +2982,6 @@
 
   function updateAI(p, dt, dangerMap) {
     if (p.isGhost) {
-      // Fantasma bot caça o jogador vivo mais próximo e joga bomba
       const target = players.find(o => o.alive && !o.isGhost);
       if (target) {
         const dx = Math.sign(target.x - p.x);
@@ -3078,6 +3081,11 @@
 
     if (MP.active && MP.role === 'client') {
       const me = players[MP.mySlot];
+      const mk = getMyMovementKeys();
+      const dirSig = `${mk.up ? 1 : 0}${mk.down ? 1 : 0}${mk.left ? 1 : 0}${mk.right ? 1 : 0}`;
+      if (dirSig !== lastSentDirSig) {
+        sendClientInputNow(false, false);
+      }
       if (me && (me.alive || me.isGhost)) {
         const v = getMyMovementVector();
         movePlayerWithSlide(me, v.dx, v.dy, dt);
@@ -3091,7 +3099,7 @@
     if (blackoutTimer > 0) blackoutTimer = Math.max(0, blackoutTimer - dt);
 
     eventTimer -= dt;
-    if (eventTimer <= 0 && timeLeft > 32) {
+    if (eventTimer <= 0 && timeLeft > 35) {
       eventTimer = 28;
       triggerRandomArenaEvent();
     }
@@ -3259,7 +3267,6 @@
         const b = players[j];
         if (!b.alive || b.isGhost) continue;
         if (Math.hypot(a.x - b.x, a.y - b.y) < 28) {
-          // Maldição Caveira
           if (a.curse && !b.curse) {
             b.curse = a.curse;
             b.curseTimer = Math.max(3.5, a.curseTimer);
@@ -3269,14 +3276,12 @@
             triggerSfx('bubble');
             spawnFloatingText(b.x, b.y, '💀 PEGOU O AZAR!', '#a855f7');
           }
-          // Batata Quente
           if (config.mode === 'hotpotato' && hotPotatoHolderId === a.id && b.invuln <= 0) {
             hotPotatoHolderId = b.id;
             b.invuln = 1.0;
             triggerSfx('kick');
             spawnFloatingText(b.x, b.y, '🥔 PASSOU A BATATA!', '#f97316');
           }
-          // Passiva do Mandacaru (empurrão de espinho)
           const heroA = CAST[a.custom.charIdx] || CAST[0];
           if (heroA.id === 'mandacaru' && b.invuln <= 0) {
             b.trapped = Math.max(b.trapped, 0.5);
@@ -3287,7 +3292,7 @@
       }
     }
 
-    // Bombas (incluindo Bomba Coração Teleguiada da Tita!)
+    // Bombas
     for (let i = bombs.length - 1; i >= 0; i--) {
       const b = bombs[i];
 
@@ -3352,7 +3357,6 @@
         if (Math.floor(p.x / TILE_SIZE) === ex.c && Math.floor(p.y / TILE_SIZE) === ex.r) {
           const hero = CAST[p.custom.charIdx] || CAST[0];
 
-          // Bomba de Bolha do Sururu prende em vez de tirar vida
           if (ex.isBubble && hero.id !== 'sururu') {
             p.trapped = 2.5;
             p.invuln = 2.6;
@@ -3372,7 +3376,6 @@
             triggerSfx('hit');
             spawnFloatingText(p.x, p.y, '🛹 SKATE QUEBROU!', '#2dd4bf');
           } else if (hero.id === 'milagrosa' && p.powerCd <= 0 && p.lives === 1) {
-            // Exclusivo da Milagrosa: Anjo da Guarda salva da morte!
             p.powerCd = hero.powerCd;
             p.x = (p.spawnC + 0.5) * TILE_SIZE;
             p.y = (p.spawnR + 0.5) * TILE_SIZE;
@@ -3405,7 +3408,6 @@
                 killer.lastKillTs = nowMs;
                 if (killer.id === 0) { userStats.kills++; saveUserStats(); }
 
-                // Se Fantasma Vingativo explodir alguém, volta à vida!
                 if (killer.isGhost) {
                   killer.isGhost = false;
                   killer.alive = true;
@@ -3760,7 +3762,7 @@
       ctx.fillText('💰', cx, cy + 1);
     }
 
-    // 7. Bombas com Skins!
+    // 7. Bombas com Skins
     const allBombs = [...bombs, ...MP.localPredictedBombs];
     for (const b of allBombs) {
       const pulse = 1 + Math.sin(Date.now() * 0.018) * 0.1;
@@ -3994,7 +3996,7 @@
     document.getElementById('hudModeBadge').textContent = `${modeObj.icon} ${modeObj.name}`;
 
     const hudEl = document.getElementById('hudPlayers');
-    hudEl.innerHTML = players.filter(p => p.name !== 'Vazio').map((p, idx) => {
+    hudEl.innerHTML = players.filter(p => p.name !== 'Vazio').map((p) => {
       const ch = CAST[p.custom.charIdx] || CAST[0];
       const isMe = MP.active ? p.id === MP.mySlot : p.id === 0;
       return `<div class="flex items-center gap-1.5 px-2 py-1 rounded-xl border-2 ${isMe ? 'border-amber-500 bg-amber-50' : 'border-indigo-950 bg-white'} ${!p.alive && !p.isGhost ? 'opacity-45 grayscale' : ''}">
@@ -4212,7 +4214,6 @@
     const cur = normalizeCustom(config.custom[config.editingPlayer], config.editingPlayer);
     config.custom[config.editingPlayer] = cur;
 
-    // Grade dos 8 Personagens
     const charGrid = document.getElementById('characterGrid');
     if (charGrid) {
       charGrid.innerHTML = '';
@@ -4237,7 +4238,6 @@
       });
     }
 
-    // Mutadores
     const mutList = document.getElementById('mutatorsList');
     if (mutList) {
       const mutDefs = [
@@ -4261,7 +4261,6 @@
       });
     }
 
-    // Modos
     const modeList = document.getElementById('modeList');
     modeList.innerHTML = '';
     MODES.forEach(m => {
@@ -4277,7 +4276,6 @@
       modeList.appendChild(btn);
     });
 
-    // Arenas
     const arenaList = document.getElementById('arenaList');
     arenaList.innerHTML = '';
     ARENAS.forEach(a => {
@@ -4292,7 +4290,6 @@
       arenaList.appendChild(btn);
     });
 
-    // Skins de Bomba
     const bombSkinList = document.getElementById('bombSkinList');
     if (bombSkinList) {
       bombSkinList.innerHTML = '';
@@ -4309,7 +4306,6 @@
       });
     }
 
-    // Expressões
     const faceList = document.getElementById('faceList');
     faceList.innerHTML = '';
     FACES.forEach((f, idx) => {
@@ -4464,7 +4460,6 @@
     }
     try { srvInp.value = localStorage.getItem(SERVER_URL_KEY) || defaultSrv; } catch (e) { srvInp.value = defaultSrv; }
 
-    // Botões do Menu
     document.getElementById('p1ModeBtn').addEventListener('click', () => { sfx.playClick(); config.humanPlayers = 1; renderMenuUI(); });
     document.getElementById('p2ModeBtn').addEventListener('click', () => { sfx.playClick(); config.humanPlayers = 2; renderMenuUI(); });
     document.getElementById('diffEasyBtn').addEventListener('click', () => { sfx.playClick(); config.difficulty = 'easy'; renderMenuUI(); });
@@ -4491,7 +4486,6 @@
       });
     });
 
-    // Multiplayer & Modais
     document.getElementById('createRoomBtn').addEventListener('click', createOnlineRoom);
     document.getElementById('joinRoomBtn').addEventListener('click', joinOnlineRoom);
     document.getElementById('refreshRoomsBtn').addEventListener('click', fetchPublicRooms);
@@ -4539,7 +4533,6 @@
       }
     });
 
-    // HUD & Overlays
     document.getElementById('voiceBtn').addEventListener('click', () => {
       sfx.voiceEnabled = !sfx.voiceEnabled;
       document.getElementById('voiceBtn').textContent = sfx.voiceEnabled ? '🗣️' : '🤐';
@@ -4565,16 +4558,15 @@
     document.getElementById('overlayRestartBtn').addEventListener('click', () => { sfx.playClick(); startGame(false); });
     document.getElementById('overlayMenuBtn').addEventListener('click', returnToMenu);
 
-    // Emotes
     document.querySelectorAll('.emote-btn').forEach(btn => {
       btn.addEventListener('click', () => sendEmote(btn.dataset.emote));
     });
 
-    // Analógico Virtual Arcade
+    // Analógico Virtual Arcade (Multi-touch blindado)
     const joyBase = document.getElementById('joystickBase');
     const joyKnob = document.getElementById('joystickKnob');
     const MAX_STICK_RADIUS = 38;
-    const DEAD_ZONE = 0.2;
+    const DEAD_ZONE = 0.14;
 
     function updateJoystickFromClientPoint(clientX, clientY) {
       if (!joyBase || !joyKnob) return;
@@ -4622,25 +4614,21 @@
         touchStick.active = true;
         touchStick.pointerId = e.pointerId;
         if (joyKnob) joyKnob.classList.add('dragging');
-        try { joyBase.setPointerCapture(e.pointerId); } catch (err) {}
         updateJoystickFromClientPoint(e.clientX, e.clientY);
         if (MP.active && MP.role === 'client') sendClientInputNow(false, false);
       });
 
-      joyBase.addEventListener('pointermove', (e) => {
-        if (e.pointerId !== touchStick.pointerId) return;
-        e.preventDefault();
+      window.addEventListener('pointermove', (e) => {
+        if (!touchStick.active || e.pointerId !== touchStick.pointerId) return;
         updateJoystickFromClientPoint(e.clientX, e.clientY);
-      });
+      }, { passive: true });
 
       const endStick = (e) => {
-        if (e.pointerId !== touchStick.pointerId) return;
-        e.preventDefault();
+        if (!touchStick.active || e.pointerId !== touchStick.pointerId) return;
         resetJoystick();
       };
-      joyBase.addEventListener('pointerup', endStick);
-      joyBase.addEventListener('pointercancel', endStick);
-      joyBase.addEventListener('lostpointercapture', resetJoystick);
+      window.addEventListener('pointerup', endStick);
+      window.addEventListener('pointercancel', endStick);
     }
 
     // Botão Touch de Bomba
@@ -4693,14 +4681,12 @@
     renderMenuUI();
     requestAnimationFrame(gameLoop);
 
-    // Mostra Tutorial na primeira visita
     try {
       if (!localStorage.getItem(TUTORIAL_SEEN_KEY)) {
         document.getElementById('tutorialModal').classList.remove('hidden');
       }
     } catch (e) {}
 
-    // Auto-entrar se vier de Link de Convite
     try {
       const params = new URLSearchParams(window.location.search);
       const salaParam = (params.get('sala') || '').trim().toUpperCase();
