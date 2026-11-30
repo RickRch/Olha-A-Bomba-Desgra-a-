@@ -1,9 +1,9 @@
 /**
- * OLHA BOMBA, DESGRAÇA! - Servidor Multiplayer (Node.js + Express + Socket.IO)
- * -----------------------------------------------------------------------------
- * - Serve o jogo (olha_bomba_desgraca.html) diretamente na rota "/"
- * - Serve também a pasta /personagens caso os sprites PNG dos ZIPs sejam colocados lá
- * - Gerencia salas de até 4 jogadores (1 Host + até 3 Clientes)
+ * OLHA BOMBA, DESGRAÇA! - Servidor Multiplayer v3.0 (Node.js + Express + Socket.IO)
+ * ----------------------------------------------------------------------------------
+ * - Serve o jogo (olha_bomba_desgraca.html) e o PWA (/manifest.json)
+ * - Serve a pasta /personagens com os sprites oficiais
+ * - Gerencia salas de até 4 jogadores com Host Migration automática
  */
 
 const express = require('express');
@@ -89,8 +89,24 @@ function buildLobbySlots(room) {
   });
 }
 
-// ==================== ROTAS HTTP ====================
+// ==================== ROTAS HTTP & PWA ====================
 app.use('/personagens', express.static(path.join(__dirname, 'personagens')));
+
+app.get('/manifest.json', (req, res) => {
+  const manifestPath = path.join(__dirname, 'manifest.json');
+  if (fs.existsSync(manifestPath)) {
+    res.sendFile(manifestPath);
+  } else {
+    res.json({
+      name: 'Olha Bomba, Desgraça!',
+      short_name: 'Olha Bomba!',
+      start_url: '/',
+      display: 'standalone',
+      background_color: '#1e1142',
+      theme_color: '#3b1d6e'
+    });
+  }
+});
 
 app.get('/', (req, res) => {
   const gamePath = path.join(__dirname, 'olha_bomba_desgraca.html');
@@ -107,7 +123,7 @@ app.get('/', (req, res) => {
 app.get('/health', (req, res) => {
   res.json({
     ok: true,
-    game: 'Olha Bomba, Desgraça!',
+    game: 'Olha Bomba, Desgraça! v3.0 Hero-Bomber',
     activeRooms: rooms.size,
     uptimeSeconds: Math.floor(process.uptime())
   });
@@ -258,7 +274,8 @@ io.on('connection', (socket) => {
       slot: socket.data.slot,
       clientId: data.clientId,
       keys: data.keys,
-      bomb: !!data.bomb
+      bomb: !!data.bomb,
+      power: !!data.power
     });
   });
 
@@ -317,9 +334,27 @@ io.on('connection', (socket) => {
     if (!room) return;
 
     if (room.hostSocketId === socket.id) {
-      console.log(`[SALA ${code}] Host saiu. Sala encerrada.`);
-      socket.to(code).emit('room_closed', { reason: 'O Host encerrou a sala.' });
-      rooms.delete(code);
+      // Host Migration: procura o próximo jogador conectado na sala para assumir o comando!
+      const nextIdx = room.slots.findIndex((s, i) => i >= 1 && s !== null);
+      if (nextIdx !== -1) {
+        const promoted = room.slots[nextIdx];
+        room.slots[0] = { ...promoted, slot: 0 };
+        room.slots[nextIdx] = null;
+        room.hostSocketId = promoted.socketId;
+
+        const nextSocket = io.sockets.sockets.get(promoted.socketId);
+        if (nextSocket) nextSocket.data.slot = 0;
+
+        console.log(`[SALA ${code}] Host Migration -> ${promoted.name} agora é o novo Host!`);
+        io.to(code).emit('host_migrated', { newHostSocketId: promoted.socketId });
+        io.to(code).emit('lobby_update', {
+          slots: buildLobbySlots(room),
+          config: room.config
+        });
+      } else {
+        console.log(`[SALA ${code}] Host saiu e não havia outros jogadores. Sala encerrada.`);
+        rooms.delete(code);
+      }
     } else {
       const idx = room.slots.findIndex((s) => s && s.socketId === socket.id);
       if (idx >= 1) {
@@ -344,7 +379,7 @@ io.on('connection', (socket) => {
 
 server.listen(PORT, () => {
   console.log('====================================================');
-  console.log(`💣 OLHA BOMBA, DESGRAÇA! - Servidor rodando!`);
+  console.log(`💣 OLHA BOMBA, DESGRAÇA! v3.0 - Servidor rodando!`);
   console.log(`🌐 Acesse: http://localhost:${PORT}`);
   console.log('====================================================');
 });

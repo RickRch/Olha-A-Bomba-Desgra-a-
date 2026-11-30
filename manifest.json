@@ -1,0 +1,17 @@
+{
+  "name": "Olha Bomba, Desgraça! - Hero-Bomber",
+  "short_name": "Olha Bomba!",
+  "description": "Jogo de arena explosivo com elenco nordestino, poderes exclusivos e multiplayer online!",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#1e1142",
+  "theme_color": "#3b1d6e",
+  "icons": [
+    {
+      "src": "/personagens/zecaju/preview/zecaju_preview_noshadow.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
