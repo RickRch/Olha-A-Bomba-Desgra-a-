@@ -23,7 +23,7 @@
       overflow-x: hidden;
     }
 
-    /* Bandeirinhas Juninas Animadas no Topo */
+    // Bandeirinhas Juninas Animadas no Topo
     .bunting-bar {
       width: 100%;
       height: 22px;
@@ -586,38 +586,47 @@
       badge: '🥥',
       hex: '#f8fafc',
       dark: '#94a3b8',
-      accent: '#38bdf8',
-      bio: 'Tapioca fofinha e recheada de pólvora! Doce por fora, caos por dentro.',
-      quote: '"Quer tapioca de queijo ou de dinamite?"',
-      killLines: ['recheou com pólvora', 'virou tapioca crocante']
+      accent: '#f59e0b',
+      bio: 'Branquinha, quentinha e recheada de pólvora! Corre liso pela arena.',
+      quote: '"Tapioquinha com coco e dinamite na chapa!"',
+      killLines: ['virou na chapa', 'recheou de pólvora']
     }
   ];
 
-  // Carregador opcional de sprites reais se a pasta /personagens/ estiver hospedada
+  // Polyfill seguro para roundRect em navegadores mais antigos
+  if (typeof CanvasRenderingContext2D !== 'undefined' && !CanvasRenderingContext2D.prototype.roundRect) {
+    CanvasRenderingContext2D.prototype.roundRect = function (x, y, w, h, r) {
+      const rad = Math.min(Array.isArray(r) ? r[0] : (r || 0), Math.abs(w) / 2, Math.abs(h) / 2);
+      this.moveTo(x + rad, y);
+      this.arcTo(x + w, y, x + w, y + h, rad);
+      this.arcTo(x + w, y + h, x, y + h, rad);
+      this.arcTo(x, y + h, x, y, rad);
+      this.arcTo(x, y, x + w, y, rad);
+      this.closePath();
+      return this;
+    };
+  }
+
+  // Carregador automático dos PNGs reais quando a pasta /personagens/ estiver no GitHub/servidor
   const SPRITE_CACHE = {};
-  function getCharacterSprite(charId, anim) {
-    const key = `${charId}_${anim}`;
-    if (SPRITE_CACHE[key]) return SPRITE_CACHE[key];
+  function loadCachedImg(src) {
+    if (SPRITE_CACHE[src]) return SPRITE_CACHE[src];
     const img = new Image();
     const record = { img, loaded: false, failed: false };
-    img.onload = () => { record.loaded = true; };
+    img.onload = () => { record.loaded = true; if (gameState === 'menu') drawPreview(); };
     img.onerror = () => { record.failed = true; };
-    img.src = `personagens/${charId}/spritesheets/${charId}_${anim}.png`;
-    SPRITE_CACHE[key] = record;
+    img.src = src;
+    SPRITE_CACHE[src] = record;
     return record;
+  }
+
+  function getCharacterSprite(charId, anim) {
+    return loadCachedImg(`personagens/${charId}/spritesheets/${charId}_${anim}.png`);
   }
 
   function getAccOverlaySprite(charId, anim, accId) {
     if (!accId || accId === 'none') return null;
-    const key = `${charId}_${anim}_acc_${accId}`;
-    if (SPRITE_CACHE[key]) return SPRITE_CACHE[key];
-    const img = new Image();
-    const record = { img, loaded: false, failed: false };
-    img.onload = () => { record.loaded = true; };
-    img.onerror = () => { record.failed = true; };
-    img.src = `personagens/${charId}/accessories/overlays/${anim}/${charId}_${anim}_acc_${accId}.png`;
-    SPRITE_CACHE[key] = record;
-    return record;
+    return loadCachedImg(`personagens/${charId}/accessories/overlays/${anim}/${charId}_${anim}_acc_${accId}.png`);
   }
 
   const FACES = [
@@ -1247,17 +1256,19 @@
       const fw = spr.img.width / cols;
       const fh = spr.img.height / rows;
       const frameIdx = Math.floor((Date.now() / 110) % cols);
-      const drawW = radius * 3.6;
+      const drawW = radius * 5.6;
       const drawH = drawW * (fh / fw);
+      const offX = x - drawW / 2;
+      const offY = y - drawH * 0.68;
       targetCtx.save();
       if (o.invuln && Math.floor(Date.now() / 80) % 2 === 0) targetCtx.globalAlpha = 0.5;
-      targetCtx.drawImage(spr.img, frameIdx * fw, 0, fw, fh, x - drawW / 2, y - drawH * 0.62, drawW, drawH);
+      targetCtx.drawImage(spr.img, frameIdx * fw, 0, fw, fh, offX, offY, drawW, drawH);
 
       // Sobreposição dos acessórios reais do ZIP
       [c.head, c.faceAcc, c.arms, c.feet].forEach(accId => {
         const accSpr = getAccOverlaySprite(charObj.id, animName, accId);
         if (accSpr && accSpr.loaded && !accSpr.failed) {
-          targetCtx.drawImage(accSpr.img, frameIdx * fw, 0, fw, fh, x - drawW / 2, y - drawH * 0.62, drawW, drawH);
+          targetCtx.drawImage(accSpr.img, frameIdx * fw, 0, fw, fh, offX, offY, drawW, drawH);
         }
       });
       targetCtx.restore();
@@ -3755,7 +3766,7 @@
 
     const cur = config.custom[config.editingPlayer];
 
-    // Grid dos 8 Personagens do Elenco
+    // Grid dos 8 Personagens do Elenco (usa preview PNG real se /personagens/ estiver no servidor)
     const charGrid = document.getElementById('characterGrid');
     charGrid.innerHTML = '';
     CAST.forEach((ch, idx) => {
@@ -3763,9 +3774,11 @@
       const card = document.createElement('button');
       card.type = 'button';
       card.className = `char-card rounded-2xl p-2 flex flex-col items-center justify-center gap-1 bg-white ${isSelected ? 'selected' : ''}`;
+      const previewSrc = `personagens/${ch.id}/preview/${ch.id}_preview_noshadow.png`;
       card.innerHTML = `
-        <div class="w-11 h-11 rounded-xl border-2 border-indigo-950 flex items-center justify-center text-2xl shadow-inner" style="background:${ch.hex}33">
-          ${ch.badge}
+        <div class="w-12 h-12 rounded-xl border-2 border-indigo-950 flex items-center justify-center overflow-hidden shadow-inner" style="background:${ch.hex}33">
+          <img src="${previewSrc}" alt="${ch.name}" class="w-full h-full object-contain" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+          <span style="display:none" class="text-2xl">${ch.badge}</span>
         </div>
         <span class="text-xs font-bold text-indigo-950 leading-tight truncate w-full text-center">${ch.name}</span>
       `;
