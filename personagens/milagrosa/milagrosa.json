@@ -1,0 +1,4735 @@
+{
+ "character": {
+  "id": "milagrosa",
+  "name": "Milagrosa",
+  "primaryColor": "#FFD21F",
+  "personality": "doce, otimista e animada"
+ },
+ "frame": {
+  "width": 256,
+  "height": 256
+ },
+ "anchor": {
+  "x": 128,
+  "y": 214,
+  "meaning": "ground contact point inside every frame"
+ },
+ "camera": {
+  "projection": "orthographic",
+  "pitchDegrees": 25.8,
+  "pixelsPerUnit": 64,
+  "yawDegrees": {
+   "down": 0.0,
+   "left": -72.0,
+   "up": 180.0,
+   "right": 72.0
+  },
+  "light": "fixed key light from upper left"
+ },
+ "directions": [
+  "down",
+  "left",
+  "up",
+  "right"
+ ],
+ "animations": {
+  "idle": {
+   "file": "spritesheets/milagrosa_idle.png",
+   "noTuftFile": "spritesheets/no_tuft/milagrosa_idle_notuft.png",
+   "frameCount": 8,
+   "fps": 8,
+   "loop": true,
+   "rows": {
+    "down": 0,
+    "left": 1,
+    "up": 2,
+    "right": 3
+   },
+   "frames": {
+    "down": [
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        125.1,
+        88.1
+       ],
+       "face": [
+        126.7,
+        150.3
+       ],
+       "leftWrist": [
+        155.9,
+        187.2
+       ],
+       "rightWrist": [
+        100.1,
+        187.2
+       ],
+       "leftFoot": [
+        142.5,
+        209.0
+       ],
+       "rightFoot": [
+        113.5,
+        209.0
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        125.1,
+        86.1
+       ],
+       "face": [
+        126.7,
+        148.5
+       ],
+       "leftWrist": [
+        156.3,
+        185.5
+       ],
+       "rightWrist": [
+        99.7,
+        185.5
+       ],
+       "leftFoot": [
+        142.5,
+        209.0
+       ],
+       "rightFoot": [
+        113.5,
+        209.0
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        126.9,
+        85.2
+       ],
+       "face": [
+        127.5,
+        147.8
+       ],
+       "leftWrist": [
+        156.5,
+        184.8
+       ],
+       "rightWrist": [
+        99.5,
+        184.8
+       ],
+       "leftFoot": [
+        142.5,
+        209.0
+       ],
+       "rightFoot": [
+        113.5,
+        209.0
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        129.3,
+        86.0
+       ],
+       "face": [
+        128.6,
+        148.5
+       ],
+       "leftWrist": [
+        156.3,
+        185.5
+       ],
+       "rightWrist": [
+        99.7,
+        185.5
+       ],
+       "leftFoot": [
+        142.5,
+        209.0
+       ],
+       "rightFoot": [
+        113.5,
+        209.0
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        130.9,
+        88.1
+       ],
+       "face": [
+        129.3,
+        150.3
+       ],
+       "leftWrist": [
+        155.9,
+        187.2
+       ],
+       "rightWrist": [
+        100.1,
+        187.2
+       ],
+       "leftFoot": [
+        142.5,
+        209.0
+       ],
+       "rightFoot": [
+        113.5,
+        209.0
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        130.8,
+        90.2
+       ],
+       "face": [
+        129.3,
+        152.1
+       ],
+       "leftWrist": [
+        155.4,
+        188.9
+       ],
+       "rightWrist": [
+        100.6,
+        188.9
+       ],
+       "leftFoot": [
+        142.5,
+        209.0
+       ],
+       "rightFoot": [
+        113.5,
+        209.0
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        129.1,
+        91.0
+       ],
+       "face": [
+        128.5,
+        152.8
+       ],
+       "leftWrist": [
+        155.2,
+        189.6
+       ],
+       "rightWrist": [
+        100.8,
+        189.6
+       ],
+       "leftFoot": [
+        142.5,
+        209.0
+       ],
+       "rightFoot": [
+        113.5,
+        209.0
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        126.7,
+        90.1
+       ],
+       "face": [
+        127.4,
+        152.1
+       ],
+       "leftWrist": [
+        155.4,
+        188.9
+       ],
+       "rightWrist": [
+        100.6,
+        188.9
+       ],
+       "leftFoot": [
+        142.5,
+        209.0
+       ],
+       "rightFoot": [
+        113.5,
+        209.0
+       ]
+      }
+     }
+    ],
+    "left": [
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        126.5,
+        86.7
+       ],
+       "face": [
+        89.3,
+        137.6
+       ],
+       "leftWrist": [
+        136.6,
+        198.7
+       ],
+       "rightWrist": [
+        119.4,
+        175.7
+       ],
+       "leftFoot": [
+        128.3,
+        213.7
+       ],
+       "rightFoot": [
+        119.3,
+        201.7
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        126.5,
+        84.7
+       ],
+       "face": [
+        89.4,
+        135.9
+       ],
+       "leftWrist": [
+        136.7,
+        197.2
+       ],
+       "rightWrist": [
+        119.3,
+        173.8
+       ],
+       "leftFoot": [
+        128.3,
+        213.7
+       ],
+       "rightFoot": [
+        119.3,
+        201.7
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        127.0,
+        84.5
+       ],
+       "face": [
+        89.7,
+        135.5
+       ],
+       "leftWrist": [
+        136.8,
+        196.5
+       ],
+       "rightWrist": [
+        119.2,
+        173.0
+       ],
+       "leftFoot": [
+        128.3,
+        213.7
+       ],
+       "rightFoot": [
+        119.3,
+        201.7
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        127.8,
+        86.4
+       ],
+       "face": [
+        90.0,
+        136.7
+       ],
+       "leftWrist": [
+        136.7,
+        197.2
+       ],
+       "rightWrist": [
+        119.3,
+        173.8
+       ],
+       "leftFoot": [
+        128.3,
+        213.7
+       ],
+       "rightFoot": [
+        119.3,
+        201.7
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.3,
+        89.1
+       ],
+       "face": [
+        90.1,
+        138.7
+       ],
+       "leftWrist": [
+        136.6,
+        198.7
+       ],
+       "rightWrist": [
+        119.4,
+        175.7
+       ],
+       "leftFoot": [
+        128.3,
+        213.7
+       ],
+       "rightFoot": [
+        119.3,
+        201.7
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.3,
+        91.1
+       ],
+       "face": [
+        89.9,
+        140.4
+       ],
+       "leftWrist": [
+        136.5,
+        200.2
+       ],
+       "rightWrist": [
+        119.5,
+        177.5
+       ],
+       "leftFoot": [
+        128.3,
+        213.7
+       ],
+       "rightFoot": [
+        119.3,
+        201.7
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        127.7,
+        91.2
+       ],
+       "face": [
+        89.6,
+        140.8
+       ],
+       "leftWrist": [
+        136.4,
+        200.8
+       ],
+       "rightWrist": [
+        119.6,
+        178.3
+       ],
+       "leftFoot": [
+        128.3,
+        213.7
+       ],
+       "rightFoot": [
+        119.3,
+        201.7
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        127.0,
+        89.4
+       ],
+       "face": [
+        89.3,
+        139.7
+       ],
+       "leftWrist": [
+        136.5,
+        200.2
+       ],
+       "rightWrist": [
+        119.5,
+        177.5
+       ],
+       "leftFoot": [
+        128.3,
+        213.7
+       ],
+       "rightFoot": [
+        119.3,
+        201.7
+       ]
+      }
+     }
+    ],
+    "up": [
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        130.9,
+        87.6
+       ],
+       "face": [
+        129.3,
+        115.2
+       ],
+       "leftWrist": [
+        100.1,
+        187.2
+       ],
+       "rightWrist": [
+        155.9,
+        187.2
+       ],
+       "leftFoot": [
+        113.5,
+        205.2
+       ],
+       "rightFoot": [
+        142.5,
+        205.2
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        130.9,
+        85.5
+       ],
+       "face": [
+        129.3,
+        113.6
+       ],
+       "leftWrist": [
+        99.7,
+        185.5
+       ],
+       "rightWrist": [
+        156.3,
+        185.5
+       ],
+       "leftFoot": [
+        113.5,
+        205.2
+       ],
+       "rightFoot": [
+        142.5,
+        205.2
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        129.1,
+        84.6
+       ],
+       "face": [
+        128.5,
+        112.9
+       ],
+       "leftWrist": [
+        99.5,
+        184.8
+       ],
+       "rightWrist": [
+        156.5,
+        184.8
+       ],
+       "leftFoot": [
+        113.5,
+        205.2
+       ],
+       "rightFoot": [
+        142.5,
+        205.2
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        126.7,
+        85.5
+       ],
+       "face": [
+        127.4,
+        113.5
+       ],
+       "leftWrist": [
+        99.7,
+        185.5
+       ],
+       "rightWrist": [
+        156.3,
+        185.5
+       ],
+       "leftFoot": [
+        113.5,
+        205.2
+       ],
+       "rightFoot": [
+        142.5,
+        205.2
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        125.1,
+        87.6
+       ],
+       "face": [
+        126.7,
+        115.2
+       ],
+       "leftWrist": [
+        100.1,
+        187.2
+       ],
+       "rightWrist": [
+        155.9,
+        187.2
+       ],
+       "leftFoot": [
+        113.5,
+        205.2
+       ],
+       "rightFoot": [
+        142.5,
+        205.2
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        125.2,
+        89.6
+       ],
+       "face": [
+        126.7,
+        116.9
+       ],
+       "leftWrist": [
+        100.6,
+        188.9
+       ],
+       "rightWrist": [
+        155.4,
+        188.9
+       ],
+       "leftFoot": [
+        113.5,
+        205.2
+       ],
+       "rightFoot": [
+        142.5,
+        205.2
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        126.9,
+        90.4
+       ],
+       "face": [
+        127.5,
+        117.6
+       ],
+       "leftWrist": [
+        100.8,
+        189.6
+       ],
+       "rightWrist": [
+        155.2,
+        189.6
+       ],
+       "leftFoot": [
+        113.5,
+        205.2
+       ],
+       "rightFoot": [
+        142.5,
+        205.2
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        129.3,
+        89.6
+       ],
+       "face": [
+        128.6,
+        116.9
+       ],
+       "leftWrist": [
+        100.6,
+        188.9
+       ],
+       "rightWrist": [
+        155.4,
+        188.9
+       ],
+       "leftFoot": [
+        113.5,
+        205.2
+       ],
+       "rightFoot": [
+        142.5,
+        205.2
+       ]
+      }
+     }
+    ],
+    "right": [
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        127.7,
+        89.1
+       ],
+       "face": [
+        165.9,
+        138.7
+       ],
+       "leftWrist": [
+        136.6,
+        175.7
+       ],
+       "rightWrist": [
+        119.4,
+        198.7
+       ],
+       "leftFoot": [
+        136.7,
+        201.7
+       ],
+       "rightFoot": [
+        127.7,
+        213.7
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        127.7,
+        87.1
+       ],
+       "face": [
+        165.8,
+        137.0
+       ],
+       "leftWrist": [
+        136.7,
+        173.8
+       ],
+       "rightWrist": [
+        119.3,
+        197.2
+       ],
+       "leftFoot": [
+        136.7,
+        201.7
+       ],
+       "rightFoot": [
+        127.7,
+        213.7
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.3,
+        85.5
+       ],
+       "face": [
+        166.0,
+        135.9
+       ],
+       "leftWrist": [
+        136.8,
+        173.0
+       ],
+       "rightWrist": [
+        119.2,
+        196.5
+       ],
+       "leftFoot": [
+        136.7,
+        201.7
+       ],
+       "rightFoot": [
+        127.7,
+        213.7
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        129.0,
+        85.3
+       ],
+       "face": [
+        166.4,
+        136.2
+       ],
+       "leftWrist": [
+        136.7,
+        173.8
+       ],
+       "rightWrist": [
+        119.3,
+        197.2
+       ],
+       "leftFoot": [
+        136.7,
+        201.7
+       ],
+       "rightFoot": [
+        127.7,
+        213.7
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        129.5,
+        86.7
+       ],
+       "face": [
+        166.7,
+        137.6
+       ],
+       "leftWrist": [
+        136.6,
+        175.7
+       ],
+       "rightWrist": [
+        119.4,
+        198.7
+       ],
+       "leftFoot": [
+        136.7,
+        201.7
+       ],
+       "rightFoot": [
+        127.7,
+        213.7
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        129.5,
+        88.8
+       ],
+       "face": [
+        166.9,
+        139.4
+       ],
+       "leftWrist": [
+        136.5,
+        177.5
+       ],
+       "rightWrist": [
+        119.5,
+        200.2
+       ],
+       "leftFoot": [
+        136.7,
+        201.7
+       ],
+       "rightFoot": [
+        127.7,
+        213.7
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        129.0,
+        90.3
+       ],
+       "face": [
+        166.7,
+        140.4
+       ],
+       "leftWrist": [
+        136.4,
+        178.3
+       ],
+       "rightWrist": [
+        119.6,
+        200.8
+       ],
+       "leftFoot": [
+        136.7,
+        201.7
+       ],
+       "rightFoot": [
+        127.7,
+        213.7
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.2,
+        90.4
+       ],
+       "face": [
+        166.3,
+        140.1
+       ],
+       "leftWrist": [
+        136.5,
+        177.5
+       ],
+       "rightWrist": [
+        119.5,
+        200.2
+       ],
+       "leftFoot": [
+        136.7,
+        201.7
+       ],
+       "rightFoot": [
+        127.7,
+        213.7
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "walk": {
+   "file": "spritesheets/milagrosa_walk.png",
+   "noTuftFile": "spritesheets/no_tuft/milagrosa_walk_notuft.png",
+   "frameCount": 8,
+   "fps": 12,
+   "loop": true,
+   "rows": {
+    "down": 0,
+    "left": 1,
+    "up": 2,
+    "right": 3
+   },
+   "frames": {
+    "down": [
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.0,
+        84.9
+       ],
+       "face": [
+        128.0,
+        147.8
+       ],
+       "leftWrist": [
+        155.4,
+        184.4
+       ],
+       "rightWrist": [
+        100.6,
+        184.4
+       ],
+       "leftFoot": [
+        142.5,
+        200.4
+       ],
+       "rightFoot": [
+        113.5,
+        209.0
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        127.7,
+        88.0
+       ],
+       "face": [
+        127.4,
+        150.4
+       ],
+       "leftWrist": [
+        155.0,
+        186.9
+       ],
+       "rightWrist": [
+        101.5,
+        183.2
+       ],
+       "leftFoot": [
+        142.3,
+        206.2
+       ],
+       "rightFoot": [
+        113.5,
+        204.7
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        127.5,
+        92.3
+       ],
+       "face": [
+        127.2,
+        154.2
+       ],
+       "leftWrist": [
+        154.5,
+        189.3
+       ],
+       "rightWrist": [
+        102.0,
+        184.3
+       ],
+       "leftFoot": [
+        142.5,
+        215.1
+       ],
+       "rightFoot": [
+        113.5,
+        202.9
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        127.7,
+        88.0
+       ],
+       "face": [
+        127.4,
+        150.4
+       ],
+       "leftWrist": [
+        155.0,
+        186.9
+       ],
+       "rightWrist": [
+        101.5,
+        183.2
+       ],
+       "leftFoot": [
+        142.5,
+        213.3
+       ],
+       "rightFoot": [
+        113.2,
+        199.8
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.0,
+        84.9
+       ],
+       "face": [
+        128.0,
+        147.8
+       ],
+       "leftWrist": [
+        155.4,
+        184.4
+       ],
+       "rightWrist": [
+        100.6,
+        184.4
+       ],
+       "leftFoot": [
+        142.5,
+        209.0
+       ],
+       "rightFoot": [
+        113.5,
+        200.4
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.3,
+        88.0
+       ],
+       "face": [
+        128.6,
+        150.4
+       ],
+       "leftWrist": [
+        154.5,
+        183.2
+       ],
+       "rightWrist": [
+        101.0,
+        186.9
+       ],
+       "leftFoot": [
+        142.5,
+        204.7
+       ],
+       "rightFoot": [
+        113.7,
+        206.2
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.5,
+        92.3
+       ],
+       "face": [
+        128.8,
+        154.2
+       ],
+       "leftWrist": [
+        154.0,
+        184.3
+       ],
+       "rightWrist": [
+        101.5,
+        189.3
+       ],
+       "leftFoot": [
+        142.5,
+        202.9
+       ],
+       "rightFoot": [
+        113.5,
+        215.1
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.3,
+        88.0
+       ],
+       "face": [
+        128.6,
+        150.4
+       ],
+       "leftWrist": [
+        154.5,
+        183.2
+       ],
+       "rightWrist": [
+        101.0,
+        186.9
+       ],
+       "leftFoot": [
+        142.8,
+        199.8
+       ],
+       "rightFoot": [
+        113.5,
+        213.3
+       ]
+      }
+     }
+    ],
+    "left": [
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        125.0,
+        84.0
+       ],
+       "face": [
+        88.3,
+        135.3
+       ],
+       "leftWrist": [
+        136.3,
+        195.7
+       ],
+       "rightWrist": [
+        119.4,
+        173.1
+       ],
+       "leftFoot": [
+        128.3,
+        205.1
+       ],
+       "rightFoot": [
+        119.3,
+        201.7
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        125.0,
+        87.0
+       ],
+       "face": [
+        87.9,
+        137.6
+       ],
+       "leftWrist": [
+        129.7,
+        195.9
+       ],
+       "rightWrist": [
+        126.1,
+        174.2
+       ],
+       "leftFoot": [
+        120.2,
+        208.3
+       ],
+       "rightFoot": [
+        128.8,
+        200.3
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        125.0,
+        91.2
+       ],
+       "face": [
+        87.6,
+        141.2
+       ],
+       "leftWrist": [
+        127.1,
+        197.4
+       ],
+       "rightWrist": [
+        128.6,
+        176.3
+       ],
+       "leftFoot": [
+        114.9,
+        215.6
+       ],
+       "rightFoot": [
+        132.7,
+        199.8
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        125.0,
+        87.0
+       ],
+       "face": [
+        87.9,
+        137.6
+       ],
+       "leftWrist": [
+        129.7,
+        195.9
+       ],
+       "rightWrist": [
+        126.1,
+        174.2
+       ],
+       "leftFoot": [
+        118.8,
+        215.0
+       ],
+       "rightFoot": [
+        127.3,
+        194.9
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        125.0,
+        84.0
+       ],
+       "face": [
+        88.3,
+        135.3
+       ],
+       "leftWrist": [
+        136.3,
+        195.7
+       ],
+       "rightWrist": [
+        119.4,
+        173.1
+       ],
+       "leftFoot": [
+        128.3,
+        213.7
+       ],
+       "rightFoot": [
+        119.3,
+        193.0
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        125.2,
+        87.2
+       ],
+       "face": [
+        88.3,
+        138.1
+       ],
+       "leftWrist": [
+        142.5,
+        196.1
+       ],
+       "rightWrist": [
+        113.0,
+        173.6
+       ],
+       "leftFoot": [
+        137.7,
+        212.4
+       ],
+       "rightFoot": [
+        111.4,
+        196.5
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        125.3,
+        91.6
+       ],
+       "face": [
+        88.1,
+        141.9
+       ],
+       "leftWrist": [
+        144.7,
+        197.8
+       ],
+       "rightWrist": [
+        110.8,
+        175.5
+       ],
+       "leftFoot": [
+        141.7,
+        211.8
+       ],
+       "rightFoot": [
+        105.9,
+        203.6
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        125.2,
+        87.2
+       ],
+       "face": [
+        88.3,
+        138.1
+       ],
+       "leftWrist": [
+        142.5,
+        196.1
+       ],
+       "rightWrist": [
+        113.0,
+        173.6
+       ],
+       "leftFoot": [
+        136.4,
+        207.1
+       ],
+       "rightFoot": [
+        109.8,
+        203.0
+       ]
+      }
+     }
+    ],
+    "up": [
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.0,
+        82.2
+       ],
+       "face": [
+        128.0,
+        111.5
+       ],
+       "leftWrist": [
+        100.6,
+        184.3
+       ],
+       "rightWrist": [
+        155.4,
+        184.3
+       ],
+       "leftFoot": [
+        113.5,
+        196.5
+       ],
+       "rightFoot": [
+        142.5,
+        205.2
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.3,
+        85.4
+       ],
+       "face": [
+        128.6,
+        113.9
+       ],
+       "leftWrist": [
+        101.0,
+        180.8
+       ],
+       "rightWrist": [
+        154.5,
+        188.9
+       ],
+       "leftFoot": [
+        113.7,
+        195.1
+       ],
+       "rightFoot": [
+        142.5,
+        209.5
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.5,
+        89.7
+       ],
+       "face": [
+        128.8,
+        117.5
+       ],
+       "leftWrist": [
+        101.5,
+        181.0
+       ],
+       "rightWrist": [
+        154.0,
+        192.2
+       ],
+       "leftFoot": [
+        113.5,
+        199.0
+       ],
+       "rightFoot": [
+        142.5,
+        211.3
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.3,
+        85.4
+       ],
+       "face": [
+        128.6,
+        113.9
+       ],
+       "leftWrist": [
+        101.0,
+        180.8
+       ],
+       "rightWrist": [
+        154.5,
+        188.9
+       ],
+       "leftFoot": [
+        113.5,
+        200.8
+       ],
+       "rightFoot": [
+        142.8,
+        203.3
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.0,
+        82.2
+       ],
+       "face": [
+        128.0,
+        111.5
+       ],
+       "leftWrist": [
+        100.6,
+        184.3
+       ],
+       "rightWrist": [
+        155.4,
+        184.3
+       ],
+       "leftFoot": [
+        113.5,
+        205.2
+       ],
+       "rightFoot": [
+        142.5,
+        196.5
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        127.7,
+        85.4
+       ],
+       "face": [
+        127.4,
+        113.9
+       ],
+       "leftWrist": [
+        101.5,
+        188.9
+       ],
+       "rightWrist": [
+        155.0,
+        180.8
+       ],
+       "leftFoot": [
+        113.5,
+        209.5
+       ],
+       "rightFoot": [
+        142.3,
+        195.1
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        127.5,
+        89.7
+       ],
+       "face": [
+        127.2,
+        117.5
+       ],
+       "leftWrist": [
+        102.0,
+        192.2
+       ],
+       "rightWrist": [
+        154.5,
+        181.0
+       ],
+       "leftFoot": [
+        113.5,
+        211.3
+       ],
+       "rightFoot": [
+        142.5,
+        199.0
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        127.7,
+        85.4
+       ],
+       "face": [
+        127.4,
+        113.9
+       ],
+       "leftWrist": [
+        101.5,
+        188.9
+       ],
+       "rightWrist": [
+        155.0,
+        180.8
+       ],
+       "leftFoot": [
+        113.2,
+        203.3
+       ],
+       "rightFoot": [
+        142.5,
+        200.8
+       ]
+      }
+     }
+    ],
+    "right": [
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        131.0,
+        84.0
+       ],
+       "face": [
+        167.7,
+        135.3
+       ],
+       "leftWrist": [
+        136.6,
+        173.1
+       ],
+       "rightWrist": [
+        119.7,
+        195.7
+       ],
+       "leftFoot": [
+        136.7,
+        193.0
+       ],
+       "rightFoot": [
+        127.7,
+        213.7
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        130.8,
+        87.2
+       ],
+       "face": [
+        167.7,
+        138.1
+       ],
+       "leftWrist": [
+        143.0,
+        173.6
+       ],
+       "rightWrist": [
+        113.5,
+        196.1
+       ],
+       "leftFoot": [
+        144.6,
+        196.5
+       ],
+       "rightFoot": [
+        118.3,
+        212.4
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        130.7,
+        91.6
+       ],
+       "face": [
+        167.9,
+        141.9
+       ],
+       "leftWrist": [
+        145.2,
+        175.5
+       ],
+       "rightWrist": [
+        111.3,
+        197.8
+       ],
+       "leftFoot": [
+        150.1,
+        203.6
+       ],
+       "rightFoot": [
+        114.3,
+        211.8
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        130.8,
+        87.2
+       ],
+       "face": [
+        167.7,
+        138.1
+       ],
+       "leftWrist": [
+        143.0,
+        173.6
+       ],
+       "rightWrist": [
+        113.5,
+        196.1
+       ],
+       "leftFoot": [
+        146.2,
+        203.0
+       ],
+       "rightFoot": [
+        119.6,
+        207.1
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        131.0,
+        84.0
+       ],
+       "face": [
+        167.7,
+        135.3
+       ],
+       "leftWrist": [
+        136.6,
+        173.1
+       ],
+       "rightWrist": [
+        119.7,
+        195.7
+       ],
+       "leftFoot": [
+        136.7,
+        201.7
+       ],
+       "rightFoot": [
+        127.7,
+        205.1
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        131.0,
+        87.0
+       ],
+       "face": [
+        168.1,
+        137.6
+       ],
+       "leftWrist": [
+        129.9,
+        174.2
+       ],
+       "rightWrist": [
+        126.3,
+        195.9
+       ],
+       "leftFoot": [
+        127.2,
+        200.3
+       ],
+       "rightFoot": [
+        135.8,
+        208.3
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        131.0,
+        91.2
+       ],
+       "face": [
+        168.4,
+        141.2
+       ],
+       "leftWrist": [
+        127.4,
+        176.3
+       ],
+       "rightWrist": [
+        128.9,
+        197.4
+       ],
+       "leftFoot": [
+        123.3,
+        199.8
+       ],
+       "rightFoot": [
+        141.1,
+        215.6
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        131.0,
+        87.0
+       ],
+       "face": [
+        168.1,
+        137.6
+       ],
+       "leftWrist": [
+        129.9,
+        174.2
+       ],
+       "rightWrist": [
+        126.3,
+        195.9
+       ],
+       "leftFoot": [
+        128.7,
+        194.9
+       ],
+       "rightFoot": [
+        137.2,
+        215.0
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "run": {
+   "file": "spritesheets/milagrosa_run.png",
+   "noTuftFile": "spritesheets/no_tuft/milagrosa_run_notuft.png",
+   "frameCount": 8,
+   "fps": 16,
+   "loop": true,
+   "rows": {
+    "down": 0,
+    "left": 1,
+    "up": 2,
+    "right": 3
+   },
+   "frames": {
+    "down": [
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.945,
+       "alpha": 0.93
+      },
+      "anchors": {
+       "headTop": [
+        128.0,
+        79.9
+       ],
+       "face": [
+        128.0,
+        143.2
+       ],
+       "leftWrist": [
+        156.7,
+        178.1
+       ],
+       "rightWrist": [
+        99.3,
+        178.1
+       ],
+       "leftFoot": [
+        141.4,
+        181.4
+       ],
+       "rightFoot": [
+        114.6,
+        198.6
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.961,
+       "alpha": 0.951
+      },
+      "anchors": {
+       "headTop": [
+        127.8,
+        86.5
+       ],
+       "face": [
+        127.7,
+        148.8
+       ],
+       "leftWrist": [
+        154.3,
+        184.5
+       ],
+       "rightWrist": [
+        101.8,
+        173.8
+       ],
+       "leftFoot": [
+        140.9,
+        194.6
+       ],
+       "rightFoot": [
+        114.6,
+        195.0
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        127.8,
+        96.7
+       ],
+       "face": [
+        127.6,
+        158.2
+       ],
+       "leftWrist": [
+        152.1,
+        191.0
+       ],
+       "rightWrist": [
+        103.8,
+        177.6
+       ],
+       "leftFoot": [
+        141.4,
+        218.5
+       ],
+       "rightFoot": [
+        114.6,
+        199.6
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.961,
+       "alpha": 0.951
+      },
+      "anchors": {
+       "headTop": [
+        127.8,
+        86.5
+       ],
+       "face": [
+        127.7,
+        148.8
+       ],
+       "leftWrist": [
+        154.3,
+        184.5
+       ],
+       "rightWrist": [
+        101.8,
+        173.8
+       ],
+       "leftFoot": [
+        141.4,
+        208.4
+       ],
+       "rightFoot": [
+        114.0,
+        186.3
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.945,
+       "alpha": 0.93
+      },
+      "anchors": {
+       "headTop": [
+        128.0,
+        79.9
+       ],
+       "face": [
+        128.0,
+        143.2
+       ],
+       "leftWrist": [
+        156.7,
+        178.1
+       ],
+       "rightWrist": [
+        99.3,
+        178.1
+       ],
+       "leftFoot": [
+        141.4,
+        198.6
+       ],
+       "rightFoot": [
+        114.6,
+        181.4
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.961,
+       "alpha": 0.951
+      },
+      "anchors": {
+       "headTop": [
+        128.2,
+        86.5
+       ],
+       "face": [
+        128.3,
+        148.8
+       ],
+       "leftWrist": [
+        154.2,
+        173.8
+       ],
+       "rightWrist": [
+        101.7,
+        184.5
+       ],
+       "leftFoot": [
+        141.4,
+        195.0
+       ],
+       "rightFoot": [
+        115.1,
+        194.6
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.2,
+        96.7
+       ],
+       "face": [
+        128.4,
+        158.2
+       ],
+       "leftWrist": [
+        152.2,
+        177.6
+       ],
+       "rightWrist": [
+        103.9,
+        191.0
+       ],
+       "leftFoot": [
+        141.4,
+        199.6
+       ],
+       "rightFoot": [
+        114.6,
+        218.5
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.961,
+       "alpha": 0.951
+      },
+      "anchors": {
+       "headTop": [
+        128.2,
+        86.5
+       ],
+       "face": [
+        128.3,
+        148.8
+       ],
+       "leftWrist": [
+        154.2,
+        173.8
+       ],
+       "rightWrist": [
+        101.7,
+        184.5
+       ],
+       "leftFoot": [
+        142.0,
+        186.3
+       ],
+       "rightFoot": [
+        114.6,
+        208.4
+       ]
+      }
+     }
+    ],
+    "left": [
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.945,
+       "alpha": 0.93
+      },
+      "anchors": {
+       "headTop": [
+        122.0,
+        78.0
+       ],
+       "face": [
+        85.2,
+        129.7
+       ],
+       "leftWrist": [
+        136.0,
+        189.7
+       ],
+       "rightWrist": [
+        118.3,
+        165.9
+       ],
+       "leftFoot": [
+        127.9,
+        185.6
+       ],
+       "rightFoot": [
+        119.6,
+        191.8
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.961,
+       "alpha": 0.951
+      },
+      "anchors": {
+       "headTop": [
+        122.2,
+        84.6
+       ],
+       "face": [
+        84.9,
+        135.1
+       ],
+       "leftWrist": [
+        124.4,
+        191.7
+       ],
+       "rightWrist": [
+        129.2,
+        165.9
+       ],
+       "leftFoot": [
+        115.7,
+        194.8
+       ],
+       "rightFoot": [
+        134.3,
+        192.7
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        122.4,
+        94.9
+       ],
+       "face": [
+        84.6,
+        144.3
+       ],
+       "leftWrist": [
+        120.7,
+        196.3
+       ],
+       "rightWrist": [
+        132.3,
+        171.3
+       ],
+       "leftFoot": [
+        107.2,
+        216.2
+       ],
+       "rightFoot": [
+        140.3,
+        199.2
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.961,
+       "alpha": 0.951
+      },
+      "anchors": {
+       "headTop": [
+        122.2,
+        84.6
+       ],
+       "face": [
+        84.9,
+        135.1
+       ],
+       "leftWrist": [
+        124.4,
+        191.7
+       ],
+       "rightWrist": [
+        129.2,
+        165.9
+       ],
+       "leftFoot": [
+        113.3,
+        208.0
+       ],
+       "rightFoot": [
+        130.8,
+        182.8
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.945,
+       "alpha": 0.93
+      },
+      "anchors": {
+       "headTop": [
+        122.0,
+        78.0
+       ],
+       "face": [
+        85.2,
+        129.7
+       ],
+       "leftWrist": [
+        136.0,
+        189.7
+       ],
+       "rightWrist": [
+        118.3,
+        165.9
+       ],
+       "leftFoot": [
+        127.9,
+        202.9
+       ],
+       "rightFoot": [
+        119.6,
+        174.5
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.961,
+       "alpha": 0.951
+      },
+      "anchors": {
+       "headTop": [
+        122.3,
+        84.7
+       ],
+       "face": [
+        85.1,
+        135.4
+       ],
+       "leftWrist": [
+        145.4,
+        187.6
+       ],
+       "rightWrist": [
+        108.1,
+        169.9
+       ],
+       "leftFoot": [
+        142.6,
+        203.8
+       ],
+       "rightFoot": [
+        107.8,
+        184.1
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        122.5,
+        95.1
+       ],
+       "face": [
+        84.8,
+        144.7
+       ],
+       "leftWrist": [
+        147.2,
+        191.3
+       ],
+       "rightWrist": [
+        105.8,
+        176.4
+       ],
+       "leftFoot": [
+        148.6,
+        210.3
+       ],
+       "rightFoot": [
+        98.9,
+        205.1
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.961,
+       "alpha": 0.951
+      },
+      "anchors": {
+       "headTop": [
+        122.3,
+        84.7
+       ],
+       "face": [
+        85.1,
+        135.4
+       ],
+       "leftWrist": [
+        145.4,
+        187.6
+       ],
+       "rightWrist": [
+        108.1,
+        169.9
+       ],
+       "leftFoot": [
+        139.5,
+        194.4
+       ],
+       "rightFoot": [
+        105.0,
+        196.9
+       ]
+      }
+     }
+    ],
+    "up": [
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.945,
+       "alpha": 0.93
+      },
+      "anchors": {
+       "headTop": [
+        128.0,
+        74.5
+       ],
+       "face": [
+        128.0,
+        104.0
+       ],
+       "leftWrist": [
+        99.3,
+        177.3
+       ],
+       "rightWrist": [
+        156.7,
+        177.3
+       ],
+       "leftFoot": [
+        114.6,
+        177.5
+       ],
+       "rightFoot": [
+        141.4,
+        194.8
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.961,
+       "alpha": 0.951
+      },
+      "anchors": {
+       "headTop": [
+        128.2,
+        81.2
+       ],
+       "face": [
+        128.3,
+        109.5
+       ],
+       "leftWrist": [
+        101.7,
+        173.8
+       ],
+       "rightWrist": [
+        154.2,
+        182.4
+       ],
+       "leftFoot": [
+        115.1,
+        179.7
+       ],
+       "rightFoot": [
+        141.4,
+        204.5
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.2,
+        91.6
+       ],
+       "face": [
+        128.4,
+        118.6
+       ],
+       "leftWrist": [
+        103.9,
+        177.5
+       ],
+       "rightWrist": [
+        152.2,
+        188.3
+       ],
+       "leftFoot": [
+        114.6,
+        195.7
+       ],
+       "rightFoot": [
+        141.4,
+        214.6
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.961,
+       "alpha": 0.951
+      },
+      "anchors": {
+       "headTop": [
+        128.2,
+        81.2
+       ],
+       "face": [
+        128.3,
+        109.5
+       ],
+       "leftWrist": [
+        101.7,
+        173.8
+       ],
+       "rightWrist": [
+        154.2,
+        182.4
+       ],
+       "leftFoot": [
+        114.6,
+        191.1
+       ],
+       "rightFoot": [
+        142.0,
+        192.9
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.945,
+       "alpha": 0.93
+      },
+      "anchors": {
+       "headTop": [
+        128.0,
+        74.5
+       ],
+       "face": [
+        128.0,
+        104.0
+       ],
+       "leftWrist": [
+        99.3,
+        177.3
+       ],
+       "rightWrist": [
+        156.7,
+        177.3
+       ],
+       "leftFoot": [
+        114.6,
+        194.8
+       ],
+       "rightFoot": [
+        141.4,
+        177.5
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.961,
+       "alpha": 0.951
+      },
+      "anchors": {
+       "headTop": [
+        127.8,
+        81.2
+       ],
+       "face": [
+        127.7,
+        109.5
+       ],
+       "leftWrist": [
+        101.8,
+        182.4
+       ],
+       "rightWrist": [
+        154.3,
+        173.8
+       ],
+       "leftFoot": [
+        114.6,
+        204.5
+       ],
+       "rightFoot": [
+        140.9,
+        179.7
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        127.8,
+        91.6
+       ],
+       "face": [
+        127.6,
+        118.6
+       ],
+       "leftWrist": [
+        103.8,
+        188.3
+       ],
+       "rightWrist": [
+        152.1,
+        177.5
+       ],
+       "leftFoot": [
+        114.6,
+        214.6
+       ],
+       "rightFoot": [
+        141.4,
+        195.7
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.961,
+       "alpha": 0.951
+      },
+      "anchors": {
+       "headTop": [
+        127.8,
+        81.2
+       ],
+       "face": [
+        127.7,
+        109.5
+       ],
+       "leftWrist": [
+        101.8,
+        182.4
+       ],
+       "rightWrist": [
+        154.3,
+        173.8
+       ],
+       "leftFoot": [
+        114.0,
+        192.9
+       ],
+       "rightFoot": [
+        141.4,
+        191.1
+       ]
+      }
+     }
+    ],
+    "right": [
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.945,
+       "alpha": 0.93
+      },
+      "anchors": {
+       "headTop": [
+        134.0,
+        78.0
+       ],
+       "face": [
+        170.8,
+        129.7
+       ],
+       "leftWrist": [
+        137.7,
+        165.9
+       ],
+       "rightWrist": [
+        120.0,
+        189.7
+       ],
+       "leftFoot": [
+        136.4,
+        174.5
+       ],
+       "rightFoot": [
+        128.1,
+        202.9
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.961,
+       "alpha": 0.951
+      },
+      "anchors": {
+       "headTop": [
+        133.7,
+        84.7
+       ],
+       "face": [
+        170.9,
+        135.4
+       ],
+       "leftWrist": [
+        147.9,
+        169.9
+       ],
+       "rightWrist": [
+        110.6,
+        187.6
+       ],
+       "leftFoot": [
+        148.2,
+        184.1
+       ],
+       "rightFoot": [
+        113.4,
+        203.8
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        133.5,
+        95.1
+       ],
+       "face": [
+        171.2,
+        144.7
+       ],
+       "leftWrist": [
+        150.2,
+        176.4
+       ],
+       "rightWrist": [
+        108.8,
+        191.3
+       ],
+       "leftFoot": [
+        157.1,
+        205.1
+       ],
+       "rightFoot": [
+        107.4,
+        210.3
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.961,
+       "alpha": 0.951
+      },
+      "anchors": {
+       "headTop": [
+        133.7,
+        84.7
+       ],
+       "face": [
+        170.9,
+        135.4
+       ],
+       "leftWrist": [
+        147.9,
+        169.9
+       ],
+       "rightWrist": [
+        110.6,
+        187.6
+       ],
+       "leftFoot": [
+        151.0,
+        196.9
+       ],
+       "rightFoot": [
+        116.5,
+        194.4
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.945,
+       "alpha": 0.93
+      },
+      "anchors": {
+       "headTop": [
+        134.0,
+        78.0
+       ],
+       "face": [
+        170.8,
+        129.7
+       ],
+       "leftWrist": [
+        137.7,
+        165.9
+       ],
+       "rightWrist": [
+        120.0,
+        189.7
+       ],
+       "leftFoot": [
+        136.4,
+        191.8
+       ],
+       "rightFoot": [
+        128.1,
+        185.6
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.961,
+       "alpha": 0.951
+      },
+      "anchors": {
+       "headTop": [
+        133.8,
+        84.6
+       ],
+       "face": [
+        171.1,
+        135.1
+       ],
+       "leftWrist": [
+        126.8,
+        165.9
+       ],
+       "rightWrist": [
+        131.6,
+        191.7
+       ],
+       "leftFoot": [
+        121.7,
+        192.7
+       ],
+       "rightFoot": [
+        140.3,
+        194.8
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        133.6,
+        94.9
+       ],
+       "face": [
+        171.4,
+        144.3
+       ],
+       "leftWrist": [
+        123.7,
+        171.3
+       ],
+       "rightWrist": [
+        135.3,
+        196.3
+       ],
+       "leftFoot": [
+        115.7,
+        199.2
+       ],
+       "rightFoot": [
+        148.8,
+        216.2
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.961,
+       "alpha": 0.951
+      },
+      "anchors": {
+       "headTop": [
+        133.8,
+        84.6
+       ],
+       "face": [
+        171.1,
+        135.1
+       ],
+       "leftWrist": [
+        126.8,
+        165.9
+       ],
+       "rightWrist": [
+        131.6,
+        191.7
+       ],
+       "leftFoot": [
+        125.2,
+        182.8
+       ],
+       "rightFoot": [
+        142.7,
+        208.0
+       ]
+      }
+     }
+    ]
+   }
+  },
+  "death": {
+   "file": "spritesheets/milagrosa_death.png",
+   "noTuftFile": "spritesheets/no_tuft/milagrosa_death_notuft.png",
+   "frameCount": 12,
+   "fps": 12,
+   "loop": false,
+   "rows": {
+    "down": 0
+   },
+   "frames": {
+    "down": [
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.0,
+        88.1
+       ],
+       "face": [
+        128.0,
+        150.3
+       ],
+       "leftWrist": [
+        161.5,
+        181.7
+       ],
+       "rightWrist": [
+        94.5,
+        181.7
+       ],
+       "leftFoot": [
+        142.5,
+        209.0
+       ],
+       "rightFoot": [
+        113.5,
+        209.0
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.0,
+        106.1
+       ],
+       "face": [
+        128.0,
+        164.4
+       ],
+       "leftWrist": [
+        161.2,
+        192.7
+       ],
+       "rightWrist": [
+        94.8,
+        192.7
+       ],
+       "leftFoot": [
+        142.5,
+        209.0
+       ],
+       "rightFoot": [
+        113.5,
+        209.0
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.835,
+       "alpha": 0.79
+      },
+      "anchors": {
+       "headTop": [
+        138.6,
+        56.6
+       ],
+       "face": [
+        133.2,
+        122.5
+       ],
+       "leftWrist": [
+        163.0,
+        146.6
+       ],
+       "rightWrist": [
+        95.0,
+        140.5
+       ],
+       "leftFoot": [
+        145.2,
+        189.2
+       ],
+       "rightFoot": [
+        103.6,
+        185.5
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.725,
+       "alpha": 0.65
+      },
+      "anchors": {
+       "headTop": [
+        142.4,
+        55.4
+       ],
+       "face": [
+        134.6,
+        119.1
+       ],
+       "leftWrist": [
+        163.5,
+        141.0
+       ],
+       "rightWrist": [
+        94.2,
+        131.8
+       ],
+       "leftFoot": [
+        143.2,
+        178.7
+       ],
+       "rightFoot": [
+        101.9,
+        173.2
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.775,
+       "alpha": 0.678
+      },
+      "anchors": {
+       "headTop": [
+        106.2,
+        58.3
+       ],
+       "face": [
+        117.8,
+        118.5
+       ],
+       "leftWrist": [
+        162.2,
+        128.9
+       ],
+       "rightWrist": [
+        92.8,
+        144.5
+       ],
+       "leftFoot": [
+        157.7,
+        168.8
+       ],
+       "rightFoot": [
+        116.2,
+        178.3
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.059,
+       "alpha": 0.818
+      },
+      "anchors": {
+       "headTop": [
+        67.6,
+        86.8
+       ],
+       "face": [
+        98.6,
+        135.0
+       ],
+       "leftWrist": [
+        155.0,
+        126.1
+       ],
+       "rightWrist": [
+        104.7,
+        171.3
+       ],
+       "leftFoot": [
+        171.6,
+        163.8
+       ],
+       "rightFoot": [
+        141.3,
+        192.9
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.35,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        83.1,
+        168.6
+       ],
+       "face": [
+        114.4,
+        190.9
+       ],
+       "leftWrist": [
+        173.9,
+        150.0
+       ],
+       "rightWrist": [
+        164.2,
+        213.7
+       ],
+       "leftFoot": [
+        188.9,
+        172.4
+       ],
+       "rightFoot": [
+        185.3,
+        209.3
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.274,
+       "alpha": 0.916
+      },
+      "anchors": {
+       "headTop": [
+        53.0,
+        142.2
+       ],
+       "face": [
+        92.9,
+        169.4
+       ],
+       "leftWrist": [
+        161.6,
+        141.5
+       ],
+       "rightWrist": [
+        142.8,
+        198.2
+       ],
+       "leftFoot": [
+        185.2,
+        167.2
+       ],
+       "rightFoot": [
+        175.6,
+        203.0
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.35,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        68.8,
+        165.7
+       ],
+       "face": [
+        104.5,
+        187.9
+       ],
+       "leftWrist": [
+        167.5,
+        150.0
+       ],
+       "rightWrist": [
+        158.4,
+        210.5
+       ],
+       "leftFoot": [
+        188.9,
+        172.4
+       ],
+       "rightFoot": [
+        185.3,
+        209.3
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.35,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        64.1,
+        164.7
+       ],
+       "face": [
+        101.2,
+        186.9
+       ],
+       "leftWrist": [
+        163.3,
+        149.1
+       ],
+       "rightWrist": [
+        154.3,
+        209.2
+       ],
+       "leftFoot": [
+        188.9,
+        172.4
+       ],
+       "rightFoot": [
+        185.3,
+        209.3
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.35,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        65.0,
+        164.9
+       ],
+       "face": [
+        101.9,
+        187.1
+       ],
+       "leftWrist": [
+        165.8,
+        149.9
+       ],
+       "rightWrist": [
+        156.8,
+        209.7
+       ],
+       "leftFoot": [
+        180.8,
+        171.7
+       ],
+       "rightFoot": [
+        185.3,
+        209.3
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.35,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        64.1,
+        164.7
+       ],
+       "face": [
+        101.2,
+        186.9
+       ],
+       "leftWrist": [
+        165.4,
+        149.9
+       ],
+       "rightWrist": [
+        156.4,
+        209.5
+       ],
+       "leftFoot": [
+        188.9,
+        172.4
+       ],
+       "rightFoot": [
+        185.3,
+        209.3
+       ]
+      }
+     }
+    ]
+   },
+   "holdLastFrame": true
+  },
+  "victory": {
+   "file": "spritesheets/milagrosa_victory.png",
+   "noTuftFile": "spritesheets/no_tuft/milagrosa_victory_notuft.png",
+   "frameCount": 12,
+   "fps": 12,
+   "loop": true,
+   "rows": {
+    "down": 0
+   },
+   "frames": {
+    "down": [
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.0,
+        95.3
+       ],
+       "face": [
+        128.0,
+        155.9
+       ],
+       "leftWrist": [
+        158.6,
+        189.1
+       ],
+       "rightWrist": [
+        97.4,
+        189.1
+       ],
+       "leftFoot": [
+        142.5,
+        209.0
+       ],
+       "rightFoot": [
+        113.5,
+        209.0
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.0,
+        107.8
+       ],
+       "face": [
+        128.0,
+        165.8
+       ],
+       "leftWrist": [
+        155.0,
+        197.1
+       ],
+       "rightWrist": [
+        101.0,
+        197.1
+       ],
+       "leftFoot": [
+        142.5,
+        209.0
+       ],
+       "rightFoot": [
+        113.5,
+        209.0
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.879,
+       "alpha": 0.846
+      },
+      "anchors": {
+       "headTop": [
+        128.3,
+        61.0
+       ],
+       "face": [
+        146.5,
+        124.4
+       ],
+       "leftWrist": [
+        161.4,
+        142.6
+       ],
+       "rightWrist": [
+        94.6,
+        158.4
+       ],
+       "leftFoot": [
+        146.1,
+        192.0
+       ],
+       "rightFoot": [
+        116.2,
+        195.7
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.78,
+       "alpha": 0.72
+      },
+      "anchors": {
+       "headTop": [
+        128.6,
+        57.5
+       ],
+       "face": [
+        167.5,
+        104.0
+       ],
+       "leftWrist": [
+        127.0,
+        121.4
+       ],
+       "rightWrist": [
+        129.0,
+        150.8
+       ],
+       "leftFoot": [
+        134.1,
+        175.2
+       ],
+       "rightFoot": [
+        135.1,
+        186.6
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.736,
+       "alpha": 0.664
+      },
+      "anchors": {
+       "headTop": [
+        128.0,
+        59.9
+       ],
+       "face": [
+        128.0,
+        87.5
+       ],
+       "leftWrist": [
+        94.9,
+        133.3
+       ],
+       "rightWrist": [
+        161.1,
+        133.3
+       ],
+       "leftFoot": [
+        111.0,
+        175.3
+       ],
+       "rightFoot": [
+        145.0,
+        171.8
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.78,
+       "alpha": 0.72
+      },
+      "anchors": {
+       "headTop": [
+        127.4,
+        62.0
+       ],
+       "face": [
+        88.0,
+        107.5
+       ],
+       "leftWrist": [
+        127.6,
+        152.0
+       ],
+       "rightWrist": [
+        128.4,
+        122.8
+       ],
+       "leftFoot": [
+        121.2,
+        190.1
+       ],
+       "rightFoot": [
+        121.7,
+        171.8
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.879,
+       "alpha": 0.846
+      },
+      "anchors": {
+       "headTop": [
+        127.7,
+        66.4
+       ],
+       "face": [
+        109.8,
+        128.7
+       ],
+       "leftWrist": [
+        159.6,
+        155.1
+       ],
+       "rightWrist": [
+        96.4,
+        140.7
+       ],
+       "leftFoot": [
+        140.0,
+        199.1
+       ],
+       "rightFoot": [
+        109.9,
+        188.7
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        128.0,
+        106.1
+       ],
+       "face": [
+        128.0,
+        164.4
+       ],
+       "leftWrist": [
+        164.5,
+        188.1
+       ],
+       "rightWrist": [
+        91.5,
+        188.1
+       ],
+       "leftFoot": [
+        142.5,
+        209.0
+       ],
+       "rightFoot": [
+        113.5,
+        209.0
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        135.5,
+        81.1
+       ],
+       "face": [
+        131.3,
+        144.8
+       ],
+       "leftWrist": [
+        165.9,
+        164.5
+       ],
+       "rightWrist": [
+        88.3,
+        174.6
+       ],
+       "leftFoot": [
+        142.5,
+        209.0
+       ],
+       "rightFoot": [
+        113.5,
+        209.0
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 0.978,
+       "alpha": 0.972
+      },
+      "anchors": {
+       "headTop": [
+        117.3,
+        86.3
+       ],
+       "face": [
+        123.3,
+        148.2
+       ],
+       "leftWrist": [
+        167.8,
+        167.9
+       ],
+       "rightWrist": [
+        94.2,
+        159.3
+       ],
+       "leftFoot": [
+        142.5,
+        206.7
+       ],
+       "rightFoot": [
+        113.5,
+        206.7
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        135.0,
+        91.9
+       ],
+       "face": [
+        131.1,
+        153.2
+       ],
+       "leftWrist": [
+        165.0,
+        165.9
+       ],
+       "rightWrist": [
+        87.1,
+        175.5
+       ],
+       "leftFoot": [
+        142.5,
+        209.0
+       ],
+       "rightFoot": [
+        113.5,
+        209.0
+       ]
+      }
+     },
+     {
+      "shadow": {
+       "x": 0.0,
+       "scale": 1.0,
+       "alpha": 1.0
+      },
+      "anchors": {
+       "headTop": [
+        117.3,
+        88.7
+       ],
+       "face": [
+        123.3,
+        150.5
+       ],
+       "leftWrist": [
+        167.8,
+        170.2
+       ],
+       "rightWrist": [
+        94.2,
+        161.6
+       ],
+       "leftFoot": [
+        142.5,
+        209.0
+       ],
+       "rightFoot": [
+        113.5,
+        209.0
+       ]
+      }
+     }
+    ]
+   },
+   "loopFrom": 8
+  }
+ },
+ "accessories": {
+  "cap": {
+   "slot": "head",
+   "hidesTuft": true,
+   "groundLiftPx": 0,
+   "wornSide": null,
+   "overlays": {
+    "idle": "accessories/overlays/idle/milagrosa_idle_acc_cap.png",
+    "walk": "accessories/overlays/walk/milagrosa_walk_acc_cap.png",
+    "run": "accessories/overlays/run/milagrosa_run_acc_cap.png",
+    "death": "accessories/overlays/death/milagrosa_death_acc_cap.png",
+    "victory": "accessories/overlays/victory/milagrosa_victory_acc_cap.png"
+   },
+   "layers": {
+    "main:down": "accessories/layers/head/milagrosa_acc_cap_down.png",
+    "main:left": "accessories/layers/head/milagrosa_acc_cap_left.png",
+    "main:up": "accessories/layers/head/milagrosa_acc_cap_up.png",
+    "main:right": "accessories/layers/head/milagrosa_acc_cap_right.png"
+   }
+  },
+  "crown": {
+   "slot": "head",
+   "hidesTuft": true,
+   "groundLiftPx": 0,
+   "wornSide": null,
+   "overlays": {
+    "idle": "accessories/overlays/idle/milagrosa_idle_acc_crown.png",
+    "walk": "accessories/overlays/walk/milagrosa_walk_acc_crown.png",
+    "run": "accessories/overlays/run/milagrosa_run_acc_crown.png",
+    "death": "accessories/overlays/death/milagrosa_death_acc_crown.png",
+    "victory": "accessories/overlays/victory/milagrosa_victory_acc_crown.png"
+   },
+   "layers": {
+    "main:down": "accessories/layers/head/milagrosa_acc_crown_down.png",
+    "main:left": "accessories/layers/head/milagrosa_acc_crown_left.png",
+    "main:up": "accessories/layers/head/milagrosa_acc_crown_up.png",
+    "main:right": "accessories/layers/head/milagrosa_acc_crown_right.png"
+   }
+  },
+  "tophat": {
+   "slot": "head",
+   "hidesTuft": true,
+   "groundLiftPx": 0,
+   "wornSide": null,
+   "overlays": {
+    "idle": "accessories/overlays/idle/milagrosa_idle_acc_tophat.png",
+    "walk": "accessories/overlays/walk/milagrosa_walk_acc_tophat.png",
+    "run": "accessories/overlays/run/milagrosa_run_acc_tophat.png",
+    "death": "accessories/overlays/death/milagrosa_death_acc_tophat.png",
+    "victory": "accessories/overlays/victory/milagrosa_victory_acc_tophat.png"
+   },
+   "layers": {
+    "main:down": "accessories/layers/head/milagrosa_acc_tophat_down.png",
+    "main:left": "accessories/layers/head/milagrosa_acc_tophat_left.png",
+    "main:up": "accessories/layers/head/milagrosa_acc_tophat_up.png",
+    "main:right": "accessories/layers/head/milagrosa_acc_tophat_right.png"
+   }
+  },
+  "bow": {
+   "slot": "head",
+   "hidesTuft": false,
+   "groundLiftPx": 0,
+   "wornSide": null,
+   "overlays": {
+    "idle": "accessories/overlays/idle/milagrosa_idle_acc_bow.png",
+    "walk": "accessories/overlays/walk/milagrosa_walk_acc_bow.png",
+    "run": "accessories/overlays/run/milagrosa_run_acc_bow.png",
+    "death": "accessories/overlays/death/milagrosa_death_acc_bow.png",
+    "victory": "accessories/overlays/victory/milagrosa_victory_acc_bow.png"
+   },
+   "layers": {
+    "main:down": "accessories/layers/head/milagrosa_acc_bow_down.png",
+    "main:left": "accessories/layers/head/milagrosa_acc_bow_left.png",
+    "main:up": "accessories/layers/head/milagrosa_acc_bow_up.png",
+    "main:right": "accessories/layers/head/milagrosa_acc_bow_right.png"
+   }
+  },
+  "headphones": {
+   "slot": "head",
+   "hidesTuft": true,
+   "groundLiftPx": 0,
+   "wornSide": null,
+   "overlays": {
+    "idle": "accessories/overlays/idle/milagrosa_idle_acc_headphones.png",
+    "walk": "accessories/overlays/walk/milagrosa_walk_acc_headphones.png",
+    "run": "accessories/overlays/run/milagrosa_run_acc_headphones.png",
+    "death": "accessories/overlays/death/milagrosa_death_acc_headphones.png",
+    "victory": "accessories/overlays/victory/milagrosa_victory_acc_headphones.png"
+   },
+   "layers": {
+    "main:down": "accessories/layers/head/milagrosa_acc_headphones_down.png",
+    "main:left": "accessories/layers/head/milagrosa_acc_headphones_left.png",
+    "main:up": "accessories/layers/head/milagrosa_acc_headphones_up.png",
+    "main:right": "accessories/layers/head/milagrosa_acc_headphones_right.png"
+   }
+  },
+  "antenna": {
+   "slot": "head",
+   "hidesTuft": false,
+   "groundLiftPx": 0,
+   "wornSide": null,
+   "overlays": {
+    "idle": "accessories/overlays/idle/milagrosa_idle_acc_antenna.png",
+    "walk": "accessories/overlays/walk/milagrosa_walk_acc_antenna.png",
+    "run": "accessories/overlays/run/milagrosa_run_acc_antenna.png",
+    "death": "accessories/overlays/death/milagrosa_death_acc_antenna.png",
+    "victory": "accessories/overlays/victory/milagrosa_victory_acc_antenna.png"
+   },
+   "layers": {
+    "main:down": "accessories/layers/head/milagrosa_acc_antenna_down.png",
+    "main:left": "accessories/layers/head/milagrosa_acc_antenna_left.png",
+    "main:up": "accessories/layers/head/milagrosa_acc_antenna_up.png",
+    "main:right": "accessories/layers/head/milagrosa_acc_antenna_right.png"
+   }
+  },
+  "halo": {
+   "slot": "head",
+   "hidesTuft": false,
+   "groundLiftPx": 0,
+   "wornSide": null,
+   "overlays": {
+    "idle": "accessories/overlays/idle/milagrosa_idle_acc_halo.png",
+    "walk": "accessories/overlays/walk/milagrosa_walk_acc_halo.png",
+    "run": "accessories/overlays/run/milagrosa_run_acc_halo.png",
+    "death": "accessories/overlays/death/milagrosa_death_acc_halo.png",
+    "victory": "accessories/overlays/victory/milagrosa_victory_acc_halo.png"
+   },
+   "layers": {
+    "main:down": "accessories/layers/head/milagrosa_acc_halo_down.png",
+    "main:left": "accessories/layers/head/milagrosa_acc_halo_left.png",
+    "main:up": "accessories/layers/head/milagrosa_acc_halo_up.png",
+    "main:right": "accessories/layers/head/milagrosa_acc_halo_right.png"
+   }
+  },
+  "ninja": {
+   "slot": "head",
+   "hidesTuft": false,
+   "groundLiftPx": 0,
+   "wornSide": null,
+   "overlays": {
+    "idle": "accessories/overlays/idle/milagrosa_idle_acc_ninja.png",
+    "walk": "accessories/overlays/walk/milagrosa_walk_acc_ninja.png",
+    "run": "accessories/overlays/run/milagrosa_run_acc_ninja.png",
+    "death": "accessories/overlays/death/milagrosa_death_acc_ninja.png",
+    "victory": "accessories/overlays/victory/milagrosa_victory_acc_ninja.png"
+   },
+   "layers": {
+    "main:down": "accessories/layers/head/milagrosa_acc_ninja_down.png",
+    "main:left": "accessories/layers/head/milagrosa_acc_ninja_left.png",
+    "main:up": "accessories/layers/head/milagrosa_acc_ninja_up.png",
+    "main:right": "accessories/layers/head/milagrosa_acc_ninja_right.png"
+   }
+  },
+  "mustache": {
+   "slot": "face",
+   "hidesTuft": false,
+   "groundLiftPx": 0,
+   "wornSide": null,
+   "overlays": {
+    "idle": "accessories/overlays/idle/milagrosa_idle_acc_mustache.png",
+    "walk": "accessories/overlays/walk/milagrosa_walk_acc_mustache.png",
+    "run": "accessories/overlays/run/milagrosa_run_acc_mustache.png",
+    "death": "accessories/overlays/death/milagrosa_death_acc_mustache.png",
+    "victory": "accessories/overlays/victory/milagrosa_victory_acc_mustache.png"
+   },
+   "layers": {
+    "main:down": "accessories/layers/face/milagrosa_acc_mustache_down.png",
+    "main:left": "accessories/layers/face/milagrosa_acc_mustache_left.png",
+    "main:up": "accessories/layers/face/milagrosa_acc_mustache_up.png",
+    "main:right": "accessories/layers/face/milagrosa_acc_mustache_right.png"
+   }
+  },
+  "glasses": {
+   "slot": "face",
+   "hidesTuft": false,
+   "groundLiftPx": 0,
+   "wornSide": null,
+   "overlays": {
+    "idle": "accessories/overlays/idle/milagrosa_idle_acc_glasses.png",
+    "walk": "accessories/overlays/walk/milagrosa_walk_acc_glasses.png",
+    "run": "accessories/overlays/run/milagrosa_run_acc_glasses.png",
+    "death": "accessories/overlays/death/milagrosa_death_acc_glasses.png",
+    "victory": "accessories/overlays/victory/milagrosa_victory_acc_glasses.png"
+   },
+   "layers": {
+    "main:down": "accessories/layers/face/milagrosa_acc_glasses_down.png",
+    "main:left": "accessories/layers/face/milagrosa_acc_glasses_left.png",
+    "main:up": "accessories/layers/face/milagrosa_acc_glasses_up.png",
+    "main:right": "accessories/layers/face/milagrosa_acc_glasses_right.png"
+   }
+  },
+  "monocle": {
+   "slot": "face",
+   "hidesTuft": false,
+   "groundLiftPx": 0,
+   "wornSide": null,
+   "overlays": {
+    "idle": "accessories/overlays/idle/milagrosa_idle_acc_monocle.png",
+    "walk": "accessories/overlays/walk/milagrosa_walk_acc_monocle.png",
+    "run": "accessories/overlays/run/milagrosa_run_acc_monocle.png",
+    "death": "accessories/overlays/death/milagrosa_death_acc_monocle.png",
+    "victory": "accessories/overlays/victory/milagrosa_victory_acc_monocle.png"
+   },
+   "layers": {
+    "main:down": "accessories/layers/face/milagrosa_acc_monocle_down.png",
+    "main:left": "accessories/layers/face/milagrosa_acc_monocle_left.png",
+    "main:up": "accessories/layers/face/milagrosa_acc_monocle_up.png",
+    "main:right": "accessories/layers/face/milagrosa_acc_monocle_right.png"
+   }
+  },
+  "mask": {
+   "slot": "face",
+   "hidesTuft": false,
+   "groundLiftPx": 0,
+   "wornSide": null,
+   "overlays": {
+    "idle": "accessories/overlays/idle/milagrosa_idle_acc_mask.png",
+    "walk": "accessories/overlays/walk/milagrosa_walk_acc_mask.png",
+    "run": "accessories/overlays/run/milagrosa_run_acc_mask.png",
+    "death": "accessories/overlays/death/milagrosa_death_acc_mask.png",
+    "victory": "accessories/overlays/victory/milagrosa_victory_acc_mask.png"
+   },
+   "layers": {
+    "main:down": "accessories/layers/face/milagrosa_acc_mask_down.png",
+    "main:left": "accessories/layers/face/milagrosa_acc_mask_left.png",
+    "main:up": "accessories/layers/face/milagrosa_acc_mask_up.png",
+    "main:right": "accessories/layers/face/milagrosa_acc_mask_right.png"
+   }
+  },
+  "bandage": {
+   "slot": "face",
+   "hidesTuft": false,
+   "groundLiftPx": 0,
+   "wornSide": null,
+   "overlays": {
+    "idle": "accessories/overlays/idle/milagrosa_idle_acc_bandage.png",
+    "walk": "accessories/overlays/walk/milagrosa_walk_acc_bandage.png",
+    "run": "accessories/overlays/run/milagrosa_run_acc_bandage.png",
+    "death": "accessories/overlays/death/milagrosa_death_acc_bandage.png",
+    "victory": "accessories/overlays/victory/milagrosa_victory_acc_bandage.png"
+   },
+   "layers": {
+    "main:down": "accessories/layers/face/milagrosa_acc_bandage_down.png",
+    "main:left": "accessories/layers/face/milagrosa_acc_bandage_left.png",
+    "main:up": "accessories/layers/face/milagrosa_acc_bandage_up.png",
+    "main:right": "accessories/layers/face/milagrosa_acc_bandage_right.png"
+   }
+  },
+  "watch": {
+   "slot": "arm",
+   "hidesTuft": false,
+   "groundLiftPx": 0,
+   "wornSide": "left",
+   "overlays": {
+    "idle": "accessories/overlays/idle/milagrosa_idle_acc_watch.png",
+    "walk": "accessories/overlays/walk/milagrosa_walk_acc_watch.png",
+    "run": "accessories/overlays/run/milagrosa_run_acc_watch.png",
+    "death": "accessories/overlays/death/milagrosa_death_acc_watch.png",
+    "victory": "accessories/overlays/victory/milagrosa_victory_acc_watch.png"
+   },
+   "layers": {
+    "left:down": "accessories/layers/arm/milagrosa_acc_watch_left_down.png",
+    "left:left": "accessories/layers/arm/milagrosa_acc_watch_left_left.png",
+    "left:up": "accessories/layers/arm/milagrosa_acc_watch_left_up.png",
+    "left:right": "accessories/layers/arm/milagrosa_acc_watch_left_right.png",
+    "right:down": "accessories/layers/arm/milagrosa_acc_watch_right_down.png",
+    "right:left": "accessories/layers/arm/milagrosa_acc_watch_right_left.png",
+    "right:up": "accessories/layers/arm/milagrosa_acc_watch_right_up.png",
+    "right:right": "accessories/layers/arm/milagrosa_acc_watch_right_right.png"
+   }
+  },
+  "smartdevice": {
+   "slot": "arm",
+   "hidesTuft": false,
+   "groundLiftPx": 0,
+   "wornSide": "left",
+   "overlays": {
+    "idle": "accessories/overlays/idle/milagrosa_idle_acc_smartdevice.png",
+    "walk": "accessories/overlays/walk/milagrosa_walk_acc_smartdevice.png",
+    "run": "accessories/overlays/run/milagrosa_run_acc_smartdevice.png",
+    "death": "accessories/overlays/death/milagrosa_death_acc_smartdevice.png",
+    "victory": "accessories/overlays/victory/milagrosa_victory_acc_smartdevice.png"
+   },
+   "layers": {
+    "left:down": "accessories/layers/arm/milagrosa_acc_smartdevice_left_down.png",
+    "left:left": "accessories/layers/arm/milagrosa_acc_smartdevice_left_left.png",
+    "left:up": "accessories/layers/arm/milagrosa_acc_smartdevice_left_up.png",
+    "left:right": "accessories/layers/arm/milagrosa_acc_smartdevice_left_right.png",
+    "right:down": "accessories/layers/arm/milagrosa_acc_smartdevice_right_down.png",
+    "right:left": "accessories/layers/arm/milagrosa_acc_smartdevice_right_left.png",
+    "right:up": "accessories/layers/arm/milagrosa_acc_smartdevice_right_up.png",
+    "right:right": "accessories/layers/arm/milagrosa_acc_smartdevice_right_right.png"
+   }
+  },
+  "boxinggloves": {
+   "slot": "arm",
+   "hidesTuft": false,
+   "groundLiftPx": 0,
+   "wornSide": "both",
+   "overlays": {
+    "idle": "accessories/overlays/idle/milagrosa_idle_acc_boxinggloves.png",
+    "walk": "accessories/overlays/walk/milagrosa_walk_acc_boxinggloves.png",
+    "run": "accessories/overlays/run/milagrosa_run_acc_boxinggloves.png",
+    "death": "accessories/overlays/death/milagrosa_death_acc_boxinggloves.png",
+    "victory": "accessories/overlays/victory/milagrosa_victory_acc_boxinggloves.png"
+   },
+   "layers": {
+    "left:down": "accessories/layers/arm/milagrosa_acc_boxinggloves_left_down.png",
+    "left:left": "accessories/layers/arm/milagrosa_acc_boxinggloves_left_left.png",
+    "left:up": "accessories/layers/arm/milagrosa_acc_boxinggloves_left_up.png",
+    "left:right": "accessories/layers/arm/milagrosa_acc_boxinggloves_left_right.png",
+    "right:down": "accessories/layers/arm/milagrosa_acc_boxinggloves_right_down.png",
+    "right:left": "accessories/layers/arm/milagrosa_acc_boxinggloves_right_left.png",
+    "right:up": "accessories/layers/arm/milagrosa_acc_boxinggloves_right_up.png",
+    "right:right": "accessories/layers/arm/milagrosa_acc_boxinggloves_right_right.png"
+   }
+  },
+  "bracelet": {
+   "slot": "arm",
+   "hidesTuft": false,
+   "groundLiftPx": 0,
+   "wornSide": "right",
+   "overlays": {
+    "idle": "accessories/overlays/idle/milagrosa_idle_acc_bracelet.png",
+    "walk": "accessories/overlays/walk/milagrosa_walk_acc_bracelet.png",
+    "run": "accessories/overlays/run/milagrosa_run_acc_bracelet.png",
+    "death": "accessories/overlays/death/milagrosa_death_acc_bracelet.png",
+    "victory": "accessories/overlays/victory/milagrosa_victory_acc_bracelet.png"
+   },
+   "layers": {
+    "left:down": "accessories/layers/arm/milagrosa_acc_bracelet_left_down.png",
+    "left:left": "accessories/layers/arm/milagrosa_acc_bracelet_left_left.png",
+    "left:up": "accessories/layers/arm/milagrosa_acc_bracelet_left_up.png",
+    "left:right": "accessories/layers/arm/milagrosa_acc_bracelet_left_right.png",
+    "right:down": "accessories/layers/arm/milagrosa_acc_bracelet_right_down.png",
+    "right:left": "accessories/layers/arm/milagrosa_acc_bracelet_right_left.png",
+    "right:up": "accessories/layers/arm/milagrosa_acc_bracelet_right_up.png",
+    "right:right": "accessories/layers/arm/milagrosa_acc_bracelet_right_right.png"
+   }
+  },
+  "sneakers": {
+   "slot": "feet",
+   "hidesTuft": false,
+   "groundLiftPx": 0,
+   "wornSide": "both",
+   "overlays": {
+    "idle": "accessories/overlays/idle/milagrosa_idle_acc_sneakers.png",
+    "walk": "accessories/overlays/walk/milagrosa_walk_acc_sneakers.png",
+    "run": "accessories/overlays/run/milagrosa_run_acc_sneakers.png",
+    "death": "accessories/overlays/death/milagrosa_death_acc_sneakers.png",
+    "victory": "accessories/overlays/victory/milagrosa_victory_acc_sneakers.png"
+   },
+   "layers": {
+    "left:down": "accessories/layers/feet/milagrosa_acc_sneakers_left_down.png",
+    "left:left": "accessories/layers/feet/milagrosa_acc_sneakers_left_left.png",
+    "left:up": "accessories/layers/feet/milagrosa_acc_sneakers_left_up.png",
+    "left:right": "accessories/layers/feet/milagrosa_acc_sneakers_left_right.png",
+    "right:down": "accessories/layers/feet/milagrosa_acc_sneakers_right_down.png",
+    "right:left": "accessories/layers/feet/milagrosa_acc_sneakers_right_left.png",
+    "right:up": "accessories/layers/feet/milagrosa_acc_sneakers_right_up.png",
+    "right:right": "accessories/layers/feet/milagrosa_acc_sneakers_right_right.png"
+   }
+  },
+  "boots": {
+   "slot": "feet",
+   "hidesTuft": false,
+   "groundLiftPx": 0,
+   "wornSide": "both",
+   "overlays": {
+    "idle": "accessories/overlays/idle/milagrosa_idle_acc_boots.png",
+    "walk": "accessories/overlays/walk/milagrosa_walk_acc_boots.png",
+    "run": "accessories/overlays/run/milagrosa_run_acc_boots.png",
+    "death": "accessories/overlays/death/milagrosa_death_acc_boots.png",
+    "victory": "accessories/overlays/victory/milagrosa_victory_acc_boots.png"
+   },
+   "layers": {
+    "left:down": "accessories/layers/feet/milagrosa_acc_boots_left_down.png",
+    "left:left": "accessories/layers/feet/milagrosa_acc_boots_left_left.png",
+    "left:up": "accessories/layers/feet/milagrosa_acc_boots_left_up.png",
+    "left:right": "accessories/layers/feet/milagrosa_acc_boots_left_right.png",
+    "right:down": "accessories/layers/feet/milagrosa_acc_boots_right_down.png",
+    "right:left": "accessories/layers/feet/milagrosa_acc_boots_right_left.png",
+    "right:up": "accessories/layers/feet/milagrosa_acc_boots_right_up.png",
+    "right:right": "accessories/layers/feet/milagrosa_acc_boots_right_right.png"
+   }
+  },
+  "rollerskates": {
+   "slot": "feet",
+   "hidesTuft": false,
+   "groundLiftPx": 6,
+   "wornSide": "both",
+   "overlays": {
+    "idle": "accessories/overlays/idle/milagrosa_idle_acc_rollerskates.png",
+    "walk": "accessories/overlays/walk/milagrosa_walk_acc_rollerskates.png",
+    "run": "accessories/overlays/run/milagrosa_run_acc_rollerskates.png",
+    "death": "accessories/overlays/death/milagrosa_death_acc_rollerskates.png",
+    "victory": "accessories/overlays/victory/milagrosa_victory_acc_rollerskates.png"
+   },
+   "layers": {
+    "left:down": "accessories/layers/feet/milagrosa_acc_rollerskates_left_down.png",
+    "left:left": "accessories/layers/feet/milagrosa_acc_rollerskates_left_left.png",
+    "left:up": "accessories/layers/feet/milagrosa_acc_rollerskates_left_up.png",
+    "left:right": "accessories/layers/feet/milagrosa_acc_rollerskates_left_right.png",
+    "right:down": "accessories/layers/feet/milagrosa_acc_rollerskates_right_down.png",
+    "right:left": "accessories/layers/feet/milagrosa_acc_rollerskates_right_left.png",
+    "right:up": "accessories/layers/feet/milagrosa_acc_rollerskates_right_up.png",
+    "right:right": "accessories/layers/feet/milagrosa_acc_rollerskates_right_right.png"
+   }
+  },
+  "shoes": {
+   "slot": "feet",
+   "hidesTuft": false,
+   "groundLiftPx": 0,
+   "wornSide": "both",
+   "overlays": {
+    "idle": "accessories/overlays/idle/milagrosa_idle_acc_shoes.png",
+    "walk": "accessories/overlays/walk/milagrosa_walk_acc_shoes.png",
+    "run": "accessories/overlays/run/milagrosa_run_acc_shoes.png",
+    "death": "accessories/overlays/death/milagrosa_death_acc_shoes.png",
+    "victory": "accessories/overlays/victory/milagrosa_victory_acc_shoes.png"
+   },
+   "layers": {
+    "left:down": "accessories/layers/feet/milagrosa_acc_shoes_left_down.png",
+    "left:left": "accessories/layers/feet/milagrosa_acc_shoes_left_left.png",
+    "left:up": "accessories/layers/feet/milagrosa_acc_shoes_left_up.png",
+    "left:right": "accessories/layers/feet/milagrosa_acc_shoes_left_right.png",
+    "right:down": "accessories/layers/feet/milagrosa_acc_shoes_right_down.png",
+    "right:left": "accessories/layers/feet/milagrosa_acc_shoes_right_left.png",
+    "right:up": "accessories/layers/feet/milagrosa_acc_shoes_right_up.png",
+    "right:right": "accessories/layers/feet/milagrosa_acc_shoes_right_right.png"
+   }
+  }
+ },
+ "drawOrder": [
+  "shadow",
+  "character",
+  "feet",
+  "arm",
+  "face",
+  "head"
+ ],
+ "shadow": {
+  "file": "parts/milagrosa_shadow.png",
+  "width": 128,
+  "height": 64,
+  "anchor": {
+   "x": 64,
+   "y": 32
+  }
+ },
+ "parts": {
+  "down": {
+   "drawOrder": [
+    "foot_left",
+    "foot_right",
+    "body",
+    "arm_left",
+    "arm_right",
+    "head",
+    "tuft",
+    "face"
+   ],
+   "files": {
+    "head": "parts/down/milagrosa_part_head_down.png",
+    "tuft": "parts/down/milagrosa_part_tuft_down.png",
+    "body": "parts/down/milagrosa_part_body_down.png",
+    "arm_left": "parts/down/milagrosa_part_arm_left_down.png",
+    "arm_right": "parts/down/milagrosa_part_arm_right_down.png",
+    "foot_left": "parts/down/milagrosa_part_foot_left_down.png",
+    "foot_right": "parts/down/milagrosa_part_foot_right_down.png",
+    "face-normal": "parts/down/milagrosa_part_face-normal_down.png",
+    "face-blink": "parts/down/milagrosa_part_face-blink_down.png",
+    "face-happy": "parts/down/milagrosa_part_face-happy_down.png",
+    "face-shock": "parts/down/milagrosa_part_face-shock_down.png",
+    "face-dead": "parts/down/milagrosa_part_face-dead_down.png"
+   },
+   "pivots": {
+    "head": [
+     126.7,
+     150.3
+    ],
+    "arm_left": [
+     155.9,
+     187.2
+    ],
+    "arm_right": [
+     100.1,
+     187.2
+    ],
+    "foot_left": [
+     142.5,
+     209.0
+    ],
+    "foot_right": [
+     113.5,
+     209.0
+    ]
+   }
+  },
+  "left": {
+   "drawOrder": [
+    "arm_right",
+    "foot_right",
+    "foot_left",
+    "body",
+    "head",
+    "tuft",
+    "face",
+    "arm_left"
+   ],
+   "files": {
+    "head": "parts/left/milagrosa_part_head_left.png",
+    "tuft": "parts/left/milagrosa_part_tuft_left.png",
+    "body": "parts/left/milagrosa_part_body_left.png",
+    "arm_left": "parts/left/milagrosa_part_arm_left_left.png",
+    "arm_right": "parts/left/milagrosa_part_arm_right_left.png",
+    "foot_left": "parts/left/milagrosa_part_foot_left_left.png",
+    "foot_right": "parts/left/milagrosa_part_foot_right_left.png",
+    "face-normal": "parts/left/milagrosa_part_face-normal_left.png",
+    "face-blink": "parts/left/milagrosa_part_face-blink_left.png",
+    "face-happy": "parts/left/milagrosa_part_face-happy_left.png",
+    "face-shock": "parts/left/milagrosa_part_face-shock_left.png",
+    "face-dead": "parts/left/milagrosa_part_face-dead_left.png"
+   },
+   "pivots": {
+    "head": [
+     89.3,
+     137.6
+    ],
+    "arm_left": [
+     136.6,
+     198.7
+    ],
+    "arm_right": [
+     119.4,
+     175.7
+    ],
+    "foot_left": [
+     128.3,
+     213.7
+    ],
+    "foot_right": [
+     119.3,
+     201.7
+    ]
+   }
+  },
+  "up": {
+   "drawOrder": [
+    "foot_left",
+    "foot_right",
+    "body",
+    "arm_left",
+    "arm_right",
+    "head",
+    "tuft"
+   ],
+   "files": {
+    "head": "parts/up/milagrosa_part_head_up.png",
+    "tuft": "parts/up/milagrosa_part_tuft_up.png",
+    "body": "parts/up/milagrosa_part_body_up.png",
+    "arm_left": "parts/up/milagrosa_part_arm_left_up.png",
+    "arm_right": "parts/up/milagrosa_part_arm_right_up.png",
+    "foot_left": "parts/up/milagrosa_part_foot_left_up.png",
+    "foot_right": "parts/up/milagrosa_part_foot_right_up.png",
+    "face-shock": "parts/up/milagrosa_part_face-shock_up.png"
+   },
+   "pivots": {
+    "head": [
+     129.3,
+     115.2
+    ],
+    "arm_left": [
+     100.1,
+     187.2
+    ],
+    "arm_right": [
+     155.9,
+     187.2
+    ],
+    "foot_left": [
+     113.5,
+     205.2
+    ],
+    "foot_right": [
+     142.5,
+     205.2
+    ]
+   }
+  },
+  "right": {
+   "drawOrder": [
+    "arm_left",
+    "foot_left",
+    "foot_right",
+    "body",
+    "head",
+    "tuft",
+    "face",
+    "arm_right"
+   ],
+   "files": {
+    "head": "parts/right/milagrosa_part_head_right.png",
+    "tuft": "parts/right/milagrosa_part_tuft_right.png",
+    "body": "parts/right/milagrosa_part_body_right.png",
+    "arm_left": "parts/right/milagrosa_part_arm_left_right.png",
+    "arm_right": "parts/right/milagrosa_part_arm_right_right.png",
+    "foot_left": "parts/right/milagrosa_part_foot_left_right.png",
+    "foot_right": "parts/right/milagrosa_part_foot_right_right.png",
+    "face-normal": "parts/right/milagrosa_part_face-normal_right.png",
+    "face-blink": "parts/right/milagrosa_part_face-blink_right.png",
+    "face-happy": "parts/right/milagrosa_part_face-happy_right.png",
+    "face-shock": "parts/right/milagrosa_part_face-shock_right.png",
+    "face-dead": "parts/right/milagrosa_part_face-dead_right.png"
+   },
+   "pivots": {
+    "head": [
+     165.9,
+     138.7
+    ],
+    "arm_left": [
+     136.6,
+     175.7
+    ],
+    "arm_right": [
+     119.4,
+     198.7
+    ],
+    "foot_left": [
+     136.7,
+     201.7
+    ],
+    "foot_right": [
+     127.7,
+     213.7
+    ]
+   }
+  }
+ }
+}
