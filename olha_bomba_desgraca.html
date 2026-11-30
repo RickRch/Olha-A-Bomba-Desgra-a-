@@ -7,7 +7,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <link rel="manifest" href="/manifest.json" />
-  <title>OLHA BOMBA, DESGRAÇA! - Edição Hero-Bomber v3.1</title>
+  <title>OLHA BOMBA, DESGRAÇA! - Edição Hero-Bomber v3.3</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -89,7 +89,6 @@
       .touch-only { display: flex; }
     }
 
-    /* Otimização Paisagem (Celular Deitado) */
     @media (max-width: 920px) and (orientation: landscape) {
       #gameScreen { padding-top: 2px; gap: 4px; }
       #gameCanvas { max-height: 76vh; border-width: 3px; border-radius: 14px; }
@@ -107,7 +106,6 @@
       #emoteBar { display: none; }
     }
 
-    /* Analógico Virtual Arcade */
     .joystick-base {
       position: relative;
       width: 122px;
@@ -231,7 +229,7 @@
   <div id="menuScreen" class="w-full max-w-6xl px-2 sm:px-4 pt-1 flex flex-col gap-3.5">
     <header class="text-center py-1">
       <div class="inline-flex flex-wrap items-center justify-center gap-2 bg-gradient-to-r from-amber-300 via-yellow-300 to-orange-300 border-[3px] border-indigo-950 px-4 py-1 rounded-full text-xs font-bold uppercase tracking-wider shadow-[0_4px_0_#1e1b4b] mb-1.5">
-        <span>⚡ Edição Hero-Bomber v3.1 • Poderes Exclusivos + Fantasma + MD3</span>
+        <span>⚡ Edição Hero-Bomber v3.3 • Poderes Exclusivos + Fantasma + MD3</span>
         <button id="openTutorialBtn" class="bg-indigo-950 text-yellow-300 px-2 py-0.5 rounded-full text-[10px] hover:brightness-125">❓ Como Jogar</button>
       </div>
       <h1 class="logo-float title-stroke text-3xl sm:text-5xl md:text-6xl font-bold text-yellow-300 tracking-wide">
@@ -243,10 +241,8 @@
     </header>
 
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
-      <!-- Coluna Esquerda (7 cols) -->
       <div class="lg:col-span-7 flex flex-col gap-3.5">
 
-        <!-- 1. Seleção de Personagem -->
         <div class="panel-cartoon rounded-3xl p-4">
           <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
             <div class="flex items-center gap-2">
@@ -262,7 +258,6 @@
           <div id="characterGrid" class="grid grid-cols-4 gap-2"></div>
         </div>
 
-        <!-- 2. Jogadores, Dificuldade & Apelido -->
         <div class="panel-cartoon rounded-3xl p-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
           <div>
             <h2 class="text-xs font-bold uppercase tracking-wider text-indigo-900 mb-1.5">👥 Jogadores (Offline)</h2>
@@ -287,7 +282,6 @@
           </div>
         </div>
 
-        <!-- 3. Modo de Jogo -->
         <div class="panel-cartoon rounded-3xl p-4">
           <h2 class="text-sm font-bold uppercase tracking-wider text-indigo-900 mb-2">🎮 Modo de Jogo (9 Modos)</h2>
           <div id="modeList" class="grid grid-cols-3 gap-1.5"></div>
@@ -296,7 +290,6 @@
           </p>
         </div>
 
-        <!-- 4. Mutadores Caóticos -->
         <div class="panel-cartoon rounded-3xl p-4">
           <div class="flex items-center justify-between mb-2">
             <h2 class="text-sm font-bold uppercase tracking-wider text-indigo-900">🎛️ Mutadores da Partida</h2>
@@ -305,13 +298,11 @@
           <div id="mutatorsList" class="grid grid-cols-2 sm:grid-cols-4 gap-1.5"></div>
         </div>
 
-        <!-- 5. Arena Temática -->
         <div class="panel-cartoon rounded-3xl p-4">
           <h2 class="text-sm font-bold uppercase tracking-wider text-indigo-900 mb-2">🗺️ Arena Temática (12 Mapas)</h2>
           <div id="arenaList" class="grid grid-cols-3 sm:grid-cols-4 gap-1.5"></div>
         </div>
 
-        <!-- 6. Multiplayer Online (Socket.IO) -->
         <div class="panel-cartoon rounded-3xl p-4 bg-gradient-to-br from-indigo-50 via-sky-50 to-amber-50">
           <div class="flex items-center justify-between mb-2">
             <h2 class="text-sm font-bold uppercase tracking-wider text-indigo-900">🌐 Multiplayer Online (Até 4P)</h2>
@@ -352,7 +343,6 @@
         </div>
       </div>
 
-      <!-- Coluna Direita (5 cols): Camarim & Estilo -->
       <div class="lg:col-span-5 flex flex-col gap-3.5 lg:sticky lg:top-3">
         <div class="panel-cartoon rounded-3xl p-4 flex flex-col gap-3">
           <div class="flex items-center justify-between">
@@ -362,7 +352,6 @@
             </button>
           </div>
 
-          <!-- Palco de Prévia -->
           <div class="bg-gradient-to-b from-sky-100 via-amber-50 to-amber-100 border-[3px] border-indigo-950 rounded-2xl p-3 flex items-center gap-3">
             <div class="flex flex-col items-center gap-1.5 shrink-0">
               <canvas id="previewCanvas" width="112" height="122" class="bg-white/95 rounded-2xl border-2 border-indigo-950 shadow-inner"></canvas>
@@ -387,19 +376,16 @@
             </div>
           </div>
 
-          <!-- Skins de Bomba -->
           <div>
             <div class="text-xs font-bold uppercase text-indigo-900 mb-1.5">💣 Skin da Bomba</div>
             <div id="bombSkinList" class="grid grid-cols-5 gap-1.5"></div>
           </div>
 
-          <!-- Expressão Facial -->
           <div>
             <div class="text-xs font-bold uppercase text-indigo-900 mb-1.5">😄 Expressão Facial</div>
             <div id="faceList" class="grid grid-cols-3 gap-1.5"></div>
           </div>
 
-          <!-- Acessórios -->
           <div>
             <div class="flex items-center justify-between mb-1.5">
               <span class="text-xs font-bold uppercase text-indigo-900">✨ Acessórios do Elenco</span>
@@ -424,7 +410,6 @@
 
   <!-- ==================== TELA DO JOGO ==================== -->
   <div id="gameScreen" class="hidden w-full max-w-4xl px-2 flex flex-col items-center gap-2 pt-1">
-    <!-- HUD Superior -->
     <div class="panel-cartoon w-full rounded-2xl p-2 flex flex-wrap items-center justify-between gap-2">
       <div id="hudPlayers" class="flex flex-wrap gap-1.5 flex-1"></div>
       <div class="flex items-center gap-1.5">
@@ -440,17 +425,13 @@
       </div>
     </div>
 
-    <!-- Container do Canvas -->
     <div class="relative inline-flex justify-center items-center max-w-full">
       <canvas id="gameCanvas" width="750" height="550"></canvas>
 
-      <!-- Banner de Combo / Evento Surpresa -->
       <div id="comboBanner" class="pointer-events-none hidden absolute top-5 left-1/2 -translate-x-1/2 z-20 bg-gradient-to-r from-amber-300 via-yellow-300 to-orange-400 text-indigo-950 border-[3px] border-indigo-950 shadow-[0_5px_0_#1e1b4b] px-4 py-1.5 rounded-2xl font-bold text-sm sm:text-lg whitespace-nowrap"></div>
 
-      <!-- Kill Feed -->
       <div id="killFeed" class="pointer-events-none absolute top-2.5 right-2.5 flex flex-col items-end gap-1.5 z-10 max-w-[235px]"></div>
 
-      <!-- Overlay de Pausa / Fim de Jogo / Pódio MD3 -->
       <div id="gameOverlay" class="hidden absolute inset-0 bg-indigo-950/75 backdrop-blur-sm rounded-[22px] flex items-center justify-center p-4 z-30">
         <div class="panel-cartoon rounded-3xl p-5 sm:p-6 max-w-md w-full text-center flex flex-col items-center gap-2.5 max-h-full overflow-y-auto">
           <div id="overlayEmoji" class="text-5xl">🏆</div>
@@ -469,7 +450,6 @@
       </div>
     </div>
 
-    <!-- Barra de Emotes Rápidos + Indicador de Poder PC -->
     <div id="emoteBar" class="flex items-center justify-center gap-1.5 flex-wrap">
       <button id="pcPowerBtn" class="btn-arcade bg-amber-300 text-indigo-950 px-3 py-1 rounded-xl text-xs font-bold">⚡ Poder [E]: Pronto!</button>
       <button data-emote="😂 OXENTE!" class="emote-btn btn-arcade bg-white text-indigo-950 px-2.5 py-1 rounded-xl text-xs font-bold">😂 Oxente!</button>
@@ -478,7 +458,6 @@
       <button data-emote="💣 OLHA BOMBA, DESGRAÇA!" class="emote-btn btn-arcade bg-yellow-300 text-indigo-950 px-2.5 py-1 rounded-xl text-xs font-bold">💣 OLHA BOMBA!</button>
     </div>
 
-    <!-- Controles Touch (Analógico + Poder Exclusivo + Bomba) -->
     <div id="touchControls" class="touch-only w-full max-w-lg items-center justify-between px-3 py-1.5 select-none">
       <div id="joystickBase" class="joystick-base" aria-label="Analógico de movimento">
         <div class="joystick-ring"></div>
@@ -1354,7 +1333,6 @@
     const stride = pose === 'victory' ? Math.sin(Date.now() * 0.014) : Math.sin(walkPhase);
     const bob = pose === 'victory' ? -Math.abs(stride) * 5 : (pose === 'death' ? 4 : Math.abs(stride) * -1.8);
 
-    // Fantasma Vingativo (pós-morte)
     if (o.ghost) {
       targetCtx.save();
       targetCtx.translate(x, y + Math.sin(Date.now() * 0.008) * 4);
@@ -1446,7 +1424,6 @@
       return;
     }
 
-    // Fallback Cartoon Vetorial 2D
     targetCtx.save();
     targetCtx.translate(x, y + bob);
     if (pose === 'death') targetCtx.rotate(0.35);
@@ -2070,6 +2047,8 @@
       })),
       bombs: bombs.map(b => ({
         x: Math.round(b.x), y: Math.round(b.y),
+        ownerId: b.ownerId,
+        passableBy: b.passableBy,
         isMine: !!b.isMine, isHoming: !!b.isHoming, isBubble: !!b.isBubble,
         skin: b.skin || 'classic',
         timer: Math.round(b.timer * 10) / 10
@@ -2228,7 +2207,7 @@
         const r = Math.floor(me.y / TILE_SIZE);
         const alreadyThere = bombs.some(b => b.c === c && b.r === r) || MP.localPredictedBombs.some(b => b.c === c && b.r === r);
         if (!alreadyThere) {
-          MP.localPredictedBombs.push({ c, r, x: (c + 0.5) * TILE_SIZE, y: (r + 0.5) * TILE_SIZE, skin: me.custom.bombSkin, ts: Date.now() });
+          MP.localPredictedBombs.push({ c, r, x: (c + 0.5) * TILE_SIZE, y: (r + 0.5) * TILE_SIZE, ownerId: MP.mySlot, passableBy: MP.mySlot, skin: me.custom.bombSkin, ts: Date.now() });
           sfx.playPlaceBomb();
         }
       }
@@ -2501,11 +2480,22 @@
   }
 
   // ==================== 10. LÓGICA DE PODERES EXCLUSIVOS, COMBATE E IA ====================
-  function isTileSolid(c, r, ignoreBombAt) {
+  function isPlayerOverlappingTile(px, py, rad, tc, tr) {
+    const minC = Math.floor((px - rad) / TILE_SIZE);
+    const maxC = Math.floor((px + rad) / TILE_SIZE);
+    const minR = Math.floor((py - rad) / TILE_SIZE);
+    const maxR = Math.floor((py + rad) / TILE_SIZE);
+    return tc >= minC && tc <= maxC && tr >= minR && tr <= maxR;
+  }
+
+  function isTileSolid(c, r, playerId) {
     if (c < 0 || c >= COLS || r < 0 || r >= ROWS) return true;
     if (grid[r][c] !== 0) return true;
     if (cactiObstacles.some(cx => cx.c === c && cx.r === r)) return true;
-    if (bombs.some(b => !b.isMine && b.c === c && b.r === r && !(ignoreBombAt && ignoreBombAt.c === c && ignoreBombAt.r === r))) {
+    if (bombs.some(b => !b.isMine && b.c === c && b.r === r && !(playerId !== undefined && b.passableBy === playerId))) {
+      return true;
+    }
+    if (MP.active && MP.role === 'client' && MP.localPredictedBombs.some(pb => pb.c === c && pb.r === r && !(playerId !== undefined && pb.passableBy === playerId))) {
       return true;
     }
     return false;
@@ -2524,7 +2514,7 @@
       p.powerCd = hero.powerCd;
       bombs.push({
         c, r, x: (c + 0.5) * TILE_SIZE, y: (r + 0.5) * TILE_SIZE,
-        vx: 0, vy: 0, ownerId: p.id, range: p.range, timer: 1.8,
+        vx: 0, vy: 0, ownerId: p.id, passableBy: p.id, range: p.range, timer: 1.8,
         skin: 'caju', isCluster: true
       });
       triggerSfx('skill');
@@ -2564,7 +2554,7 @@
       p.powerCd = hero.powerCd;
       bombs.push({
         c, r, x: (c + 0.5) * TILE_SIZE, y: (r + 0.5) * TILE_SIZE,
-        vx: 0, vy: 0, ownerId: p.id, range: p.range + 1, timer: 3.4,
+        vx: 0, vy: 0, ownerId: p.id, passableBy: p.id, range: p.range + 1, timer: 3.4,
         skin: p.custom.bombSkin, isHoming: true
       });
       triggerSfx('skill');
@@ -2574,7 +2564,7 @@
       p.powerCd = hero.powerCd;
       bombs.push({
         c, r, x: (c + 0.5) * TILE_SIZE, y: (r + 0.5) * TILE_SIZE,
-        vx: 0, vy: 0, ownerId: p.id, range: p.range, timer: 2.1,
+        vx: 0, vy: 0, ownerId: p.id, passableBy: p.id, range: p.range, timer: 2.1,
         skin: p.custom.bombSkin, isBubble: true
       });
       triggerSfx('skill');
@@ -2593,7 +2583,7 @@
       if (!bombUnder) {
         bombUnder = {
           c, r, x: (c + 0.5) * TILE_SIZE, y: (r + 0.5) * TILE_SIZE,
-          vx: 0, vy: 0, ownerId: p.id, range: p.range, timer: 2.2,
+          vx: 0, vy: 0, ownerId: p.id, passableBy: -1, range: p.range, timer: 2.2,
           skin: 'coco'
         };
         bombs.push(bombUnder);
@@ -2621,6 +2611,7 @@
     b.x = (landC + 0.5) * TILE_SIZE;
     b.y = (landR + 0.5) * TILE_SIZE;
     b.vx = 0; b.vy = 0;
+    b.passableBy = -1;
     spawnParticles(b.x, b.y, '#facc15', 8);
   }
 
@@ -2667,17 +2658,15 @@
     else if (p.curse === 'fast') effectiveSpeed *= 1.48;
 
     const step = effectiveSpeed * dt;
-    // Caixa de colisão enxuta (27px dentro de corredor de 50px) para curvas super fluidas
     const rad = 13.5;
 
     const myC = Math.floor(p.x / TILE_SIZE);
     const myR = Math.floor(p.y / TILE_SIZE);
-    const curCell = { c: myC, r: myR };
 
     if (p.canKick) {
       const targetC = myC + Math.sign(dx);
       const targetR = myR + Math.sign(dy);
-      const kickBomb = bombs.find(b => !b.isMine && b.c === targetC && b.r === targetR && b.vx === 0 && b.vy === 0);
+      const kickBomb = bombs.find(b => !b.isMine && b.c === targetC && b.r === targetR && b.vx === 0 && b.vy === 0 && b.passableBy !== p.id);
       if (kickBomb && (Math.abs(dx) > 0.2 || Math.abs(dy) > 0.2)) {
         kickBomb.vx = Math.abs(dx) > Math.abs(dy) ? Math.sign(dx) * 290 : 0;
         kickBomb.vy = Math.abs(dy) >= Math.abs(dx) ? Math.sign(dy) * 290 : 0;
@@ -2690,10 +2679,9 @@
         [nx - rad, ny - rad], [nx + rad, ny - rad],
         [nx - rad, ny + rad], [nx + rad, ny + rad]
       ];
-      return corners.every(([cx, cy]) => !isTileSolid(Math.floor(cx / TILE_SIZE), Math.floor(cy / TILE_SIZE), curCell));
+      return corners.every(([cx, cy]) => !isTileSolid(Math.floor(cx / TILE_SIZE), Math.floor(cy / TILE_SIZE), p.id));
     };
 
-    // Deslize de quina inteligente (alinha ao corredor livre mesmo segurando diagonal)
     let movedX = false;
     const nextX = p.x + dx * step;
     if (dx !== 0 && canStand(nextX, p.y)) {
@@ -2702,7 +2690,7 @@
     } else if (dx !== 0) {
       const targetC = myC + Math.sign(dx);
       const centerY = (myR + 0.5) * TILE_SIZE;
-      if (!isTileSolid(targetC, myR, curCell) && Math.abs(p.y - centerY) > 1.5 && Math.abs(p.y - centerY) < TILE_SIZE * 0.65) {
+      if (!isTileSolid(targetC, myR, p.id) && Math.abs(p.y - centerY) > 1.5 && Math.abs(p.y - centerY) < TILE_SIZE * 0.65) {
         p.y += Math.sign(centerY - p.y) * Math.min(step * 1.15, Math.abs(p.y - centerY));
         if (canStand(nextX, p.y)) { p.x = nextX; movedX = true; }
       }
@@ -2714,7 +2702,7 @@
     } else if (dy !== 0 && !movedX) {
       const targetR = myR + Math.sign(dy);
       const centerX = (myC + 0.5) * TILE_SIZE;
-      if (!isTileSolid(myC, targetR, curCell) && Math.abs(p.x - centerX) > 1.5 && Math.abs(p.x - centerX) < TILE_SIZE * 0.65) {
+      if (!isTileSolid(myC, targetR, p.id) && Math.abs(p.x - centerX) > 1.5 && Math.abs(p.x - centerX) < TILE_SIZE * 0.65) {
         p.x += Math.sign(centerX - p.x) * Math.min(step * 1.15, Math.abs(p.x - centerX));
         if (canStand(p.x, nextY)) p.y = nextY;
       }
@@ -2758,7 +2746,7 @@
       if (grid[tr][tc] === 0 && !bombs.some(b => b.c === tc && b.r === tr)) {
         bombs.push({
           c: tc, r: tr, x: (tc + 0.5) * TILE_SIZE, y: (tr + 0.5) * TILE_SIZE,
-          vx: 0, vy: 0, ownerId: p.id, range: 2, timer: 2.0, skin: 'classic', isGhostBomb: true
+          vx: 0, vy: 0, ownerId: p.id, passableBy: p.id, range: 2, timer: 2.0, skin: 'classic', isGhostBomb: true
         });
         p.bombCooldown = 8.0;
         triggerSfx('throw');
@@ -2831,6 +2819,7 @@
         y: (r + 0.5) * TILE_SIZE,
         vx: 0, vy: 0,
         ownerId: p.id,
+        passableBy: p.id,
         range: p.range,
         timer: 18,
         isMine: true,
@@ -2855,6 +2844,7 @@
       y: (r + 0.5) * TILE_SIZE,
       vx: 0, vy: 0,
       ownerId: p.id,
+      passableBy: p.id,
       range: p.range,
       timer: p.hasRemote ? 12 : fuseTime,
       skin: p.custom.bombSkin || 'classic',
@@ -2903,7 +2893,7 @@
         if (grid[tr][tc] === 0) {
           bombs.push({
             c: tc, r: tr, x: (tc + 0.5) * TILE_SIZE, y: (tr + 0.5) * TILE_SIZE,
-            vx: 0, vy: 0, ownerId: b.ownerId, range: 1, timer: 0.9, skin: 'caju'
+            vx: 0, vy: 0, ownerId: b.ownerId, passableBy: -1, range: 1, timer: 0.9, skin: 'caju'
           });
         }
       });
@@ -3021,22 +3011,13 @@
         if (inDanger && !dangerMap.has(`${cur.c},${cur.r}`) && cur.firstDir) {
           chosenDir = cur.firstDir;
           break;
-          if (i === MP.mySlot) {
-            const dist = Math.hypot(sp.x - lp.x, sp.y - lp.y);
-            if (dist > 68) { lp.x = sp.x; lp.y = sp.y; }
-            else if (dist > 14) { lp.x += (sp.x - lp.x) * 0.16; lp.y += (sp.y - lp.y) * 0.16; }
-          } else {
-            lp.x += (sp.x - lp.x) * 0.55;
-            lp.y += (sp.y - lp.y) * 0.55;
-            lp.walkPhase = sp.walkPhase;
-          }
         }
         const dirs = [[1, 0], [-1, 0], [0, 1], [0, -1]].sort(() => Math.random() - 0.5);
         for (const [dc, dr] of dirs) {
           const nc = cur.c + dc, nr = cur.r + dr;
           const key = `${nc},${nr}`;
           if (visited.has(key)) continue;
-          if (isTileSolid(nc, nr, { c, r })) continue;
+          if (isTileSolid(nc, nr, p.id)) continue;
           if (!inDanger && dangerMap.has(key)) continue;
           visited.add(key);
           queue.push({ c: nc, r: nr, firstDir: cur.firstDir || { x: dc, y: dr } });
@@ -3047,7 +3028,7 @@
         p.aiDir = chosenDir;
       } else {
         const safeDirs = [[1, 0], [-1, 0], [0, 1], [0, -1]].filter(([dc, dr]) =>
-          !isTileSolid(c + dc, r + dr, { c, r }) && !dangerMap.has(`${c + dc},${r + dr}`)
+          !isTileSolid(c + dc, r + dr, p.id) && !dangerMap.has(`${c + dc},${r + dr}`)
         );
         if (safeDirs.length) {
           const pick = safeDirs[Math.floor(Math.random() * safeDirs.length)];
@@ -3099,6 +3080,11 @@
         sendClientInputNow(false, false);
       }
       if (me && (me.alive || me.isGhost)) {
+        for (const pb of MP.localPredictedBombs) {
+          if (pb.passableBy === MP.mySlot && !isPlayerOverlappingTile(me.x, me.y, 13.5, pb.c, pb.r)) {
+            pb.passableBy = -1;
+          }
+        }
         const v = getMyMovementVector();
         movePlayerWithSlide(me, v.dx, v.dy, dt);
       }
@@ -3116,7 +3102,6 @@
       triggerRandomArenaEvent();
     }
 
-    // Meteoros da Chuva de Bombas
     for (let i = meteorTargets.length - 1; i >= 0; i--) {
       const mt = meteorTargets[i];
       mt.timer -= dt;
@@ -3124,18 +3109,16 @@
         meteorTargets.splice(i, 1);
         bombs.push({
           c: mt.c, r: mt.r, x: (mt.c + 0.5) * TILE_SIZE, y: (mt.r + 0.5) * TILE_SIZE,
-          vx: 0, vy: 0, ownerId: -1, range: 2, timer: 0.6, skin: 'rojao'
+          vx: 0, vy: 0, ownerId: -1, passableBy: -1, range: 2, timer: 0.6, skin: 'rojao'
         });
       }
     }
 
-    // Cactos do Mandacaru
     for (let i = cactiObstacles.length - 1; i >= 0; i--) {
       cactiObstacles[i].life -= dt;
       if (cactiObstacles[i].life <= 0) cactiObstacles.splice(i, 1);
     }
 
-    // Batata Quente Timer
     if (config.mode === 'hotpotato' && hotPotatoHolderId >= 0) {
       hotPotatoTimer -= dt;
       if (hotPotatoTimer <= 0) {
@@ -3182,7 +3165,6 @@
       }
     }
 
-    // Bolhas do Banheiro
     if (currentArena.effect === 'bubbles') {
       if (Math.random() < dt * 0.45 && bubbles.length < 3) {
         bubbles.push({
@@ -3214,7 +3196,6 @@
 
     const dangerMap = buildDangerMap();
 
-    // Atualiza jogadores e fantasmas
     for (const p of players) {
       if (!p.alive && !p.isGhost) continue;
       if (p.invuln > 0) p.invuln = Math.max(0, p.invuln - dt);
@@ -3270,7 +3251,6 @@
       }
     }
 
-    // Interações de Encostar (Caveira, Batata Quente, Espinho do Mandacaru)
     for (let i = 0; i < players.length; i++) {
       const a = players[i];
       if (!a.alive || a.isGhost) continue;
@@ -3304,9 +3284,16 @@
       }
     }
 
-    // Bombas
+    // Bombas (só vira sólida quando os 4 cantos do dono saírem do quadrado da bomba!)
     for (let i = bombs.length - 1; i >= 0; i--) {
       const b = bombs[i];
+
+      if (b.passableBy !== undefined && b.passableBy >= 0) {
+        const owner = players[b.passableBy];
+        if (!owner || !owner.alive || !isPlayerOverlappingTile(owner.x, owner.y, 13.5, b.c, b.r)) {
+          b.passableBy = -1;
+        }
+      }
 
       if (b.isHoming) {
         const target = players.find(o => o.id !== b.ownerId && o.alive && !o.isGhost);
@@ -3355,7 +3342,6 @@
       if (b.timer <= 0) explodeBomb(b);
     }
 
-    // Explosões e dano
     for (let i = explosions.length - 1; i >= 0; i--) {
       const ex = explosions[i];
       ex.life -= dt;
@@ -3456,7 +3442,6 @@
       }
     }
 
-    // Coleta de Power-ups
     for (let i = powerups.length - 1; i >= 0; i--) {
       const pu = powerups[i];
       for (const p of players) {
@@ -3498,7 +3483,6 @@
       }
     }
 
-    // Coleta de Moedas
     for (let i = coins.length - 1; i >= 0; i--) {
       const cn = coins[i];
       for (const p of players) {
@@ -3657,7 +3641,6 @@
       ctx.translate((Math.random() - 0.5) * screenShake, (Math.random() - 0.5) * screenShake);
     }
 
-    // 1. Chão xadrez
     for (let r = 0; r < ROWS; r++) {
       for (let c = 0; c < COLS; c++) {
         ctx.fillStyle = (r + c) % 2 === 0 ? currentArena.floor1 : currentArena.floor2;
@@ -3665,7 +3648,6 @@
       }
     }
 
-    // 2. Zonas Verdes
     for (const z of greenZones) {
       ctx.fillStyle = 'rgba(34, 197, 94, 0.45)';
       ctx.fillRect(z.c * TILE_SIZE + 3, z.r * TILE_SIZE + 3, TILE_SIZE - 6, TILE_SIZE - 6);
@@ -3674,7 +3656,6 @@
       ctx.strokeRect(z.c * TILE_SIZE + 3, z.r * TILE_SIZE + 3, TILE_SIZE - 6, TILE_SIZE - 6);
     }
 
-    // 3. Portais
     for (const pt of portals) {
       const px = (pt.c + 0.5) * TILE_SIZE;
       const py = (pt.r + 0.5) * TILE_SIZE;
@@ -3689,7 +3670,6 @@
       ctx.restore();
     }
 
-    // 4. Paredes e Blocos
     for (let r = 0; r < ROWS; r++) {
       for (let c = 0; c < COLS; c++) {
         const tile = grid[r] ? grid[r][c] : 0;
@@ -3720,7 +3700,6 @@
       }
     }
 
-    // 4b. Cactos do Mandacaru
     for (const cx of cactiObstacles) {
       ctx.font = '32px Fredoka, sans-serif';
       ctx.textAlign = 'center';
@@ -3728,7 +3707,6 @@
       ctx.fillText('🌵', (cx.c + 0.5) * TILE_SIZE, (cx.r + 0.5) * TILE_SIZE);
     }
 
-    // 4c. Alvos da Chuva de Bombas
     for (const mt of meteorTargets) {
       const mx = (mt.c + 0.5) * TILE_SIZE;
       const my = (mt.r + 0.5) * TILE_SIZE;
@@ -3739,7 +3717,6 @@
       ctx.stroke();
     }
 
-    // 5. Power-ups
     for (const pu of powerups) {
       const info = POWERUP_TYPES.find(x => x.type === pu.type) || POWERUP_TYPES[0];
       const px = (pu.c + 0.5) * TILE_SIZE;
@@ -3757,7 +3734,6 @@
       ctx.fillText(info.icon, px, py + 1);
     }
 
-    // 6. Moedas
     for (const cn of coins) {
       const cx = (cn.c + 0.5) * TILE_SIZE;
       const cy = (cn.r + 0.5) * TILE_SIZE + Math.sin(Date.now() * 0.009 + cn.c) * 3;
@@ -3774,7 +3750,6 @@
       ctx.fillText('💰', cx, cy + 1);
     }
 
-    // 7. Bombas com Skins
     const allBombs = [...bombs, ...MP.localPredictedBombs];
     for (const b of allBombs) {
       const pulse = 1 + Math.sin(Date.now() * 0.018) * 0.1;
@@ -3808,7 +3783,6 @@
       ctx.restore();
     }
 
-    // 8. Explosões e Ondas de Choque
     for (const ex of explosions) {
       const alpha = Math.min(1, ex.life * 2.5);
       ctx.save();
@@ -3830,7 +3804,6 @@
       ctx.restore();
     }
 
-    // 9. Bolhas
     for (const bb of bubbles) {
       ctx.fillStyle = 'rgba(56, 189, 248, 0.4)';
       ctx.strokeStyle = '#ffffff';
@@ -3841,7 +3814,6 @@
       ctx.stroke();
     }
 
-    // 10. Jogadores & Fantasmas
     const mySlotIdx = MP.active ? MP.mySlot : 0;
     for (let idx = 0; idx < players.length; idx++) {
       const p = players[idx];
@@ -3897,7 +3869,6 @@
       }
     }
 
-    // 11. Partículas e Textos Flutuantes
     for (const pt of particles) {
       ctx.save();
       ctx.globalAlpha = Math.max(0, pt.life / pt.maxLife);
@@ -3920,7 +3891,6 @@
       ctx.restore();
     }
 
-    // 12. Efeito Lanterna (Difícil ou Evento Apagão)
     if (config.difficulty === 'hard' || blackoutTimer > 0) {
       darkCtx.clearRect(0, 0, darkCanvas.width, darkCanvas.height);
       darkCtx.fillStyle = 'rgba(15, 23, 42, 0.88)';
@@ -3940,7 +3910,6 @@
       ctx.drawImage(darkCanvas, 0, 0);
     }
 
-    // 13. Contagem Regressiva (3, 2, 1, OLHA BOMBA!)
     if (countdownTimer > 0) {
       const label = countdownTimer > 0.65 ? String(Math.ceil(countdownTimer - 0.5)) : '💣 OLHA BOMBA!';
       ctx.save();
@@ -4643,7 +4612,6 @@
       window.addEventListener('pointercancel', endStick);
     }
 
-    // Botão Touch de Bomba
     const bombTouchBtn = document.getElementById('bombTouchBtn');
     if (bombTouchBtn) {
       bombTouchBtn.addEventListener('pointerdown', (e) => {
@@ -4668,7 +4636,6 @@
       bombTouchBtn.addEventListener('pointerleave', releaseBombBtn);
     }
 
-    // Botão Touch de Poder Exclusivo (⚡ PODER)
     const powerTouchBtn = document.getElementById('powerTouchBtn');
     if (powerTouchBtn) {
       powerTouchBtn.addEventListener('pointerdown', (e) => {
