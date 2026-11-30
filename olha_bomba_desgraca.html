@@ -513,9 +513,13 @@
 
       <!-- Seletor Rápido de Herói e Chapéu no Lobby -->
       <div class="w-full bg-amber-50 border-2 border-indigo-950 rounded-2xl p-2.5 text-left">
-        <div class="flex items-center justify-between mb-1.5">
-          <span class="text-[11px] font-bold uppercase text-indigo-950">🎭 Seu Herói na Sala:</span>
-          <span id="lobbySelectedHeroLabel" class="text-xs font-bold text-orange-600">Zé Caju 🌰</span>
+        <div class="flex items-center gap-2.5 mb-2 bg-white/90 border-2 border-amber-300 rounded-xl p-2">
+          <canvas id="lobbyPreviewCanvas" width="76" height="82" class="bg-amber-50 rounded-xl border-2 border-indigo-950 shrink-0"></canvas>
+          <div class="flex-1 min-w-0">
+            <div class="text-[10px] font-bold uppercase text-indigo-700">🎭 Prévia ao Vivo na Sala</div>
+            <div id="lobbySelectedHeroLabel" class="text-sm sm:text-base font-bold text-orange-600 truncate">Zé Caju 🌰</div>
+            <div id="lobbyHeroPowerHint" class="text-[10px] font-semibold text-indigo-900 leading-tight mt-0.5">⚡ Chuva de Castanha</div>
+          </div>
         </div>
         <div id="lobbyHeroPicker" class="grid grid-cols-4 gap-1.5 mb-2"></div>
         <div class="flex items-center justify-between gap-1.5">
@@ -1736,6 +1740,10 @@
     const myHero = CAST[myCur.charIdx] || CAST[0];
     const heroLbl = document.getElementById('lobbySelectedHeroLabel');
     if (heroLbl) heroLbl.textContent = `${myHero.name} ${myHero.badge}`;
+    const powerHint = document.getElementById('lobbyHeroPowerHint');
+    if (powerHint) powerHint.textContent = `${myHero.powerIcon} ${myHero.powerName}`;
+
+    drawLobbyPreview();
 
     const heroPicker = document.getElementById('lobbyHeroPicker');
     if (heroPicker) {
@@ -4254,6 +4262,24 @@
   }
 
   // ==================== 13. INTERFACE DO MENU & CAMARIM ====================
+  function drawLobbyPreview() {
+    const lc = document.getElementById('lobbyPreviewCanvas');
+    if (!lc) return;
+    const lctx = lc.getContext('2d');
+    lctx.clearRect(0, 0, lc.width, lc.height);
+    const cur = normalizeCustom(config.custom[0], 0);
+
+    lctx.fillStyle = 'rgba(251, 191, 36, 0.28)';
+    lctx.beginPath();
+    lctx.ellipse(38, 68, 24, 7, 0, 0, Math.PI * 2);
+    lctx.fill();
+
+    drawCharacterSprite(lctx, 38, 46, 17, cur, {
+      pose: 'victory',
+      walkPhase: 0
+    });
+  }
+
   function drawPreview() {
     const pc = document.getElementById('previewCanvas');
     if (!pc) return;
@@ -4517,6 +4543,7 @@
     updateGame(dt);
     renderGame();
     if (gameState === 'menu' && config.previewPose === 'run') drawPreview();
+    if (gameState === 'menu' && !document.getElementById('lobbyModal').classList.contains('hidden')) drawLobbyPreview();
     requestAnimationFrame(gameLoop);
   }
 
