@@ -7,74 +7,115 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <link rel="manifest" href="/manifest.json" />
-  <title>OLHA BOMBA, DESGRAÇA! - Edição Hero-Bomber v3.3</title>
+  <title>OLHA BOMBA, DESGRAÇA! - Edição Deluxe v4.0</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Lilita+One&display=swap" rel="stylesheet">
   <style>
     * { box-sizing: border-box; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
     body {
       font-family: 'Fredoka', system-ui, -apple-system, sans-serif;
       background:
-        radial-gradient(circle at 18% 12%, rgba(251, 146, 60, 0.35) 0%, transparent 42%),
-        radial-gradient(circle at 85% 15%, rgba(236, 72, 153, 0.28) 0%, transparent 40%),
-        radial-gradient(circle at 50% 0%, #3b1d6e 0%, #1e1142 58%, #0d0822 100%);
+        radial-gradient(circle at 15% 10%, rgba(251, 146, 60, 0.35) 0%, transparent 45%),
+        radial-gradient(circle at 85% 12%, rgba(236, 72, 153, 0.32) 0%, transparent 42%),
+        radial-gradient(circle at 50% 85%, rgba(56, 189, 248, 0.22) 0%, transparent 50%),
+        linear-gradient(160deg, #24104f 0%, #140a33 55%, #09051a 100%);
       color: #1e1b4b;
       margin: 0;
       min-height: 100vh;
       overflow-x: hidden;
     }
 
+    #menuBgCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 0;
+      pointer-events: none;
+      opacity: 0.34;
+      filter: blur(1px);
+    }
+
     .bunting-bar {
+      position: relative;
+      z-index: 2;
       width: 100%;
       height: 22px;
       background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='22' viewBox='0 0 160 22'%3E%3Cpath d='M0,2 Q80,9 160,2' fill='none' stroke='%23fde047' stroke-width='2'/%3E%3Cpolygon points='8,3 28,4 18,19' fill='%23ef4444' stroke='%231e1b4b' stroke-width='1.5'/%3E%3Cpolygon points='40,5 60,6 50,20' fill='%2338bdf8' stroke='%231e1b4b' stroke-width='1.5'/%3E%3Cpolygon points='72,6 92,6 82,21' fill='%23facc15' stroke='%231e1b4b' stroke-width='1.5'/%3E%3Cpolygon points='104,6 124,5 114,20' fill='%234ade80' stroke='%231e1b4b' stroke-width='1.5'/%3E%3Cpolygon points='136,4 156,3 146,19' fill='%23f472b6' stroke='%231e1b4b' stroke-width='1.5'/%3E%3C/svg%3E");
       background-repeat: repeat-x;
       pointer-events: none;
+      filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.35));
     }
 
     .panel-cartoon {
-      background: linear-gradient(180deg, #fffef9 0%, #fff7e6 100%);
-      border: 3.5px solid #1e1b4b;
-      box-shadow: 0 7px 0 #1e1b4b, 0 14px 28px rgba(0, 0, 0, 0.28);
+      background: linear-gradient(180deg, rgba(255, 254, 249, 0.96) 0%, rgba(255, 247, 232, 0.94) 100%);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 3px solid #1e1b4b;
+      box-shadow: 0 7px 0 #1e1b4b, 0 16px 32px rgba(0, 0, 0, 0.36), inset 0 2px 0 rgba(255, 255, 255, 0.9);
     }
 
     .btn-arcade {
       border: 2.5px solid #1e1b4b;
-      box-shadow: 0 4px 0 #1e1b4b;
-      transition: transform 0.08s ease, box-shadow 0.08s ease, filter 0.12s ease;
+      box-shadow: 0 4px 0 #1e1b4b, inset 0 2px 0 rgba(255, 255, 255, 0.45);
+      transition: transform 0.1s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.1s ease, filter 0.14s ease;
       cursor: pointer;
     }
-    .btn-arcade:hover { filter: brightness(1.06); transform: translateY(-1px); }
+    .btn-arcade:hover { filter: brightness(1.07); transform: translateY(-1.5px); }
     .btn-arcade:active {
-      transform: translateY(3px);
+      transform: translateY(3px) scale(0.98);
       box-shadow: 0 1px 0 #1e1b4b;
     }
     .btn-selected {
       outline: 3.5px solid #facc15;
-      box-shadow: 0 4px 0 #1e1b4b, 0 0 14px rgba(250, 204, 21, 0.65);
-      transform: translateY(-1px);
+      box-shadow: 0 4px 0 #1e1b4b, 0 0 18px rgba(250, 204, 21, 0.85), inset 0 2px 0 rgba(255, 255, 255, 0.65);
+      transform: translateY(-1.5px);
     }
 
     .char-card {
+      position: relative;
+      overflow: hidden;
       border: 2.5px solid #1e1b4b;
-      box-shadow: 0 4px 0 #1e1b4b;
-      transition: all 0.12s ease;
+      box-shadow: 0 4px 0 #1e1b4b, inset 0 2px 0 rgba(255, 255, 255, 0.7);
+      transition: all 0.14s cubic-bezier(0.22, 1, 0.36, 1);
       cursor: pointer;
     }
-    .char-card:hover { transform: translateY(-2px); filter: brightness(1.04); }
+    .char-card:hover { transform: translateY(-3px) scale(1.02); filter: brightness(1.05); }
     .char-card.selected {
-      background: linear-gradient(180deg, #fef08a 0%, #fde047 100%) !important;
-      outline: 3.5px solid #f97316;
-      transform: translateY(-2px) scale(1.02);
+      background: linear-gradient(180deg, #fef08a 0%, #fde047 65%, #f59e0b 100%) !important;
+      outline: 3.5px solid #fb923c;
+      box-shadow: 0 5px 0 #1e1b4b, 0 0 22px rgba(251, 146, 60, 0.75);
+      transform: translateY(-3px) scale(1.04);
+    }
+
+    @keyframes shineSweep {
+      0% { transform: translateX(-140%) skewX(-24deg); }
+      45%, 100% { transform: translateX(260%) skewX(-24deg); }
+    }
+    .btn-play-hero {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(180deg, #4ade80 0%, #22c55e 55%, #16a34a 100%);
+      box-shadow: 0 8px 0 #1e1b4b, 0 14px 30px rgba(34, 197, 94, 0.45), inset 0 3px 0 rgba(255, 255, 255, 0.6);
+    }
+    .btn-play-hero::after {
+      content: '';
+      position: absolute;
+      top: 0; left: 0;
+      width: 45%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.55), transparent);
+      animation: shineSweep 3.2s infinite;
+      pointer-events: none;
     }
 
     #gameCanvas {
       border: 5px solid #1e1b4b;
-      border-radius: 22px;
-      box-shadow: 0 12px 0 #1e1b4b, 0 22px 45px rgba(0, 0, 0, 0.55);
+      border-radius: 24px;
+      box-shadow: 0 12px 0 #1e1b4b, 0 24px 55px rgba(0, 0, 0, 0.65), 0 0 0 3px rgba(250, 204, 21, 0.25);
       background: #1e293b;
       max-width: 100%;
       max-height: 65vh;
@@ -180,12 +221,13 @@
     .bomb-arcade-btn.cooldown { filter: saturate(0.42) brightness(0.84); }
 
     .power-arcade-btn {
-      width: 72px;
-      height: 72px;
+      position: relative;
+      width: 74px;
+      height: 74px;
       border-radius: 9999px;
-      background: radial-gradient(circle at 32% 26%, #fde047 0%, #f59e0b 55%, #b45309 100%);
+      background: conic-gradient(#fde047 var(--cd-deg, 360deg), rgba(30, 27, 75, 0.72) 0deg);
       border: 3px solid #1e1b4b;
-      box-shadow: 0 5px 0 #1e1b4b, 0 10px 18px rgba(0, 0, 0, 0.35), inset 0 3px 5px rgba(255, 255, 255, 0.55);
+      box-shadow: 0 5px 0 #1e1b4b, 0 10px 20px rgba(0, 0, 0, 0.4);
       touch-action: none;
       display: flex;
       flex-direction: column;
@@ -195,17 +237,31 @@
       transition: transform 0.07s ease, box-shadow 0.07s ease, filter 0.1s ease;
       cursor: pointer;
     }
+    .power-arcade-btn::before {
+      content: '';
+      position: absolute;
+      inset: 5px;
+      border-radius: 9999px;
+      background: radial-gradient(circle at 32% 26%, #fef08a 0%, #f59e0b 65%, #b45309 100%);
+      border: 2px solid rgba(30, 27, 75, 0.35);
+      z-index: 0;
+    }
+    .power-arcade-btn > span { position: relative; z-index: 1; }
     .power-arcade-btn.pressed {
       transform: translateY(3px) scale(0.94);
       box-shadow: 0 2px 0 #1e1b4b;
     }
     .power-arcade-btn.recharging {
-      filter: grayscale(0.75) brightness(0.8);
+      filter: saturate(0.45) brightness(0.88);
     }
 
     .title-stroke {
+      font-family: 'Lilita One', 'Fredoka', system-ui, sans-serif;
+      background: linear-gradient(180deg, #fffbeb 0%, #fde047 45%, #f97316 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
       -webkit-text-stroke: 2.5px #1e1b4b;
-      text-shadow: 0 6px 0 #1e1b4b, 0 12px 25px rgba(251, 146, 60, 0.45);
+      filter: drop-shadow(0 6px 0 #1e1b4b) drop-shadow(0 12px 24px rgba(251, 146, 60, 0.55));
     }
     @keyframes floatSlow {
       0%, 100% { transform: translateY(0px) rotate(-1deg); }
@@ -223,20 +279,21 @@
   </style>
 </head>
 <body class="flex flex-col items-center justify-start pb-6">
+  <canvas id="menuBgCanvas"></canvas>
   <div class="bunting-bar"></div>
 
   <!-- ==================== MENU PRINCIPAL ==================== -->
-  <div id="menuScreen" class="w-full max-w-6xl px-2 sm:px-4 pt-1 flex flex-col gap-3.5">
+  <div id="menuScreen" class="relative z-10 w-full max-w-6xl px-2 sm:px-4 pt-1 flex flex-col gap-3.5">
     <header class="text-center py-1">
-      <div class="inline-flex flex-wrap items-center justify-center gap-2 bg-gradient-to-r from-amber-300 via-yellow-300 to-orange-300 border-[3px] border-indigo-950 px-4 py-1 rounded-full text-xs font-bold uppercase tracking-wider shadow-[0_4px_0_#1e1b4b] mb-1.5">
-        <span>⚡ Edição Hero-Bomber v3.3 • Poderes Exclusivos + Fantasma + MD3</span>
-        <button id="openTutorialBtn" class="bg-indigo-950 text-yellow-300 px-2 py-0.5 rounded-full text-[10px] hover:brightness-125">❓ Como Jogar</button>
+      <div class="inline-flex flex-wrap items-center justify-center gap-2 bg-gradient-to-r from-amber-300 via-yellow-200 to-orange-300 border-[3px] border-indigo-950 px-4 py-1 rounded-full text-xs font-bold uppercase tracking-wider shadow-[0_4px_0_#1e1b4b,0_0_20px_rgba(250,204,21,0.4)] mb-1.5">
+        <span>✨ Edição Deluxe v4.0 • Mapas Semi-3D + Poderes Exclusivos</span>
+        <button id="openTutorialBtn" class="bg-indigo-950 text-yellow-300 px-2.5 py-0.5 rounded-full text-[10px] hover:brightness-125">❓ Como Jogar</button>
       </div>
-      <h1 class="logo-float title-stroke text-3xl sm:text-5xl md:text-6xl font-bold text-yellow-300 tracking-wide">
+      <h1 class="logo-float title-stroke text-4xl sm:text-6xl md:text-7xl font-bold tracking-wider">
         OLHA BOMBA, DESGRAÇA!
       </h1>
       <p class="text-xs sm:text-sm font-bold text-amber-200 mt-1 drop-shadow">
-        8 Heróis com poderes exclusivos (Tecla E / ⚡), 9 modos caóticos e 12 arenas! 💥
+        8 Heróis com poderes exclusivos (Tecla E / ⚡), 9 modos caóticos e 12 arenas semi-3D! 💥
       </p>
     </header>
 
@@ -401,7 +458,7 @@
           </div>
         </div>
 
-        <button id="playBtn" class="btn-arcade w-full bg-gradient-to-r from-emerald-400 via-green-400 to-lime-400 text-indigo-950 py-4 rounded-3xl font-bold text-2xl tracking-wide shadow-[0_7px_0_#1e1b4b]">
+        <button id="playBtn" class="btn-arcade btn-play-hero w-full text-indigo-950 py-4 rounded-3xl font-bold text-2xl tracking-wide">
           ▶ BORA EXPLODIR TUDO!
         </button>
       </div>
@@ -409,7 +466,7 @@
   </div>
 
   <!-- ==================== TELA DO JOGO ==================== -->
-  <div id="gameScreen" class="hidden w-full max-w-4xl px-2 flex flex-col items-center gap-2 pt-1">
+  <div id="gameScreen" class="relative z-10 hidden w-full max-w-4xl px-2 flex flex-col items-center gap-2 pt-1">
     <div class="panel-cartoon w-full rounded-2xl p-2 flex flex-wrap items-center justify-between gap-2">
       <div id="hudPlayers" class="flex flex-wrap gap-1.5 flex-1"></div>
       <div class="flex items-center gap-1.5">
@@ -4166,9 +4223,14 @@
       const pwrLbl = document.getElementById('touchPowerLabel');
       const pcPwrBtn = document.getElementById('pcPowerBtn');
       const cdLeft = Math.ceil(me.powerCd || 0);
+      const maxCd = hero.powerCd || 10;
+      const pct = Math.max(0, Math.min(1, 1 - (me.powerCd || 0) / maxCd));
       if (pwrIcon) pwrIcon.textContent = hero.powerIcon;
       if (pwrLbl) pwrLbl.textContent = cdLeft > 0 ? `${cdLeft}s` : 'PODER';
-      if (pwrBtn) pwrBtn.classList.toggle('recharging', cdLeft > 0);
+      if (pwrBtn) {
+        pwrBtn.classList.toggle('recharging', cdLeft > 0);
+        pwrBtn.style.setProperty('--cd-deg', `${Math.round(pct * 360)}deg`);
+      }
       if (pcPwrBtn) pcPwrBtn.textContent = cdLeft > 0 ? `${hero.powerIcon} ${hero.powerName} (${cdLeft}s)` : `${hero.powerIcon} ${hero.powerName} [E]: PRONTO!`;
     }
 
@@ -4432,12 +4494,16 @@
       CAST.forEach((ch, idx) => {
         const isSel = cur.charIdx === idx;
         const card = document.createElement('button');
-        card.className = `char-card bg-white rounded-2xl p-1.5 flex flex-col items-center justify-between ${isSel ? 'selected' : ''}`;
+        card.className = `char-card rounded-2xl p-1.5 flex flex-col items-center justify-between ${isSel ? 'selected' : ''}`;
+        if (!isSel) {
+          card.style.background = `linear-gradient(180deg, #ffffff 0%, ${ch.hex}26 100%)`;
+        }
         const thumbUrl = `personagens/${ch.id}/preview/${ch.id}_preview_noshadow.png`;
         card.innerHTML = `
-          <div class="w-11 h-11 rounded-xl flex items-center justify-center overflow-hidden border-2 border-indigo-950" style="background:${ch.hex}33">
-            <img src="${thumbUrl}" alt="${ch.name}" class="w-10 h-10 object-contain" onerror="this.style.display='none';this.nextElementSibling.style.display='inline';" />
+          <div class="relative w-12 h-12 rounded-xl flex items-center justify-center overflow-hidden border-2 border-indigo-950 shadow-inner" style="background: radial-gradient(circle at 30% 25%, #ffffff, ${ch.hex}66)">
+            <img src="${thumbUrl}" alt="${ch.name}" class="w-11 h-11 object-contain" onerror="this.style.display='none';this.nextElementSibling.style.display='inline';" />
             <span style="display:none" class="text-xl">${ch.badge}</span>
+            <span class="absolute bottom-0 right-0 bg-indigo-950 text-yellow-300 text-[9px] px-1 rounded-tl-md leading-tight">${ch.powerIcon}</span>
           </div>
           <span class="text-[11px] font-bold text-indigo-950 mt-1 truncate w-full text-center">${ch.name}</span>
         `;
@@ -4646,14 +4712,62 @@
   }
 
   // ==================== 14. LOOP PRINCIPAL & INICIALIZAÇÃO ====================
+  const menuBgActors = CAST.map((ch, idx) => ({
+    charIdx: idx,
+    x: 80 + (idx * 170) % 1100,
+    y: 90 + (idx * 115) % 620,
+    vx: (idx % 2 === 0 ? 1 : -1) * (42 + (idx % 3) * 14),
+    vy: (idx % 3 === 0 ? 1 : -1) * (34 + (idx % 2) * 16),
+    phase: idx * 1.1
+  }));
+
+  function renderMenuBackground(dt) {
+    const bgc = document.getElementById('menuBgCanvas');
+    if (!bgc || gameState !== 'menu') return;
+    if (bgc.width !== window.innerWidth || bgc.height !== window.innerHeight) {
+      bgc.width = window.innerWidth;
+      bgc.height = window.innerHeight;
+    }
+    const bctx = bgc.getContext('2d');
+    bctx.clearRect(0, 0, bgc.width, bgc.height);
+
+    // Grade sutil estilo arena no fundo
+    bctx.strokeStyle = 'rgba(253, 224, 71, 0.14)';
+    bctx.lineWidth = 1.5;
+    const step = 72;
+    const off = (Date.now() * 0.015) % step;
+    for (let x = off; x < bgc.width; x += step) {
+      bctx.beginPath(); bctx.moveTo(x, 0); bctx.lineTo(x, bgc.height); bctx.stroke();
+    }
+    for (let y = off; y < bgc.height; y += step) {
+      bctx.beginPath(); bctx.moveTo(0, y); bctx.lineTo(bgc.width, y); bctx.stroke();
+    }
+
+    // Os 8 heróis desfilando animados no fundo do menu
+    for (const a of menuBgActors) {
+      a.x += a.vx * dt;
+      a.y += a.vy * dt;
+      a.phase += dt * 10;
+      if (a.x < 40 || a.x > bgc.width - 40) a.vx *= -1;
+      if (a.y < 40 || a.y > bgc.height - 40) a.vy *= -1;
+      drawCharacterSprite(bctx, a.x, a.y, 18, { charIdx: a.charIdx, faceIdx: 1 }, {
+        pose: 'run',
+        walkPhase: a.phase
+      });
+    }
+  }
+
   let lastTs = performance.now();
   function gameLoop(ts) {
     const dt = Math.min(0.05, (ts - lastTs) / 1000);
     lastTs = ts;
     updateGame(dt);
     renderGame();
-    if (gameState === 'menu' && config.previewPose === 'run') drawPreview();
-    if (gameState === 'menu' && !document.getElementById('lobbyModal').classList.contains('hidden')) drawLobbyPreview();
+    if (gameState === 'menu') {
+      renderMenuBackground(dt);
+      if (config.previewPose === 'run') drawPreview();
+      if (!document.getElementById('lobbyModal').classList.contains('hidden')) drawLobbyPreview();
+    }
     requestAnimationFrame(gameLoop);
   }
 
