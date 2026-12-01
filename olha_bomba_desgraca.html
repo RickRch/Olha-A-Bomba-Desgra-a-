@@ -7,7 +7,7 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <link rel="manifest" href="/manifest.json" />
-  <title>OLHA BOMBA, DESGRAÇA! - Edição Deluxe v4.0</title>
+  <title>OLHA BOMBA, DESGRAÇA! - Edição Deluxe v4.5</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdn.socket.io/4.7.5/socket.io.min.js"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,11 +18,10 @@
     body {
       font-family: 'Fredoka', system-ui, -apple-system, sans-serif;
       background:
-        radial-gradient(circle at 15% 10%, rgba(251, 146, 60, 0.35) 0%, transparent 45%),
-        radial-gradient(circle at 85% 12%, rgba(236, 72, 153, 0.32) 0%, transparent 42%),
-        radial-gradient(circle at 50% 85%, rgba(56, 189, 248, 0.22) 0%, transparent 50%),
-        linear-gradient(160deg, #24104f 0%, #140a33 55%, #09051a 100%);
-      color: #1e1b4b;
+        radial-gradient(circle at 12% 10%, rgba(254, 240, 138, 0.45) 0%, transparent 38%),
+        radial-gradient(circle at 88% 12%, rgba(244, 114, 182, 0.4) 0%, transparent 42%),
+        linear-gradient(180deg, #4f86f7 0%, #6d5ce7 42%, #8e54e9 74%, #3b1d6e 100%);
+      color: #231547;
       margin: 0;
       min-height: 100vh;
       overflow-x: hidden;
@@ -35,87 +34,134 @@
       height: 100%;
       z-index: 0;
       pointer-events: none;
-      opacity: 0.34;
-      filter: blur(1px);
+      opacity: 0.92;
     }
 
-    .bunting-bar {
-      position: relative;
-      z-index: 2;
-      width: 100%;
-      height: 22px;
-      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='22' viewBox='0 0 160 22'%3E%3Cpath d='M0,2 Q80,9 160,2' fill='none' stroke='%23fde047' stroke-width='2'/%3E%3Cpolygon points='8,3 28,4 18,19' fill='%23ef4444' stroke='%231e1b4b' stroke-width='1.5'/%3E%3Cpolygon points='40,5 60,6 50,20' fill='%2338bdf8' stroke='%231e1b4b' stroke-width='1.5'/%3E%3Cpolygon points='72,6 92,6 82,21' fill='%23facc15' stroke='%231e1b4b' stroke-width='1.5'/%3E%3Cpolygon points='104,6 124,5 114,20' fill='%234ade80' stroke='%231e1b4b' stroke-width='1.5'/%3E%3Cpolygon points='136,4 156,3 146,19' fill='%23f472b6' stroke='%231e1b4b' stroke-width='1.5'/%3E%3C/svg%3E");
-      background-repeat: repeat-x;
-      pointer-events: none;
-      filter: drop-shadow(0 3px 6px rgba(0, 0, 0, 0.35));
-    }
-
+    /* Painéis creme-claro estilo Nintendo / Supercell */
     .panel-cartoon {
-      background: linear-gradient(180deg, rgba(255, 254, 249, 0.96) 0%, rgba(255, 247, 232, 0.94) 100%);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
-      border: 3px solid #1e1b4b;
-      box-shadow: 0 7px 0 #1e1b4b, 0 16px 32px rgba(0, 0, 0, 0.36), inset 0 2px 0 rgba(255, 255, 255, 0.9);
+      background: linear-gradient(180deg, #fffdf9 0%, #fff7eb 100%);
+      border: 3px solid #2b1854;
+      box-shadow: 0 6px 0 #2b1854, 0 14px 28px rgba(24, 12, 58, 0.28), inset 0 2px 0 rgba(255, 255, 255, 0.95);
     }
 
+    /* Cardão Roxo de Destaque do Herói */
+    .panel-hero-showcase {
+      background:
+        radial-gradient(circle at 28% 38%, rgba(250, 204, 21, 0.25) 0%, transparent 55%),
+        radial-gradient(circle at 82% 20%, rgba(236, 72, 153, 0.32) 0%, transparent 50%),
+        linear-gradient(145deg, #5b3cc4 0%, #43248f 52%, #2c1568 100%);
+      border: 3.5px solid #2b1854;
+      box-shadow: 0 7px 0 #2b1854, 0 18px 34px rgba(24, 12, 58, 0.42), inset 0 2px 0 rgba(255, 255, 255, 0.28);
+    }
+
+    /* Botões Pílula Glossy */
     .btn-arcade {
-      border: 2.5px solid #1e1b4b;
-      box-shadow: 0 4px 0 #1e1b4b, inset 0 2px 0 rgba(255, 255, 255, 0.45);
+      border: 2.5px solid #2b1854;
+      box-shadow: 0 3.5px 0 #2b1854, inset 0 2.5px 0 rgba(255, 255, 255, 0.55);
       transition: transform 0.1s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.1s ease, filter 0.14s ease;
       cursor: pointer;
     }
-    .btn-arcade:hover { filter: brightness(1.07); transform: translateY(-1.5px); }
+    .btn-arcade:hover { filter: brightness(1.06); transform: translateY(-1.5px); }
     .btn-arcade:active {
-      transform: translateY(3px) scale(0.98);
-      box-shadow: 0 1px 0 #1e1b4b;
-    }
-    .btn-selected {
-      outline: 3.5px solid #facc15;
-      box-shadow: 0 4px 0 #1e1b4b, 0 0 18px rgba(250, 204, 21, 0.85), inset 0 2px 0 rgba(255, 255, 255, 0.65);
-      transform: translateY(-1.5px);
+      transform: translateY(2.5px) scale(0.98);
+      box-shadow: 0 1px 0 #2b1854;
     }
 
+    .pill-lavender {
+      background: linear-gradient(180deg, #eef2ff 0%, #d8d4fe 100%);
+      color: #2b1854;
+    }
+    .pill-gold {
+      background: linear-gradient(180deg, #fef08a 0%, #facc15 55%, #f59e0b 100%);
+      color: #2b1854;
+    }
+    .pill-green {
+      background: linear-gradient(180deg, #a3e635 0%, #4ade80 55%, #22c55e 100%);
+      color: #173317;
+    }
+    .pill-nav {
+      background: linear-gradient(180deg, #6366f1 0%, #4338ca 100%);
+      color: #ffffff;
+    }
+    .pill-nav.active {
+      background: linear-gradient(180deg, #fef08a 0%, #facc15 55%, #f59e0b 100%);
+      color: #2b1854;
+      box-shadow: 0 4px 0 #2b1854, 0 0 16px rgba(250, 204, 21, 0.65), inset 0 2.5px 0 rgba(255, 255, 255, 0.75);
+    }
+
+    .btn-selected {
+      outline: 3px solid #f59e0b;
+      box-shadow: 0 4px 0 #2b1854, 0 0 14px rgba(250, 204, 21, 0.8), inset 0 2.5px 0 rgba(255, 255, 255, 0.75);
+      transform: translateY(-1px);
+    }
+
+    /* Cards de Herói Estilo Seleção AAA */
     .char-card {
       position: relative;
       overflow: hidden;
-      border: 2.5px solid #1e1b4b;
-      box-shadow: 0 4px 0 #1e1b4b, inset 0 2px 0 rgba(255, 255, 255, 0.7);
+      border: 3px solid #2b1854;
+      box-shadow: 0 4px 0 #2b1854, inset 0 2px 0 rgba(255, 255, 255, 0.65);
       transition: all 0.14s cubic-bezier(0.22, 1, 0.36, 1);
       cursor: pointer;
     }
-    .char-card:hover { transform: translateY(-3px) scale(1.02); filter: brightness(1.05); }
+    .char-card:hover { transform: translateY(-3px) scale(1.025); filter: brightness(1.06); }
     .char-card.selected {
-      background: linear-gradient(180deg, #fef08a 0%, #fde047 65%, #f59e0b 100%) !important;
-      outline: 3.5px solid #fb923c;
-      box-shadow: 0 5px 0 #1e1b4b, 0 0 22px rgba(251, 146, 60, 0.75);
-      transform: translateY(-3px) scale(1.04);
+      border-color: #f59e0b;
+      outline: 3.5px solid #fde047;
+      box-shadow: 0 5px 0 #2b1854, 0 0 22px rgba(250, 204, 21, 0.9);
+      transform: translateY(-3px) scale(1.03);
+    }
+    .char-name-ribbon {
+      background: linear-gradient(180deg, #3b2270 0%, #24134a 100%);
+      color: #ffffff;
+      border-top: 2px solid #2b1854;
+      text-shadow: 0 1.5px 0 #14082c;
+    }
+
+    /* Miniaturas de Arena no Carrossel */
+    .arena-thumb-btn {
+      position: relative;
+      overflow: hidden;
+      border: 2.5px solid #2b1854;
+      box-shadow: 0 3px 0 #2b1854;
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
+      cursor: pointer;
+    }
+    .arena-thumb-btn:hover { transform: translateY(-2px); }
+    .arena-thumb-btn.selected {
+      border-color: #f59e0b;
+      outline: 3px solid #fde047;
+      box-shadow: 0 4px 0 #2b1854, 0 0 14px rgba(250, 204, 21, 0.85);
+      transform: translateY(-2px) scale(1.04);
     }
 
     @keyframes shineSweep {
       0% { transform: translateX(-140%) skewX(-24deg); }
-      45%, 100% { transform: translateX(260%) skewX(-24deg); }
+      45%, 100% { transform: translateX(280%) skewX(-24deg); }
     }
     .btn-play-hero {
       position: relative;
       overflow: hidden;
-      background: linear-gradient(180deg, #4ade80 0%, #22c55e 55%, #16a34a 100%);
-      box-shadow: 0 8px 0 #1e1b4b, 0 14px 30px rgba(34, 197, 94, 0.45), inset 0 3px 0 rgba(255, 255, 255, 0.6);
+      background: linear-gradient(180deg, #bef264 0%, #65d63c 48%, #2eb82e 100%);
+      border: 3.5px solid #2b1854;
+      box-shadow: 0 7px 0 #2b1854, 0 14px 28px rgba(24, 12, 58, 0.35), inset 0 4px 0 rgba(255, 255, 255, 0.65);
+      color: #122b12;
     }
     .btn-play-hero::after {
       content: '';
       position: absolute;
       top: 0; left: 0;
-      width: 45%;
+      width: 42%;
       height: 100%;
-      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.55), transparent);
-      animation: shineSweep 3.2s infinite;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.6), transparent);
+      animation: shineSweep 3s infinite;
       pointer-events: none;
     }
 
     #gameCanvas {
-      border: 5px solid #1e1b4b;
+      border: 5px solid #2b1854;
       border-radius: 24px;
-      box-shadow: 0 12px 0 #1e1b4b, 0 24px 55px rgba(0, 0, 0, 0.65), 0 0 0 3px rgba(250, 204, 21, 0.25);
+      box-shadow: 0 12px 0 #2b1854, 0 24px 55px rgba(0, 0, 0, 0.55), 0 0 0 3px rgba(250, 204, 21, 0.3);
       background: #1e293b;
       max-width: 100%;
       max-height: 65vh;
@@ -255,19 +301,19 @@
       filter: saturate(0.45) brightness(0.88);
     }
 
-    .title-stroke {
+    .logo-badge-title {
       font-family: 'Lilita One', 'Fredoka', system-ui, sans-serif;
       background: linear-gradient(180deg, #fffbeb 0%, #fde047 45%, #f97316 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
-      -webkit-text-stroke: 2.5px #1e1b4b;
-      filter: drop-shadow(0 6px 0 #1e1b4b) drop-shadow(0 12px 24px rgba(251, 146, 60, 0.55));
+      -webkit-text-stroke: 2px #2b1854;
+      filter: drop-shadow(0 4px 0 #2b1854);
     }
     @keyframes floatSlow {
-      0%, 100% { transform: translateY(0px) rotate(-1deg); }
-      50% { transform: translateY(-4px) rotate(1deg); }
+      0%, 100% { transform: translateY(0px) rotate(-2deg); }
+      50% { transform: translateY(-3px) rotate(-0.5deg); }
     }
-    .logo-float { animation: floatSlow 3.2s ease-in-out infinite; }
+    .logo-float { animation: floatSlow 3.4s ease-in-out infinite; }
 
     @keyframes popBanner {
       0% { transform: translate(-50%, -12px) scale(0.7); opacity: 0; }
@@ -276,191 +322,306 @@
       100% { transform: translate(-50%, -10px) scale(0.95); opacity: 0; }
     }
     .combo-pop { animation: popBanner 2.3s ease forwards; }
+
+    /* Oculta scrollbar feia no carrossel */
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
   </style>
 </head>
 <body class="flex flex-col items-center justify-start pb-6">
   <canvas id="menuBgCanvas"></canvas>
-  <div class="bunting-bar"></div>
 
-  <!-- ==================== MENU PRINCIPAL ==================== -->
-  <div id="menuScreen" class="relative z-10 w-full max-w-6xl px-2 sm:px-4 pt-1 flex flex-col gap-3.5">
-    <header class="text-center py-1">
-      <div class="inline-flex flex-wrap items-center justify-center gap-2 bg-gradient-to-r from-amber-300 via-yellow-200 to-orange-300 border-[3px] border-indigo-950 px-4 py-1 rounded-full text-xs font-bold uppercase tracking-wider shadow-[0_4px_0_#1e1b4b,0_0_20px_rgba(250,204,21,0.4)] mb-1.5">
-        <span>✨ Edição Deluxe v4.0 • Mapas Semi-3D + Poderes Exclusivos</span>
-        <button id="openTutorialBtn" class="bg-indigo-950 text-yellow-300 px-2.5 py-0.5 rounded-full text-[10px] hover:brightness-125">❓ Como Jogar</button>
+  <!-- ==================== MENU PRINCIPAL (REDESIGN v4.5) ==================== -->
+  <div id="menuScreen" class="relative z-10 w-full max-w-[1220px] px-2 sm:px-4 pt-2.5 flex flex-col gap-3">
+    <!-- Barra de Navegação Superior Estilo Console/Arcade -->
+    <header class="flex flex-wrap items-center justify-between gap-2 px-1">
+      <!-- Logo Compacto Cartoon -->
+      <div class="logo-float flex items-center gap-1.5 select-none">
+        <span class="text-3xl sm:text-4xl drop-shadow-[0_4px_0_#2b1854]">💣</span>
+        <div class="leading-none">
+          <div class="text-[10px] sm:text-xs font-extrabold uppercase tracking-wider text-yellow-200 drop-shadow-[0_2px_0_#2b1854]">OLHA A</div>
+          <div class="logo-badge-title text-2xl sm:text-3xl font-bold tracking-wide leading-[0.9]">BOMBA DESGRAÇA!</div>
+        </div>
       </div>
-      <h1 class="logo-float title-stroke text-4xl sm:text-6xl md:text-7xl font-bold tracking-wider">
-        OLHA BOMBA, DESGRAÇA!
-      </h1>
-      <p class="text-xs sm:text-sm font-bold text-amber-200 mt-1 drop-shadow">
-        8 Heróis com poderes exclusivos (Tecla E / ⚡), 9 modos caóticos e 12 arenas semi-3D! 💥
-      </p>
+
+      <!-- Abas Centrais Glossy -->
+      <nav class="flex flex-wrap items-center justify-center gap-1.5 sm:gap-2">
+        <button data-menu-tab="personagens" class="menu-nav-tab btn-arcade pill-nav active px-3.5 sm:px-4 py-1.5 rounded-full font-bold text-xs sm:text-sm uppercase tracking-wide flex items-center gap-1.5">
+          <span>⭐</span><span>Personagens</span>
+        </button>
+        <button data-menu-tab="mapas" class="menu-nav-tab btn-arcade pill-nav px-3.5 sm:px-4 py-1.5 rounded-full font-bold text-xs sm:text-sm uppercase tracking-wide flex items-center gap-1.5">
+          <span>🗺️</span><span>Mapas</span>
+        </button>
+        <button data-menu-tab="online" class="menu-nav-tab btn-arcade pill-nav px-3.5 sm:px-4 py-1.5 rounded-full font-bold text-xs sm:text-sm uppercase tracking-wide flex items-center gap-1.5">
+          <span>🌐</span><span>Online</span>
+        </button>
+        <button data-menu-tab="config" class="menu-nav-tab btn-arcade pill-nav px-3.5 sm:px-4 py-1.5 rounded-full font-bold text-xs sm:text-sm uppercase tracking-wide flex items-center gap-1.5">
+          <span>⚙️</span><span>Configurações</span>
+        </button>
+      </nav>
+
+      <!-- Botão Ajuda / Status -->
+      <div class="flex items-center gap-1.5">
+        <button id="openTutorialBtn" class="btn-arcade pill-nav px-3 py-1.5 rounded-full text-xs font-bold flex items-center gap-1">
+          <span>❓</span><span class="hidden sm:inline">Como Jogar</span>
+        </button>
+      </div>
     </header>
 
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
-      <div class="lg:col-span-7 flex flex-col gap-3.5">
-
-        <div class="panel-cartoon rounded-3xl p-4">
+    <!-- ==================== ABA 1: PERSONAGENS (DASHBOARD PRINCIPAL) ==================== -->
+    <div id="tabViewPersonagens" class="grid grid-cols-1 lg:grid-cols-12 gap-3.5 items-stretch">
+      <!-- COLUNA ESQUERDA: HERÓIS + CONFIG RÁPIDA + 9 MODOS -->
+      <div class="lg:col-span-7 flex flex-col gap-3">
+        <!-- 1. Escolha seu Herói (Grade 4x2 com Cards Coloridos) -->
+        <div class="panel-cartoon rounded-[24px] p-3 sm:p-3.5">
           <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
-            <div class="flex items-center gap-2">
-              <span class="text-xl">🎭</span>
-              <h2 class="text-sm sm:text-base font-bold uppercase tracking-wider text-indigo-950">Escolha seu Herói</h2>
+            <div class="flex items-center gap-1.5">
+              <span class="text-xl drop-shadow-sm">⭐</span>
+              <h2 class="text-sm sm:text-base font-extrabold uppercase tracking-wide text-indigo-950">Escolha seu Herói!</h2>
             </div>
-            <div class="flex items-center gap-1.5 bg-indigo-100 px-2.5 py-1 rounded-xl border-2 border-indigo-950">
-              <span class="text-[11px] font-bold text-indigo-950">Editando:</span>
-              <button id="editP1Btn" class="btn-arcade bg-sky-300 text-indigo-950 px-2.5 py-0.5 rounded-lg text-xs font-bold">P1</button>
-              <button id="editP2Btn" class="btn-arcade bg-white text-indigo-950 px-2.5 py-0.5 rounded-lg text-xs font-bold">P2</button>
+            <div class="inline-flex items-center p-0.5 bg-indigo-100 rounded-full border-2 border-indigo-950">
+              <button id="editP1Btn" class="px-3 py-0.5 rounded-full text-xs font-extrabold transition-all cursor-pointer">P1</button>
+              <button id="editP2Btn" class="px-3 py-0.5 rounded-full text-xs font-extrabold transition-all cursor-pointer">P2</button>
             </div>
           </div>
           <div id="characterGrid" class="grid grid-cols-4 gap-2"></div>
         </div>
 
-        <div class="panel-cartoon rounded-3xl p-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
-          <div>
-            <h2 class="text-xs font-bold uppercase tracking-wider text-indigo-900 mb-1.5">👥 Jogadores (Offline)</h2>
-            <div class="grid grid-cols-2 gap-2">
-              <button id="p1ModeBtn" class="btn-arcade bg-sky-300 text-indigo-950 py-1.5 rounded-xl font-bold text-xs">1 Jogador</button>
-              <button id="p2ModeBtn" class="btn-arcade bg-orange-200 text-indigo-950 py-1.5 rounded-xl font-bold text-xs">2 Jogadores</button>
+        <!-- 2. Jogadores, Dificuldade, Apelido, Loja & Troféus -->
+        <div class="panel-cartoon rounded-[24px] p-3 sm:p-3.5 flex flex-col gap-2.5">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+            <div>
+              <div class="text-[11px] font-extrabold uppercase tracking-wider text-indigo-950 mb-1 flex items-center gap-1">
+                <span>⚙️</span><span>Jogadores (Offline)</span>
+              </div>
+              <div class="grid grid-cols-2 gap-1.5">
+                <button id="p1ModeBtn" class="btn-arcade pill-gold py-1.5 px-2 rounded-full font-bold text-xs">👤 1 Jogador</button>
+                <button id="p2ModeBtn" class="btn-arcade pill-lavender py-1.5 px-2 rounded-full font-bold text-xs">👥 2 Jogadores</button>
+              </div>
+            </div>
+            <div>
+              <div class="text-[11px] font-extrabold uppercase tracking-wider text-indigo-950 mb-1 flex items-center gap-1">
+                <span>📊</span><span>Dificuldade</span>
+              </div>
+              <div class="grid grid-cols-3 gap-1.5">
+                <button id="diffEasyBtn" class="btn-arcade pill-green py-1.5 px-1 rounded-full font-bold text-xs">Fácil</button>
+                <button id="diffNormalBtn" class="btn-arcade pill-lavender py-1.5 px-1 rounded-full font-bold text-xs">Normal</button>
+                <button id="diffHardBtn" class="btn-arcade pill-lavender py-1.5 px-1 rounded-full font-bold text-xs">Difícil 🔦</button>
+              </div>
             </div>
           </div>
-          <div>
-            <h2 class="text-xs font-bold uppercase tracking-wider text-indigo-900 mb-1.5">🔥 Dificuldade</h2>
-            <div class="grid grid-cols-3 gap-1.5">
-              <button id="diffEasyBtn" class="btn-arcade bg-emerald-200 text-indigo-950 py-1.5 rounded-xl font-bold text-xs">Fácil</button>
-              <button id="diffNormalBtn" class="btn-arcade bg-sky-300 text-indigo-950 py-1.5 rounded-xl font-bold text-xs">Normal</button>
-              <button id="diffHardBtn" class="btn-arcade bg-rose-300 text-indigo-950 py-1.5 rounded-xl font-bold text-xs">Difícil 🔦</button>
-            </div>
-          </div>
-          <div class="sm:col-span-2 flex flex-wrap items-center gap-2 pt-1.5 border-t-2 border-amber-200">
-            <label for="nicknameInput" class="text-xs font-bold uppercase text-indigo-900">🏷️ Apelido:</label>
-            <input id="nicknameInput" type="text" maxlength="12" placeholder="Ex: Lampião..." class="flex-1 min-w-[120px] px-3 py-1.5 rounded-xl border-2 border-indigo-950 font-bold text-sm bg-white text-indigo-950 focus:outline-none focus:ring-2 focus:ring-amber-400" />
-            <button id="shopBtn" class="btn-arcade bg-amber-300 text-indigo-950 px-2.5 py-1.5 rounded-xl font-bold text-xs">🪙 Loja (<span id="menuCoinsCount">0</span>)</button>
-            <button id="trophiesBtn" class="btn-arcade bg-yellow-300 text-indigo-950 px-2.5 py-1.5 rounded-xl font-bold text-xs">🏆 Troféus</button>
-          </div>
-        </div>
-
-        <div class="panel-cartoon rounded-3xl p-4">
-          <h2 class="text-sm font-bold uppercase tracking-wider text-indigo-900 mb-2">🎮 Modo de Jogo (9 Modos)</h2>
-          <div id="modeList" class="grid grid-cols-3 gap-1.5"></div>
-          <p id="modeDesc" class="mt-2.5 text-xs sm:text-sm font-semibold text-indigo-950 bg-amber-100 rounded-xl px-3 py-2 border-2 border-amber-300">
-            Arcade: Elimine todos os outros cabras da arena para vencer!
-          </p>
-        </div>
-
-        <div class="panel-cartoon rounded-3xl p-4">
-          <div class="flex items-center justify-between mb-2">
-            <h2 class="text-sm font-bold uppercase tracking-wider text-indigo-900">🎛️ Mutadores da Partida</h2>
-            <span class="text-[11px] font-bold text-indigo-700">Ligue pra zoar as regras!</span>
-          </div>
-          <div id="mutatorsList" class="grid grid-cols-2 sm:grid-cols-4 gap-1.5"></div>
-        </div>
-
-        <div class="panel-cartoon rounded-3xl p-4">
-          <h2 class="text-sm font-bold uppercase tracking-wider text-indigo-900 mb-2">🗺️ Arena Temática (12 Mapas)</h2>
-          <div id="arenaList" class="grid grid-cols-3 sm:grid-cols-4 gap-1.5"></div>
-        </div>
-
-        <div class="panel-cartoon rounded-3xl p-4 bg-gradient-to-br from-indigo-50 via-sky-50 to-amber-50">
-          <div class="flex items-center justify-between mb-2">
-            <h2 class="text-sm font-bold uppercase tracking-wider text-indigo-900">🌐 Multiplayer Online (Até 4P)</h2>
-            <div class="flex items-center gap-1.5">
-              <button id="rankingBtn" class="btn-arcade bg-amber-300 text-indigo-950 px-2.5 py-0.5 rounded-lg font-bold text-[11px]">👑 Top 10</button>
-              <span id="mpBadge" class="text-[11px] font-bold px-2.5 py-0.5 rounded-full bg-slate-200 text-slate-700 border border-slate-300">Offline</span>
-            </div>
-          </div>
-
-          <div class="flex items-center gap-1.5 mb-2">
-            <span class="text-[11px] font-bold text-indigo-900 shrink-0">🖥️ Servidor:</span>
-            <input id="serverUrlInput" type="text" placeholder="https://olha-bomba-desgraca.onrender.com" class="flex-1 min-w-0 px-2.5 py-1 rounded-lg border-2 border-indigo-950 text-xs font-mono bg-white text-indigo-950" />
-          </div>
-
-          <div class="flex flex-col sm:flex-row gap-2 items-stretch sm:items-center">
-            <button id="createRoomBtn" class="btn-arcade bg-violet-500 text-white px-3.5 py-2 rounded-xl font-bold text-xs sm:text-sm shrink-0">
-              ➕ Criar Sala
+          <div class="flex flex-wrap items-center gap-2 pt-2 border-t-2 border-indigo-100">
+            <label for="nicknameInput" class="text-[11px] font-extrabold uppercase text-indigo-950 flex items-center gap-1 shrink-0">
+              <span>🏆</span><span>Apelido:</span>
+            </label>
+            <input id="nicknameInput" type="text" maxlength="12" placeholder="Seu apelido..." class="flex-1 min-w-[120px] px-3 py-1.5 rounded-full border-2 border-indigo-950 font-bold text-xs sm:text-sm bg-white text-indigo-950 focus:outline-none focus:ring-2 focus:ring-amber-400" />
+            <button id="shopBtn" class="btn-arcade pill-gold px-3 py-1.5 rounded-full font-bold text-xs flex items-center gap-1">
+              <span>🛒</span><span>Loja (<span id="menuCoinsCount">0</span>🪙)</span>
             </button>
-            <div class="flex flex-1 gap-1.5">
-              <input id="roomCodeInput" type="text" maxlength="6" placeholder="CÓDIGO (6)" class="flex-1 min-w-0 px-3 py-2 rounded-xl border-2 border-indigo-950 font-mono font-bold text-center uppercase text-sm bg-white text-indigo-950 focus:outline-none focus:ring-2 focus:ring-yellow-400" />
-              <button id="joinRoomBtn" class="btn-arcade bg-sky-400 text-indigo-950 px-3.5 py-2 rounded-xl font-bold text-xs sm:text-sm shrink-0">
-                🚪 Entrar
-              </button>
-            </div>
+            <button id="trophiesBtn" class="btn-arcade pill-lavender px-3 py-1.5 rounded-full font-bold text-xs flex items-center gap-1">
+              <span>🏆</span><span>Troféus</span>
+            </button>
           </div>
+        </div>
 
-          <div class="mt-2.5 bg-white/85 border-2 border-indigo-200 rounded-xl p-2">
-            <div class="flex items-center justify-between mb-1.5">
-              <span class="text-[11px] font-bold uppercase text-indigo-900">📢 Salas Públicas Abertas</span>
-              <button id="refreshRoomsBtn" class="btn-arcade bg-sky-200 text-indigo-950 px-2 py-0.5 rounded-lg font-bold text-[10px]">🔄 Atualizar</button>
-            </div>
-            <div id="publicRoomsList" class="flex flex-wrap gap-1.5 text-xs text-slate-500 font-semibold">
-              Clique em "Atualizar" para ver salas abertas no servidor.
-            </div>
+        <!-- 3. Modo de Jogo (9 Modos em Pílulas 3x3) -->
+        <div class="panel-cartoon rounded-[24px] p-3 sm:p-3.5">
+          <h2 class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-indigo-950 mb-2 flex items-center gap-1.5">
+            <span>🎮</span><span>Modo de Jogo (9 Modos)</span>
+          </h2>
+          <div id="modeList" class="grid grid-cols-3 gap-2"></div>
+          <div class="mt-2.5 flex items-center gap-2 text-xs font-bold text-indigo-950 bg-amber-100/95 rounded-full px-3.5 py-1.5 border-2 border-amber-400">
+            <span class="w-4 h-4 rounded-full bg-amber-500 text-white text-[10px] flex items-center justify-center shrink-0 font-black">!</span>
+            <p id="modeDesc" class="truncate sm:whitespace-normal">Arcade: Elimine todos os outros cabras da arena para vencer!</p>
           </div>
-
-          <p id="mpStatusText" class="mt-2 text-xs font-semibold text-indigo-800"></p>
         </div>
       </div>
 
-      <div class="lg:col-span-5 flex flex-col gap-3.5 lg:sticky lg:top-3">
-        <div class="panel-cartoon rounded-3xl p-4 flex flex-col gap-3">
-          <div class="flex items-center justify-between">
-            <h2 class="text-sm sm:text-base font-bold uppercase tracking-wider text-indigo-950">🪞 Camarim & Poderes</h2>
-            <button id="randomStyleBtn" class="btn-arcade bg-yellow-300 text-indigo-950 px-2.5 py-1 rounded-xl text-xs font-bold">
-              🎲 Aleatório
-            </button>
-          </div>
-
-          <div class="bg-gradient-to-b from-sky-100 via-amber-50 to-amber-100 border-[3px] border-indigo-950 rounded-2xl p-3 flex items-center gap-3">
-            <div class="flex flex-col items-center gap-1.5 shrink-0">
-              <canvas id="previewCanvas" width="112" height="122" class="bg-white/95 rounded-2xl border-2 border-indigo-950 shadow-inner"></canvas>
-              <div class="flex gap-1">
-                <button data-pose="idle" class="pose-btn btn-arcade bg-yellow-300 text-indigo-950 px-1.5 py-0.5 rounded-md text-[10px] font-bold">🧍</button>
-                <button data-pose="run" class="pose-btn btn-arcade bg-white text-indigo-950 px-1.5 py-0.5 rounded-md text-[10px] font-bold">🏃</button>
-                <button data-pose="victory" class="pose-btn btn-arcade bg-white text-indigo-950 px-1.5 py-0.5 rounded-md text-[10px] font-bold">🏆</button>
-                <button data-pose="death" class="pose-btn btn-arcade bg-white text-indigo-950 px-1.5 py-0.5 rounded-md text-[10px] font-bold">💀</button>
+      <!-- COLUNA DIREITA: CARDÃO ROXO DO HERÓI + CAMARIM & ARENAS + BOTÃO VERDE -->
+      <div class="lg:col-span-5 flex flex-col gap-3 justify-between">
+        <!-- 1. Cardão Roxo de Destaque do Herói -->
+        <div class="panel-hero-showcase rounded-[26px] p-3.5 sm:p-4 text-white relative overflow-hidden">
+          <div class="grid grid-cols-12 gap-2.5 items-center relative z-10">
+            <!-- Esquerda: Canvas do Herói Ampliado + Poses -->
+            <div class="col-span-5 flex flex-col items-center justify-center gap-1.5">
+              <div class="relative flex items-center justify-center">
+                <canvas id="previewCanvas" width="136" height="148" class="max-w-full h-auto drop-shadow-[0_10px_14px_rgba(15,8,40,0.5)]"></canvas>
+              </div>
+              <div class="flex gap-1 bg-indigo-950/60 p-1 rounded-full border border-indigo-400/40">
+                <button data-pose="idle" class="pose-btn btn-arcade pill-gold px-2 py-0.5 rounded-full text-[10px] font-bold" title="Parado">🧍</button>
+                <button data-pose="run" class="pose-btn btn-arcade bg-white text-indigo-950 px-2 py-0.5 rounded-full text-[10px] font-bold" title="Correndo">🏃</button>
+                <button data-pose="victory" class="pose-btn btn-arcade bg-white text-indigo-950 px-2 py-0.5 rounded-full text-[10px] font-bold" title="Vitória">🏆</button>
+                <button data-pose="death" class="pose-btn btn-arcade bg-white text-indigo-950 px-2 py-0.5 rounded-full text-[10px] font-bold" title="K.O.">💀</button>
               </div>
             </div>
-            <div class="text-xs text-indigo-950 flex-1 min-w-0">
-              <div class="inline-block bg-orange-400 text-white text-[10px] font-bold uppercase px-2 py-0.5 rounded-full border border-indigo-950 mb-1" id="previewTag">
-                P1 • Elenco Oficial
+
+            <!-- Direita: Nome, Bio, Habilidade Especial & Passiva -->
+            <div class="col-span-7 flex flex-col gap-2">
+              <div>
+                <div id="previewTag" class="inline-block bg-amber-400 text-indigo-950 text-[10px] font-extrabold uppercase px-2 py-0.5 rounded-full border border-indigo-950 mb-0.5">
+                  P1 • Elenco Oficial
+                </div>
+                <h2 id="previewLabel" class="text-2xl sm:text-3xl font-extrabold leading-none text-white drop-shadow-[0_3px_0_#1e1042] truncate">Zé Caju</h2>
+                <p id="heroQuoteSub" class="text-[11px] font-semibold text-amber-200 leading-tight mt-0.5 italic">"Segura essa castanha quente!"</p>
               </div>
-              <div id="previewLabel" class="font-bold text-lg text-indigo-950 leading-tight truncate">Zé Caju</div>
-              <div id="previewExclusive" class="mt-1 bg-amber-200 border border-amber-500 text-indigo-950 rounded-lg px-2 py-1 text-[11px] font-bold leading-snug">
-                ⚡ Exclusivo (E): Chuva de Castanha!
+
+              <div class="bg-white/95 text-indigo-950 rounded-2xl p-2.5 border-2 border-indigo-950 shadow-md flex flex-col gap-1.5">
+                <div class="flex items-start gap-1.5">
+                  <span class="w-5 h-5 rounded-full bg-yellow-300 border border-indigo-950 flex items-center justify-center text-[11px] shrink-0 mt-0.5">⭐</span>
+                  <div id="previewExclusive" class="text-[11px] font-bold leading-snug text-indigo-950">
+                    Chuva de Castanha!
+                  </div>
+                </div>
+                <div class="flex items-start gap-1.5 pt-1 border-t border-indigo-100">
+                  <span class="w-5 h-5 rounded-full bg-emerald-300 border border-indigo-950 flex items-center justify-center text-[11px] shrink-0 mt-0.5">⚡</span>
+                  <div id="previewPassive" class="text-[10px] font-bold leading-snug text-emerald-900">
+                    Pavio 18% mais rápido!
+                  </div>
+                </div>
               </div>
-              <div id="previewPassive" class="mt-1 bg-emerald-100 border border-emerald-400 text-emerald-950 rounded-lg px-2 py-0.5 text-[10px] font-bold leading-snug">
-                ✨ Passiva: Pavio 18% mais rápido!
+
+              <div class="btn-arcade pill-gold py-1.5 px-3 rounded-full text-center font-extrabold text-xs uppercase tracking-wider shadow">
+                ✓ Herói Selecionado
               </div>
             </div>
-          </div>
-
-          <div>
-            <div class="text-xs font-bold uppercase text-indigo-900 mb-1.5">💣 Skin da Bomba</div>
-            <div id="bombSkinList" class="grid grid-cols-5 gap-1.5"></div>
-          </div>
-
-          <div>
-            <div class="text-xs font-bold uppercase text-indigo-900 mb-1.5">😄 Expressão Facial</div>
-            <div id="faceList" class="grid grid-cols-3 gap-1.5"></div>
-          </div>
-
-          <div>
-            <div class="flex items-center justify-between mb-1.5">
-              <span class="text-xs font-bold uppercase text-indigo-900">✨ Acessórios do Elenco</span>
-              <span id="accSummaryBadge" class="text-[10px] font-bold text-indigo-700 bg-indigo-100 px-2 py-0.5 rounded-full">4/4 equipados</span>
-            </div>
-            <div id="accTabs" class="grid grid-cols-4 gap-1 mb-2">
-              <button data-part="head" class="acc-tab-btn btn-arcade bg-yellow-300 text-indigo-950 py-1 rounded-lg text-[11px] font-bold">🎩 Cabeça</button>
-              <button data-part="face" class="acc-tab-btn btn-arcade bg-white text-indigo-950 py-1 rounded-lg text-[11px] font-bold">🥸 Rosto</button>
-              <button data-part="arms" class="acc-tab-btn btn-arcade bg-white text-indigo-950 py-1 rounded-lg text-[11px] font-bold">🥊 Braços</button>
-              <button data-part="feet" class="acc-tab-btn btn-arcade bg-white text-indigo-950 py-1 rounded-lg text-[11px] font-bold">🛼 Pés</button>
-            </div>
-            <div id="accList" class="grid grid-cols-3 sm:grid-cols-4 gap-1.5"></div>
           </div>
         </div>
 
-        <button id="playBtn" class="btn-arcade btn-play-hero w-full text-indigo-950 py-4 rounded-3xl font-bold text-2xl tracking-wide">
-          ▶ BORA EXPLODIR TUDO!
+        <!-- 2. Camarim & Mini-Arena Semi-3D + Skins/Acessórios -->
+        <div class="panel-cartoon rounded-[24px] p-3 sm:p-3.5 flex flex-col gap-2.5">
+          <div class="flex items-center justify-between gap-2">
+            <h2 class="text-xs sm:text-sm font-extrabold uppercase tracking-wider text-indigo-950 flex items-center gap-1.5">
+              <span>📍</span><span>Camarim & Arenas</span>
+            </h2>
+            <button id="randomStyleBtn" class="btn-arcade pill-gold px-3 py-1 rounded-full text-[11px] font-extrabold">
+              🔀 Aleatório
+            </button>
+          </div>
+
+          <!-- Banner Mini-Preview da Arena Semi-3D Selecionada -->
+          <div class="bg-amber-50/90 border-2 border-indigo-950 rounded-2xl p-2 flex items-center gap-2.5">
+            <canvas id="featuredArenaCanvas" width="150" height="90" class="w-[126px] sm:w-[144px] h-[76px] sm:h-[86px] rounded-xl border-2 border-indigo-950 bg-indigo-900 shrink-0 object-cover"></canvas>
+            <div class="flex-1 min-w-0">
+              <div class="text-[10px] font-bold uppercase text-indigo-600">Arena Selecionada:</div>
+              <div id="featuredArenaName" class="text-sm sm:text-base font-extrabold text-indigo-950 truncate">🪗 Arraiá</div>
+              <p id="featuredArenaDesc" class="text-[11px] font-semibold text-indigo-800 leading-snug mt-0.5 line-clamp-2">
+                Clássico arraiá nordestino cheio de caixotes e explosões!
+              </p>
+            </div>
+          </div>
+
+          <!-- Carrossel Horizontal de Arenas -->
+          <div class="flex items-center gap-1.5">
+            <button id="arenaPrevBtn" type="button" class="btn-arcade pill-lavender w-7 h-7 rounded-full flex items-center justify-center font-black text-xs shrink-0">◀</button>
+            <div id="arenaCarouselList" class="flex-1 flex items-center gap-1.5 overflow-x-auto no-scrollbar py-1 px-0.5"></div>
+            <button id="arenaNextBtn" type="button" class="btn-arcade pill-lavender w-7 h-7 rounded-full flex items-center justify-center font-black text-xs shrink-0">▶</button>
+          </div>
+
+          <!-- Skin da Bomba & Expressão Facial lado a lado -->
+          <div class="grid grid-cols-12 gap-2 pt-1.5 border-t-2 border-indigo-100">
+            <div class="col-span-6">
+              <div class="text-[10px] font-extrabold uppercase text-indigo-900 mb-1">💣 Skin da Bomba</div>
+              <div id="bombSkinList" class="grid grid-cols-5 gap-1"></div>
+            </div>
+            <div class="col-span-6">
+              <div class="text-[10px] font-extrabold uppercase text-indigo-900 mb-1">😄 Expressão</div>
+              <div id="faceList" class="grid grid-cols-6 gap-1"></div>
+            </div>
+          </div>
+
+          <!-- Acessórios por Parte do Corpo -->
+          <div class="pt-1.5 border-t-2 border-indigo-100">
+            <div class="flex items-center justify-between mb-1">
+              <span class="text-[10px] font-extrabold uppercase text-indigo-900">✨ Acessórios</span>
+              <span id="accSummaryBadge" class="text-[10px] font-bold text-indigo-700 bg-indigo-100 px-2 py-0.5 rounded-full">4/4 equipados</span>
+            </div>
+            <div id="accTabs" class="grid grid-cols-4 gap-1 mb-1.5">
+              <button data-part="head" class="acc-tab-btn btn-arcade pill-gold py-1 rounded-full text-[10px] font-bold">🎩 Cabeça</button>
+              <button data-part="face" class="acc-tab-btn btn-arcade pill-lavender py-1 rounded-full text-[10px] font-bold">🥸 Rosto</button>
+              <button data-part="arms" class="acc-tab-btn btn-arcade pill-lavender py-1 rounded-full text-[10px] font-bold">🥊 Braços</button>
+              <button data-part="feet" class="acc-tab-btn btn-arcade pill-lavender py-1 rounded-full text-[10px] font-bold">🛼 Pés</button>
+            </div>
+            <div id="accList" class="grid grid-cols-5 sm:grid-cols-5 gap-1"></div>
+          </div>
+        </div>
+
+        <!-- 3. Botão Principal Glossy Verde -->
+        <button id="playBtn" class="btn-arcade btn-play-hero w-full py-3.5 rounded-full font-extrabold text-xl sm:text-2xl tracking-wide flex items-center justify-center gap-2">
+          <span>▶</span><span>BORA EXPLODIR TUDO!</span><span class="text-2xl">💣</span>
         </button>
+      </div>
+    </div>
+
+    <!-- ==================== ABA 2: MAPAS (GALERIA COMPLETA DAS 12 ARENAS) ==================== -->
+    <div id="tabViewMapas" class="hidden flex-col gap-3">
+      <div class="panel-cartoon rounded-[26px] p-4">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+          <div>
+            <h2 class="text-lg font-extrabold uppercase text-indigo-950">🗺️ Escolha sua Arena Semi-3D (12 Mapas)</h2>
+            <p class="text-xs font-semibold text-indigo-700">Clique em qualquer arena para selecionar e volte para jogar ou aperte direto no botão verde!</p>
+          </div>
+          <button data-goto-tab="personagens" class="goto-tab-btn btn-arcade pill-gold px-4 py-1.5 rounded-full font-bold text-xs">⬅️ Voltar aos Personagens</button>
+        </div>
+        <div id="arenaList" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-2.5"></div>
+      </div>
+    </div>
+
+    <!-- ==================== ABA 3: MULTIPLAYER ONLINE ==================== -->
+    <div id="tabViewOnline" class="hidden flex-col gap-3">
+      <div class="panel-cartoon rounded-[26px] p-4 sm:p-5 bg-gradient-to-br from-indigo-50 via-sky-50 to-amber-50 max-w-2xl mx-auto w-full">
+        <div class="flex items-center justify-between mb-3">
+          <h2 class="text-base sm:text-lg font-extrabold uppercase tracking-wider text-indigo-950">🌐 Multiplayer Online (Até 4 Jogadores)</h2>
+          <div class="flex items-center gap-1.5">
+            <button id="rankingBtn" class="btn-arcade pill-gold px-3 py-1 rounded-full font-bold text-xs">👑 Top 10</button>
+            <span id="mpBadge" class="text-[11px] font-bold px-2.5 py-1 rounded-full bg-slate-200 text-slate-700 border-2 border-indigo-950">Offline</span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-1.5 mb-3">
+          <span class="text-xs font-bold text-indigo-900 shrink-0">🖥️ Servidor:</span>
+          <input id="serverUrlInput" type="text" placeholder="https://olha-bomba-desgraca.onrender.com" class="flex-1 min-w-0 px-3 py-1.5 rounded-full border-2 border-indigo-950 text-xs font-mono bg-white text-indigo-950" />
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-2 items-stretch sm:items-center">
+          <button id="createRoomBtn" class="btn-arcade pill-gold px-5 py-2.5 rounded-full font-extrabold text-sm shrink-0">
+            ➕ Criar Sala Online
+          </button>
+          <div class="flex flex-1 gap-2">
+            <input id="roomCodeInput" type="text" maxlength="6" placeholder="CÓDIGO (6)" class="flex-1 min-w-0 px-3 py-2 rounded-full border-2 border-indigo-950 font-mono font-bold text-center uppercase text-sm bg-white text-indigo-950 focus:outline-none focus:ring-2 focus:ring-yellow-400" />
+            <button id="joinRoomBtn" class="btn-arcade pill-green px-5 py-2 rounded-full font-extrabold text-sm shrink-0">
+              🚪 Entrar
+            </button>
+          </div>
+        </div>
+
+        <div class="mt-3.5 bg-white/90 border-2 border-indigo-950 rounded-2xl p-3">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-xs font-extrabold uppercase text-indigo-950">📢 Salas Públicas Abertas</span>
+            <button id="refreshRoomsBtn" class="btn-arcade pill-lavender px-3 py-1 rounded-full font-bold text-xs">🔄 Atualizar</button>
+          </div>
+          <div id="publicRoomsList" class="flex flex-wrap gap-2 text-xs text-slate-600 font-semibold">
+            Clique em "Atualizar" para ver salas abertas no servidor.
+          </div>
+        </div>
+
+        <p id="mpStatusText" class="mt-2.5 text-xs font-bold text-indigo-900"></p>
+      </div>
+    </div>
+
+    <!-- ==================== ABA 4: CONFIGURAÇÕES & MUTADORES ==================== -->
+    <div id="tabViewConfig" class="hidden flex-col gap-3">
+      <div class="panel-cartoon rounded-[26px] p-4 sm:p-5 max-w-2xl mx-auto w-full flex flex-col gap-4">
+        <div>
+          <div class="flex items-center justify-between mb-2">
+            <h2 class="text-base font-extrabold uppercase tracking-wider text-indigo-950">🎛️ Mutadores da Partida</h2>
+            <span class="text-xs font-bold text-indigo-700">Ligue pra zoar as regras!</span>
+          </div>
+          <div id="mutatorsList" class="grid grid-cols-2 sm:grid-cols-4 gap-2"></div>
+        </div>
+        <div class="pt-3 border-t-2 border-indigo-100 flex flex-wrap items-center justify-between gap-2 text-xs font-bold text-indigo-900">
+          <span>💡 Dica: No PC use <b>WASD</b> + <b>Espaço</b> (Bomba) + <b>E</b> (Poder Exclusivo).</span>
+          <button data-goto-tab="personagens" class="goto-tab-btn btn-arcade pill-gold px-4 py-1.5 rounded-full font-bold text-xs">✅ Salvar & Voltar</button>
+        </div>
       </div>
     </div>
   </div>
@@ -805,7 +966,13 @@
     if (SPRITE_CACHE[src]) return SPRITE_CACHE[src];
     const img = new Image();
     const record = { img, loaded: false, failed: false };
-    img.onload = () => { record.loaded = true; if (gameState === 'menu') drawPreview(); };
+    img.onload = () => {
+      record.loaded = true;
+      if (gameState === 'menu') {
+        drawPreview();
+        drawFeaturedArenaPreview();
+      }
+    };
     img.onerror = () => { record.failed = true; };
     img.src = src;
     SPRITE_CACHE[src] = record;
@@ -879,18 +1046,18 @@
   ];
 
   const ARENAS = [
-    { id: 'picnic', folder: 'arraia', icon: '🪗', name: 'Arraiá', bg: '#ffe0a3', floor1: '#fde68a', floor2: '#fcd34d', wall: '#9a3412', soft: '#f97316' },
-    { id: 'olinda', folder: 'olinda', icon: '🎭', name: 'Olinda', bg: '#fff0c2', floor1: '#fbcfe8', floor2: '#f9a8d4', wall: '#7e22ce', soft: '#0ea5e9', effect: 'confetti' },
-    { id: 'forro', folder: 'forro', icon: '🔥', name: 'Forró', bg: '#ffd9a0', floor1: '#fed7aa', floor2: '#fdba74', wall: '#7c2d12', soft: '#dc2626', effect: 'bonfire' },
-    { id: 'cangaco', folder: 'cangaco', icon: '🏜️', name: 'Cangaço', bg: '#f6d9a8', floor1: '#fef08a', floor2: '#fde047', wall: '#854d0e', soft: '#b45309', effect: 'wind' },
-    { id: 'park', folder: 'praia', icon: '🏖️', name: 'Praia', bg: '#7fd6f5', floor1: '#fef08a', floor2: '#fde047', wall: '#0284c7', soft: '#fb7185' },
-    { id: 'bathroom', folder: 'banheiro', icon: '🛁', name: 'Banheiro', bg: '#cfeeff', floor1: '#bae6fd', floor2: '#7dd3fc', wall: '#0369a1', soft: '#38bdf8', effect: 'bubbles' },
-    { id: 'polar', folder: 'serra', icon: '❄️', name: 'Serra Fria', bg: '#dff4ff', floor1: '#e0f2fe', floor2: '#bae6fd', wall: '#1d4ed8', soft: '#93c5fd', effect: 'ice' },
-    { id: 'castle', folder: 'castelo', icon: '🏰', name: 'Castelo', bg: '#2b2d48', floor1: '#cbd5e1', floor2: '#94a3b8', wall: '#334155', soft: '#a855f7', effect: 'portals' },
-    { id: 'farm', folder: 'roca', icon: '🚜', name: 'Roça', bg: '#c9f0a0', floor1: '#bef264', floor2: '#a3e635', wall: '#854d0e', soft: '#d97706', effect: 'portals' },
-    { id: 'garden', folder: 'feira', icon: '🍍', name: 'Feira Livre', bg: '#ffd9a0', floor1: '#bbf7d0', floor2: '#86efac', wall: '#15803d', soft: '#fb7185' },
-    { id: 'city', folder: 'calcadao', icon: '🌴', name: 'Calçadão', bg: '#9be0ff', floor1: '#e2e8f0', floor2: '#cbd5e1', wall: '#1e293b', soft: '#64748b' },
-    { id: 'space', folder: 'espaco', icon: '🚀', name: 'Espaço', bg: '#0b0d2e', floor1: '#312e81', floor2: '#1e1b4b', wall: '#4338ca', soft: '#818cf8' }
+    { id: 'picnic', folder: 'arraia', icon: '🪗', name: 'Arraiá', bg: '#ffe0a3', floor1: '#fde68a', floor2: '#fcd34d', wall: '#9a3412', soft: '#f97316', desc: 'Clássico arraiá nordestino cheio de caixotes, baús e explosões!' },
+    { id: 'olinda', folder: 'olinda', icon: '🎭', name: 'Olinda', bg: '#fff0c2', floor1: '#fbcfe8', floor2: '#f9a8d4', wall: '#7e22ce', soft: '#0ea5e9', effect: 'confetti', desc: 'Ladeiras coloridas de Carnaval com energia de frevo!' },
+    { id: 'forro', folder: 'forro', icon: '🔥', name: 'Forró', bg: '#ffd9a0', floor1: '#fed7aa', floor2: '#fdba74', wall: '#7c2d12', soft: '#dc2626', effect: 'bonfire', desc: 'Salão quente de São João com clima de fogueira e pólvora!' },
+    { id: 'cangaco', folder: 'cangaco', icon: '🏜️', name: 'Cangaço', bg: '#f6d9a8', floor1: '#fef08a', floor2: '#fde047', wall: '#854d0e', soft: '#b45309', effect: 'wind', desc: 'Sertão brabo de terra batida e barris explosivos!' },
+    { id: 'park', folder: 'praia', icon: '🏖️', name: 'Praia', bg: '#7fd6f5', floor1: '#fef08a', floor2: '#fde047', wall: '#0284c7', soft: '#fb7185', desc: 'Areia dourada, água cristalina e bombas na beira-mar!' },
+    { id: 'bathroom', folder: 'banheiro', icon: '🛁', name: 'Banheiro', bg: '#cfeeff', floor1: '#bae6fd', floor2: '#7dd3fc', wall: '#0369a1', soft: '#38bdf8', effect: 'bubbles', desc: 'Bolhas de sabão gigantes flutuam e prendem quem encostar!' },
+    { id: 'polar', folder: 'serra', icon: '❄️', name: 'Serra Fria', bg: '#dff4ff', floor1: '#e0f2fe', floor2: '#bae6fd', wall: '#1d4ed8', soft: '#93c5fd', effect: 'ice', desc: 'Piso escorregadio congelado! Cuidado nas curvas!' },
+    { id: 'castle', folder: 'castelo', icon: '🏰', name: 'Castelo', bg: '#2b2d48', floor1: '#cbd5e1', floor2: '#94a3b8', wall: '#334155', soft: '#a855f7', effect: 'portals', desc: 'Portais mágicos conectam os cantos do castelo!' },
+    { id: 'farm', folder: 'roca', icon: '🚜', name: 'Roça', bg: '#c9f0a0', floor1: '#bef264', floor2: '#a3e635', wall: '#854d0e', soft: '#d97706', effect: 'portals', desc: 'Terreno rural com atalhos secretos via portais!' },
+    { id: 'garden', folder: 'feira', icon: '🍍', name: 'Feira Livre', bg: '#ffd9a0', floor1: '#bbf7d0', floor2: '#86efac', wall: '#15803d', soft: '#fb7185', desc: 'Bancas de frutas e caixotes por todos os corredores!' },
+    { id: 'city', folder: 'calcadao', icon: '🌴', name: 'Calçadão', bg: '#9be0ff', floor1: '#e2e8f0', floor2: '#cbd5e1', wall: '#1e293b', soft: '#64748b', desc: 'Orla urbana cheia de coqueiros e batalhas rápidas!' },
+    { id: 'space', folder: 'espaco', icon: '🚀', name: 'Espaço', bg: '#0b0d2e', floor1: '#312e81', floor2: '#1e1b4b', wall: '#4338ca', soft: '#818cf8', desc: 'Estação espacial neon no meio da galáxia!' }
   ];
 
   const POWERUP_TYPES = [
@@ -2061,8 +2228,9 @@
       });
 
       socket.on('room_closed', (data) => {
-        alert((data && data.reason) || 'A sala foi encerrada.');
+        const reason = (data && data.reason) || 'A sala foi encerrada.';
         returnToMenu();
+        setMpStatus(reason, 'Offline', 'bg-rose-200 text-rose-800 border-rose-300');
       });
 
       socket.emit('join_room', {
@@ -4268,49 +4436,61 @@
     document.getElementById('overlayEmoji').textContent = info.emoji || '🏆';
     document.getElementById('overlayTitle').textContent = info.title || 'FIM DE JOGO';
     document.getElementById('overlaySubtitle').textContent = info.subtitle || '';
-    document.getElementById('overlayStats').innerHTML = (info.stats || []).map(l => `<div>${l}</div>`).join('');
 
     const podiumEl = document.getElementById('overlayPodium');
     if (podiumEl) {
       if (info.podium && info.podium.length > 0) {
-        podiumEl.classList.remove('hidden');
-        podiumEl.innerHTML = info.podium.map((pd, i) => {
-          const medal = i === 0 ? '🥇' : (i === 1 ? '🥈' : '🥉');
-          const hClass = i === 0 ? 'bg-yellow-300 py-3' : (i === 1 ? 'bg-slate-200 py-2' : 'bg-amber-200 py-1.5');
-          return `<div class="${hClass} border-2 border-indigo-950 rounded-xl font-bold text-xs">
-            <div class="text-lg">${medal}</div>
-            <div class="truncate px-1">${pd.name}</div>
-            <div class="text-[10px]">${pd.wins} vitórias</div>
+        const order = [1, 0, 2];
+        const heights = ['h-14 bg-slate-200', 'h-20 bg-yellow-300', 'h-11 bg-amber-200'];
+        const medals = ['🥈', '🥇', '🥉'];
+        podiumEl.innerHTML = order.map((rankIdx, colIdx) => {
+          const entry = info.podium[rankIdx];
+          if (!entry) return '<div></div>';
+          return `<div class="flex flex-col items-center">
+            <span class="text-xs font-bold text-indigo-950 truncate max-w-full">${entry.name}</span>
+            <div class="w-full ${heights[colIdx]} rounded-t-xl border-2 border-indigo-950 flex flex-col items-center justify-center font-bold text-indigo-950">
+              <span>${medals[colIdx]}</span>
+              <span class="text-[10px]">${entry.wins}v</span>
+            </div>
           </div>`;
         }).join('');
+        podiumEl.classList.remove('hidden');
       } else {
         podiumEl.classList.add('hidden');
+        podiumEl.innerHTML = '';
       }
     }
+
+    document.getElementById('overlayStats').innerHTML = (info.stats || []).map(l => `<div>${l}</div>`).join('');
 
     const awardsEl = document.getElementById('overlayAwards');
     if (awardsEl) {
       if (info.awards && info.awards.length > 0) {
-        awardsEl.innerHTML = `<div class="font-bold text-indigo-950 text-center mb-1">🏅 Prêmios da Rodada</div>` +
-          info.awards.map(a => `<div>${a}</div>`).join('');
+        awardsEl.innerHTML = info.awards.map(a => `<div>${a}</div>`).join('');
         awardsEl.classList.remove('hidden');
       } else {
         awardsEl.classList.add('hidden');
+        awardsEl.innerHTML = '';
       }
     }
 
     document.getElementById('overlayResumeBtn').classList.add('hidden');
-    const nextBtn = document.getElementById('overlayNextRoundBtn');
-    if (MP.active && MP.role === 'client') {
-      document.getElementById('overlayRestartBtn').classList.add('hidden');
-      if (nextBtn) nextBtn.classList.add('hidden');
-    } else {
-      document.getElementById('overlayRestartBtn').classList.remove('hidden');
-      if (nextBtn) {
-        if (info.seriesActive && !info.seriesChamp) nextBtn.classList.remove('hidden');
-        else nextBtn.classList.add('hidden');
+    const isClientOnline = MP.active && MP.role === 'client';
+    const nextRoundBtn = document.getElementById('overlayNextRoundBtn');
+    const restartBtn = document.getElementById('overlayRestartBtn');
+
+    if (nextRoundBtn) {
+      if (info.seriesActive && !info.seriesChamp && !isClientOnline) {
+        nextRoundBtn.classList.remove('hidden');
+      } else {
+        nextRoundBtn.classList.add('hidden');
       }
     }
+    if (restartBtn) {
+      if (isClientOnline) restartBtn.classList.add('hidden');
+      else restartBtn.classList.remove('hidden');
+    }
+
     document.getElementById('gameOverlay').classList.remove('hidden');
   }
 
@@ -4321,11 +4501,11 @@
       document.getElementById('overlayEmoji').textContent = '⏸️';
       document.getElementById('overlayTitle').textContent = 'JOGO PAUSADO';
       document.getElementById('overlaySubtitle').textContent = 'Respira fundo e volta pra explosão!';
+      document.getElementById('overlayPodium').classList.add('hidden');
       document.getElementById('overlayStats').innerHTML = '';
       document.getElementById('overlayAwards').classList.add('hidden');
-      document.getElementById('overlayPodium').classList.add('hidden');
-      document.getElementById('overlayNextRoundBtn').classList.add('hidden');
       document.getElementById('overlayResumeBtn').classList.remove('hidden');
+      document.getElementById('overlayNextRoundBtn').classList.add('hidden');
       document.getElementById('overlayRestartBtn').classList.remove('hidden');
       document.getElementById('gameOverlay').classList.remove('hidden');
     } else if (gameState === 'paused') {
@@ -4336,10 +4516,6 @@
 
   function startGame(keepSeries) {
     currentArena = ARENAS.find(a => a.id === config.arena) || ARENAS[0];
-    if (!keepSeries) {
-      seriesScores = [0, 0, 0, 0];
-      seriesActive = true;
-    }
     bombs = [];
     explosions = [];
     powerups = [];
@@ -4361,6 +4537,15 @@
     lastWinnerInfo = null;
     lastSentGridVersion = 0;
     lastHudSignature = '';
+    screenShake = 0;
+    sfxQueue.length = 0;
+    killFeedQueue.length = 0;
+    comboQueue.length = 0;
+
+    if (!keepSeries) {
+      seriesScores = [0, 0, 0, 0];
+      seriesActive = !!MP.active;
+    }
 
     generateMap();
     spawnPlayers();
@@ -4427,13 +4612,79 @@
     sfx.stopMusic();
     disconnectOnline(false);
     gameState = 'menu';
+    seriesActive = false;
     document.getElementById('gameScreen').classList.add('hidden');
     document.getElementById('gameOverlay').classList.add('hidden');
+    document.getElementById('comboBanner').classList.add('hidden');
     document.getElementById('menuScreen').classList.remove('hidden');
     renderMenuUI();
   }
 
-  // ==================== 13. INTERFACE DO MENU & CAMARIM ====================
+  // ==================== 13. INTERFACE DO MENU & CAMARIM (v4.5) ====================
+  function drawMiniArenaOnCanvas(targetCanvas, arenaObj) {
+    if (!targetCanvas || !arenaObj) return;
+    const mctx = targetCanvas.getContext('2d');
+    const w = targetCanvas.width;
+    const h = targetCanvas.height;
+    const cols = 7;
+    const rows = 5;
+    const tw = w / cols;
+    const th = h / rows;
+    const sheets = getArenaSheets(arenaObj);
+    const hasFloors = sheets.floors && sheets.floors.loaded && !sheets.floors.failed && sheets.floors.img.width > 0;
+    const hasBlocks = sheets.blocks && sheets.blocks.loaded && !sheets.blocks.failed && sheets.blocks.img.width > 0;
+
+    mctx.fillStyle = arenaObj.bg || arenaObj.floor1;
+    mctx.fillRect(0, 0, w, h);
+
+    // Chão
+    for (let r = 0; r < rows; r++) {
+      for (let c = 0; c < cols; c++) {
+        if (hasFloors) {
+          mctx.drawImage(sheets.floors.img, ((r + c) % 2) * 64, 0, 64, 64, c * tw, r * th, tw + 0.5, th + 0.5);
+        } else {
+          mctx.fillStyle = (r + c) % 2 === 0 ? arenaObj.floor1 : arenaObj.floor2;
+          mctx.fillRect(c * tw, r * th, tw + 0.5, th + 0.5);
+        }
+      }
+    }
+
+    // Mini layout de paredes e baús semi-3D (linha por linha)
+    const miniLayout = [
+      [1, 1, 1, 1, 1, 1, 1],
+      [1, 0, 2, 0, 3, 0, 1],
+      [1, 4, 1, 5, 1, 2, 1],
+      [1, 0, 6, 0, 2, 0, 1],
+      [1, 1, 1, 1, 1, 1, 1]
+    ];
+    const drawH = th * (88 / 64);
+    const offY = th * (-24 / 64);
+
+    for (let r = 0; r < rows; r++) {
+      for (let c = 0; c < cols; c++) {
+        const cell = miniLayout[r][c];
+        if (cell === 0) continue;
+        if (hasBlocks) {
+          const idx = cell === 1 ? ((r + c) % 2) : cell;
+          mctx.drawImage(sheets.blocks.img, idx * 64, 0, 64, 88, c * tw, r * th + offY, tw, drawH);
+        } else {
+          mctx.fillStyle = cell === 1 ? arenaObj.wall : arenaObj.soft;
+          mctx.fillRect(c * tw + 1, r * th + 1, tw - 2, th - 2);
+        }
+      }
+    }
+  }
+
+  function drawFeaturedArenaPreview() {
+    const selArena = ARENAS.find(a => a.id === config.arena) || ARENAS[0];
+    const fc = document.getElementById('featuredArenaCanvas');
+    if (fc) drawMiniArenaOnCanvas(fc, selArena);
+    const fn = document.getElementById('featuredArenaName');
+    if (fn) fn.textContent = `${selArena.icon} ${selArena.name}`;
+    const fd = document.getElementById('featuredArenaDesc');
+    if (fd) fd.textContent = selArena.desc || 'Arena temática semi-3D pronta para a explosão!';
+  }
+
   function drawLobbyPreview() {
     const lc = document.getElementById('lobbyPreviewCanvas');
     if (!lc) return;
@@ -4460,52 +4711,133 @@
     const cur = normalizeCustom(config.custom[config.editingPlayer], config.editingPlayer);
     const charObj = CAST[cur.charIdx] || CAST[0];
 
-    pctx.fillStyle = 'rgba(251, 191, 36, 0.25)';
+    // Plataforma luminosa sob o herói no card roxo
+    const glow = pctx.createRadialGradient(68, 122, 6, 68, 122, 48);
+    glow.addColorStop(0, 'rgba(253, 224, 71, 0.58)');
+    glow.addColorStop(1, 'rgba(253, 224, 71, 0)');
+    pctx.fillStyle = glow;
     pctx.beginPath();
-    pctx.ellipse(56, 98, 34, 10, 0, 0, Math.PI * 2);
+    pctx.ellipse(68, 122, 48, 14, 0, 0, Math.PI * 2);
     pctx.fill();
 
-    drawCharacterSprite(pctx, 56, 66, 23, cur, {
+    drawCharacterSprite(pctx, 68, 82, 28, cur, {
       pose: config.previewPose,
       walkPhase: config.previewPose === 'run' ? Date.now() * 0.015 : 0
     });
 
     document.getElementById('previewTag').textContent = `P${config.editingPlayer + 1} • ${charObj.badge} ${charObj.powerName}`;
     document.getElementById('previewLabel').textContent = charObj.name;
+    const qSub = document.getElementById('heroQuoteSub');
+    if (qSub) qSub.textContent = charObj.quote;
     document.getElementById('previewExclusive').textContent = charObj.exclusiveLabel;
     document.getElementById('previewPassive').textContent = charObj.passiveLabel;
   }
 
+  function switchMenuTab(tabName) {
+    const views = {
+      personagens: document.getElementById('tabViewPersonagens'),
+      mapas: document.getElementById('tabViewMapas'),
+      online: document.getElementById('tabViewOnline'),
+      config: document.getElementById('tabViewConfig')
+    };
+    Object.entries(views).forEach(([k, el]) => {
+      if (!el) return;
+      if (k === tabName) {
+        el.classList.remove('hidden');
+        if (k !== 'personagens') el.classList.add('flex');
+      } else {
+        el.classList.add('hidden');
+        el.classList.remove('flex');
+      }
+    });
+    document.querySelectorAll('.menu-nav-tab').forEach(btn => {
+      btn.classList.toggle('active', btn.dataset.menuTab === tabName);
+    });
+    if (tabName === 'mapas') renderArenaGallery();
+  }
+
+  function renderArenaGallery() {
+    const arenaList = document.getElementById('arenaList');
+    if (!arenaList) return;
+    arenaList.innerHTML = '';
+    ARENAS.forEach(a => {
+      const isSel = config.arena === a.id;
+      const card = document.createElement('button');
+      card.type = 'button';
+      card.className = `arena-thumb-btn rounded-2xl p-2 flex flex-col items-center gap-1.5 text-left ${isSel ? 'selected bg-amber-100' : 'bg-white'}`;
+      card.innerHTML = `
+        <canvas width="140" height="84" class="w-full h-20 rounded-xl border-2 border-indigo-950 object-cover"></canvas>
+        <div class="w-full flex items-center justify-between">
+          <span class="text-xs font-extrabold text-indigo-950 truncate">${a.icon} ${a.name}</span>
+          ${isSel ? '<span class="text-[10px] font-black bg-amber-400 text-indigo-950 px-1.5 py-0.5 rounded-full border border-indigo-950">✓</span>' : ''}
+        </div>
+        <p class="text-[10px] font-semibold text-indigo-700 leading-tight line-clamp-2 w-full">${a.desc}</p>
+      `;
+      const miniCanvas = card.querySelector('canvas');
+      drawMiniArenaOnCanvas(miniCanvas, a);
+      card.addEventListener('click', () => {
+        sfx.playClick();
+        config.arena = a.id;
+        renderMenuUI();
+        renderArenaGallery();
+      });
+      arenaList.appendChild(card);
+    });
+  }
+
   function renderMenuUI() {
-    document.getElementById('p1ModeBtn').classList.toggle('btn-selected', config.humanPlayers === 1);
-    document.getElementById('p2ModeBtn').classList.toggle('btn-selected', config.humanPlayers === 2);
-    document.getElementById('diffEasyBtn').classList.toggle('btn-selected', config.difficulty === 'easy');
-    document.getElementById('diffNormalBtn').classList.toggle('btn-selected', config.difficulty === 'normal');
-    document.getElementById('diffHardBtn').classList.toggle('btn-selected', config.difficulty === 'hard');
-    document.getElementById('editP1Btn').classList.toggle('btn-selected', config.editingPlayer === 0);
-    document.getElementById('editP2Btn').classList.toggle('btn-selected', config.editingPlayer === 1);
+    // Toggle 1P / 2P estilo pílula dourada / lavanda
+    const p1Btn = document.getElementById('p1ModeBtn');
+    const p2Btn = document.getElementById('p2ModeBtn');
+    p1Btn.className = `btn-arcade py-1.5 px-2 rounded-full font-bold text-xs ${config.humanPlayers === 1 ? 'pill-gold btn-selected' : 'pill-lavender'}`;
+    p2Btn.className = `btn-arcade py-1.5 px-2 rounded-full font-bold text-xs ${config.humanPlayers === 2 ? 'pill-gold btn-selected' : 'pill-lavender'}`;
+
+    // Dificuldade (verde glossy no selecionado, lavanda nos outros)
+    const dEasy = document.getElementById('diffEasyBtn');
+    const dNorm = document.getElementById('diffNormalBtn');
+    const dHard = document.getElementById('diffHardBtn');
+    dEasy.className = `btn-arcade py-1.5 px-1 rounded-full font-bold text-xs ${config.difficulty === 'easy' ? 'pill-green btn-selected' : 'pill-lavender'}`;
+    dNorm.className = `btn-arcade py-1.5 px-1 rounded-full font-bold text-xs ${config.difficulty === 'normal' ? 'pill-green btn-selected' : 'pill-lavender'}`;
+    dHard.className = `btn-arcade py-1.5 px-1 rounded-full font-bold text-xs ${config.difficulty === 'hard' ? 'pill-gold btn-selected' : 'pill-lavender'}`;
+
+    // Toggle P1 / P2 no topo dos heróis
+    const e1 = document.getElementById('editP1Btn');
+    const e2 = document.getElementById('editP2Btn');
+    e1.className = `px-3 py-0.5 rounded-full text-xs font-extrabold transition-all cursor-pointer ${config.editingPlayer === 0 ? 'pill-gold border border-indigo-950 shadow-sm' : 'text-indigo-800 hover:bg-indigo-200/60'}`;
+    e2.className = `px-3 py-0.5 rounded-full text-xs font-extrabold transition-all cursor-pointer ${config.editingPlayer === 1 ? 'pill-gold border border-indigo-950 shadow-sm' : 'text-indigo-800 hover:bg-indigo-200/60'}`;
 
     const cur = normalizeCustom(config.custom[config.editingPlayer], config.editingPlayer);
     config.custom[config.editingPlayer] = cur;
 
+    // Grade 4x2 de Heróis com fundos vibrantes e selo ✓ dourado
+    const charBgGradients = [
+      'linear-gradient(180deg, #fed7aa 0%, #fb923c 100%)',
+      'linear-gradient(180deg, #fbcfe8 0%, #f472b6 100%)',
+      'linear-gradient(180deg, #bae6fd 0%, #38bdf8 100%)',
+      'linear-gradient(180deg, #fef08a 0%, #f59e0b 100%)',
+      'linear-gradient(180deg, #f5d0fe 0%, #c084fc 100%)',
+      'linear-gradient(180deg, #c4b5fd 0%, #7c3aed 100%)',
+      'linear-gradient(180deg, #bbf7d0 0%, #4ade80 100%)',
+      'linear-gradient(180deg, #dcfce7 0%, #86efac 100%)'
+    ];
     const charGrid = document.getElementById('characterGrid');
     if (charGrid) {
       charGrid.innerHTML = '';
       CAST.forEach((ch, idx) => {
         const isSel = cur.charIdx === idx;
         const card = document.createElement('button');
-        card.className = `char-card rounded-2xl p-1.5 flex flex-col items-center justify-between ${isSel ? 'selected' : ''}`;
-        if (!isSel) {
-          card.style.background = `linear-gradient(180deg, #ffffff 0%, ${ch.hex}26 100%)`;
-        }
+        card.type = 'button';
+        card.className = `char-card rounded-2xl flex flex-col items-stretch justify-between ${isSel ? 'selected' : ''}`;
+        card.style.background = charBgGradients[idx % charBgGradients.length];
         const thumbUrl = `personagens/${ch.id}/preview/${ch.id}_preview_noshadow.png`;
         card.innerHTML = `
-          <div class="relative w-12 h-12 rounded-xl flex items-center justify-center overflow-hidden border-2 border-indigo-950 shadow-inner" style="background: radial-gradient(circle at 30% 25%, #ffffff, ${ch.hex}66)">
-            <img src="${thumbUrl}" alt="${ch.name}" class="w-11 h-11 object-contain" onerror="this.style.display='none';this.nextElementSibling.style.display='inline';" />
-            <span style="display:none" class="text-xl">${ch.badge}</span>
-            <span class="absolute bottom-0 right-0 bg-indigo-950 text-yellow-300 text-[9px] px-1 rounded-tl-md leading-tight">${ch.powerIcon}</span>
+          <div class="relative w-full h-16 sm:h-[76px] flex items-center justify-center p-1">
+            <img src="${thumbUrl}" alt="${ch.name}" class="w-14 h-14 sm:w-[66px] sm:h-[66px] object-contain drop-shadow-[0_3px_2px_rgba(30,27,75,0.45)]" onerror="this.style.display='none';this.nextElementSibling.style.display='inline';" />
+            <span style="display:none" class="text-3xl drop-shadow">${ch.badge}</span>
+            ${isSel ? '<span class="absolute top-1 right-1 w-5 h-5 rounded-full bg-yellow-300 border-2 border-indigo-950 text-indigo-950 text-[11px] font-black flex items-center justify-center shadow">✓</span>' : ''}
+            <span class="absolute top-1 left-1 bg-indigo-950/80 text-yellow-300 text-[9px] px-1 rounded-md leading-tight">${ch.powerIcon}</span>
           </div>
-          <span class="text-[11px] font-bold text-indigo-950 mt-1 truncate w-full text-center">${ch.name}</span>
+          <div class="char-name-ribbon py-0.5 px-1 text-[11px] font-extrabold truncate text-center w-full">${ch.name}</div>
         `;
         card.addEventListener('click', () => {
           sfx.playClick();
@@ -4516,6 +4848,7 @@
       });
     }
 
+    // Mutadores (na Aba Configurações)
     const mutList = document.getElementById('mutatorsList');
     if (mutList) {
       const mutDefs = [
@@ -4528,7 +4861,7 @@
       mutDefs.forEach(md => {
         const active = !!config.mutators[md.key];
         const btn = document.createElement('button');
-        btn.className = `btn-arcade py-1.5 px-2 rounded-xl text-xs font-bold ${active ? 'bg-rose-400 text-white btn-selected' : 'bg-white text-indigo-950'}`;
+        btn.className = `btn-arcade py-2 px-2 rounded-full text-xs font-bold ${active ? 'pill-gold btn-selected' : 'pill-lavender'}`;
         btn.textContent = `${md.icon} ${md.label}`;
         btn.addEventListener('click', () => {
           sfx.playClick();
@@ -4539,12 +4872,14 @@
       });
     }
 
+    // 9 Modos de Jogo em pílulas 3x3
     const modeList = document.getElementById('modeList');
     modeList.innerHTML = '';
     MODES.forEach(m => {
+      const isSel = config.mode === m.id;
       const btn = document.createElement('button');
-      btn.className = `btn-arcade py-1.5 px-1 rounded-xl text-[11px] font-bold flex flex-col items-center gap-0.5 ${config.mode === m.id ? 'bg-yellow-300 btn-selected' : 'bg-white'}`;
-      btn.innerHTML = `<span class="text-base">${m.icon}</span><span>${m.name}</span>`;
+      btn.className = `btn-arcade py-1.5 px-2 rounded-full text-[11px] sm:text-xs font-extrabold flex items-center justify-center gap-1.5 ${isSel ? 'pill-gold btn-selected' : 'pill-lavender'}`;
+      btn.innerHTML = `<span class="text-sm sm:text-base leading-none">${m.icon}</span><span class="truncate">${m.name}</span>`;
       btn.addEventListener('click', () => {
         sfx.playClick();
         config.mode = m.id;
@@ -4554,27 +4889,43 @@
       modeList.appendChild(btn);
     });
 
-    const arenaList = document.getElementById('arenaList');
-    arenaList.innerHTML = '';
-    ARENAS.forEach(a => {
-      const btn = document.createElement('button');
-      btn.className = `btn-arcade py-1.5 px-1.5 rounded-xl text-[11px] font-bold ${config.arena === a.id ? 'bg-amber-300 btn-selected' : 'bg-white'}`;
-      btn.textContent = `${a.icon} ${a.name}`;
-      btn.addEventListener('click', () => {
-        sfx.playClick();
-        config.arena = a.id;
-        renderMenuUI();
+    // Carrossel de Mini-Arenas no Camarim
+    const carousel = document.getElementById('arenaCarouselList');
+    if (carousel) {
+      carousel.innerHTML = '';
+      ARENAS.forEach(a => {
+        const isSel = config.arena === a.id;
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = `arena-thumb-btn shrink-0 w-[68px] rounded-xl overflow-hidden flex flex-col items-center ${isSel ? 'selected' : ''}`;
+        btn.style.background = a.bg || a.floor1;
+        btn.title = `${a.icon} ${a.name}`;
+        btn.innerHTML = `
+          <div class="w-full h-10 flex items-center justify-center text-xl relative" style="background: linear-gradient(180deg, ${a.floor1}, ${a.wall}55)">
+            <span>${a.icon}</span>
+          </div>
+          <div class="w-full bg-indigo-950/90 text-white text-[9px] font-bold py-0.5 px-1 truncate text-center">${a.name}</div>
+        `;
+        btn.addEventListener('click', () => {
+          sfx.playClick();
+          config.arena = a.id;
+          renderMenuUI();
+        });
+        carousel.appendChild(btn);
       });
-      arenaList.appendChild(btn);
-    });
+    }
+    drawFeaturedArenaPreview();
 
+    // Skin da Bomba (ícones circulares/pílulas compactos)
     const bombSkinList = document.getElementById('bombSkinList');
     if (bombSkinList) {
       bombSkinList.innerHTML = '';
       BOMB_SKINS.forEach(sk => {
+        const isSel = cur.bombSkin === sk.id;
         const btn = document.createElement('button');
-        btn.className = `btn-arcade py-1 px-1 rounded-xl text-[10px] font-bold flex flex-col items-center ${cur.bombSkin === sk.id ? 'bg-orange-300 btn-selected' : 'bg-white'}`;
-        btn.innerHTML = `<span class="text-sm">${sk.icon}</span><span>${sk.label}</span>`;
+        btn.className = `btn-arcade aspect-square rounded-full text-base flex items-center justify-center ${isSel ? 'pill-gold btn-selected' : 'bg-white'}`;
+        btn.textContent = sk.icon;
+        btn.title = sk.label;
         btn.addEventListener('click', () => {
           sfx.playClick();
           cur.bombSkin = sk.id;
@@ -4584,19 +4935,23 @@
       });
     }
 
+    // Expressões Faciais (6 emojis compactos)
     const faceList = document.getElementById('faceList');
     faceList.innerHTML = '';
     FACES.forEach((f, idx) => {
+      const isSel = cur.faceIdx === idx;
+      const emojiOnly = f.label.split(' ')[0];
       const btn = document.createElement('button');
-      btn.className = `btn-arcade py-1 px-1.5 rounded-xl text-xs font-bold ${cur.faceIdx === idx ? 'bg-sky-300 btn-selected' : 'bg-white'}`;
-      btn.textContent = f.label;
+      btn.className = `btn-arcade aspect-square rounded-xl text-base flex items-center justify-center ${isSel ? 'pill-gold btn-selected' : 'bg-white'}`;
+      btn.textContent = emojiOnly;
+      btn.title = f.label;
       btn.addEventListener('click', () => { sfx.playClick(); cur.faceIdx = idx; renderMenuUI(); });
       faceList.appendChild(btn);
     });
 
     document.querySelectorAll('.pose-btn').forEach(btn => {
-      btn.classList.toggle('bg-yellow-300', btn.dataset.pose === config.previewPose);
-      btn.classList.toggle('bg-white', btn.dataset.pose !== config.previewPose);
+      const act = btn.dataset.pose === config.previewPose;
+      btn.className = `pose-btn btn-arcade px-2 py-0.5 rounded-full text-[10px] font-bold ${act ? 'pill-gold' : 'bg-white text-indigo-950'}`;
     });
 
     const equippedCount = [cur.head, cur.faceAcc, cur.arms, cur.feet].filter(v => v && v !== 'none').length;
@@ -4605,9 +4960,7 @@
 
     document.querySelectorAll('.acc-tab-btn').forEach(btn => {
       const active = btn.dataset.part === config.activeAccTab;
-      btn.classList.toggle('bg-yellow-300', active);
-      btn.classList.toggle('btn-selected', active);
-      btn.classList.toggle('bg-white', !active);
+      btn.className = `acc-tab-btn btn-arcade py-1 rounded-full text-[10px] font-bold ${active ? 'pill-gold btn-selected' : 'pill-lavender'}`;
     });
 
     const accList = document.getElementById('accList');
@@ -4619,8 +4972,8 @@
       const unlocked = isAccessoryUnlocked(item);
       const isSelected = cur[slotKey] === item.id;
       const btn = document.createElement('button');
-      btn.className = `btn-arcade py-1.5 px-1 rounded-xl text-[11px] font-bold flex flex-col items-center gap-0.5 ${isSelected ? 'bg-yellow-300 btn-selected' : (unlocked ? 'bg-white' : 'bg-slate-200 opacity-60')}`;
-      btn.innerHTML = `<span class="text-sm">${unlocked ? item.icon : '🔒'}</span><span>${unlocked ? item.label : 'Bloq.'}</span>`;
+      btn.className = `btn-arcade py-1 px-1 rounded-xl text-[10px] font-bold flex flex-col items-center ${isSelected ? 'pill-gold btn-selected' : (unlocked ? 'bg-white' : 'bg-slate-200 opacity-60')}`;
+      btn.innerHTML = `<span class="text-sm leading-none">${unlocked ? item.icon : '🔒'}</span><span class="truncate w-full text-center mt-0.5">${unlocked ? item.label : 'Bloq.'}</span>`;
       btn.addEventListener('click', () => {
         if (!unlocked) return;
         sfx.playClick();
@@ -4729,32 +5082,59 @@
       bgc.height = window.innerHeight;
     }
     const bctx = bgc.getContext('2d');
-    bctx.clearRect(0, 0, bgc.width, bgc.height);
+    const w = bgc.width;
+    const h = bgc.height;
+    bctx.clearRect(0, 0, w, h);
 
-    // Grade sutil estilo arena no fundo
-    bctx.strokeStyle = 'rgba(253, 224, 71, 0.14)';
-    bctx.lineWidth = 1.5;
-    const step = 72;
-    const off = (Date.now() * 0.015) % step;
-    for (let x = off; x < bgc.width; x += step) {
-      bctx.beginPath(); bctx.moveTo(x, 0); bctx.lineTo(x, bgc.height); bctx.stroke();
-    }
-    for (let y = off; y < bgc.height; y += step) {
-      bctx.beginPath(); bctx.moveTo(0, y); bctx.lineTo(bgc.width, y); bctx.stroke();
+    // Nuvens fofas no topo
+    const t = Date.now() * 0.012;
+    bctx.fillStyle = 'rgba(255, 255, 255, 0.22)';
+    for (let i = 0; i < 6; i++) {
+      const cx = ((i * 290 + t * (0.6 + (i % 3) * 0.25)) % (w + 260)) - 130;
+      const cy = 65 + (i % 3) * 58;
+      bctx.beginPath();
+      bctx.arc(cx, cy, 42, 0, Math.PI * 2);
+      bctx.arc(cx + 38, cy - 12, 34, 0, Math.PI * 2);
+      bctx.arc(cx + 72, cy, 38, 0, Math.PI * 2);
+      bctx.fill();
     }
 
-    // Os 8 heróis desfilando animados no fundo do menu
+    // Colinas coloridas suaves estilo parque/arena no rodapé
+    bctx.fillStyle = 'rgba(139, 92, 246, 0.28)';
+    bctx.beginPath();
+    bctx.moveTo(0, h);
+    bctx.quadraticCurveTo(w * 0.22, h - 190, w * 0.52, h - 90);
+    bctx.quadraticCurveTo(w * 0.82, h - 220, w, h - 80);
+    bctx.lineTo(w, h);
+    bctx.closePath();
+    bctx.fill();
+
+    // Estrelinhas brilhando discretas
+    bctx.fillStyle = 'rgba(254, 240, 138, 0.45)';
+    for (let i = 0; i < 14; i++) {
+      const sx = (i * 173) % w;
+      const sy = (i * 97) % (h * 0.65);
+      const sr = 2.5 + Math.sin(Date.now() * 0.004 + i) * 1.5;
+      bctx.beginPath();
+      bctx.arc(sx, sy, Math.max(1, sr), 0, Math.PI * 2);
+      bctx.fill();
+    }
+
+    // Os 8 heróis passeando bem suaves atrás dos painéis
+    bctx.save();
+    bctx.globalAlpha = 0.22;
     for (const a of menuBgActors) {
       a.x += a.vx * dt;
       a.y += a.vy * dt;
       a.phase += dt * 10;
-      if (a.x < 40 || a.x > bgc.width - 40) a.vx *= -1;
-      if (a.y < 40 || a.y > bgc.height - 40) a.vy *= -1;
+      if (a.x < 40 || a.x > w - 40) a.vx *= -1;
+      if (a.y < 40 || a.y > h - 40) a.vy *= -1;
       drawCharacterSprite(bctx, a.x, a.y, 18, { charIdx: a.charIdx, faceIdx: 1 }, {
         pose: 'run',
         walkPhase: a.phase
       });
     }
+    bctx.restore();
   }
 
   let lastTs = performance.now();
@@ -5001,6 +5381,39 @@
       powerTouchBtn.addEventListener('pointerup', releasePowerBtn);
       powerTouchBtn.addEventListener('pointercancel', releasePowerBtn);
       powerTouchBtn.addEventListener('pointerleave', releasePowerBtn);
+    }
+
+    // Navegação das 4 Abas Superiores + Carrossel de Arenas
+    document.querySelectorAll('.menu-nav-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        sfx.playClick();
+        switchMenuTab(btn.dataset.menuTab);
+      });
+    });
+    document.querySelectorAll('.goto-tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        sfx.playClick();
+        switchMenuTab(btn.dataset.gotoTab);
+      });
+    });
+
+    const arenaPrevBtn = document.getElementById('arenaPrevBtn');
+    const arenaNextBtn = document.getElementById('arenaNextBtn');
+    if (arenaPrevBtn) {
+      arenaPrevBtn.addEventListener('click', () => {
+        sfx.playClick();
+        const idx = ARENAS.findIndex(a => a.id === config.arena);
+        config.arena = ARENAS[(idx - 1 + ARENAS.length) % ARENAS.length].id;
+        renderMenuUI();
+      });
+    }
+    if (arenaNextBtn) {
+      arenaNextBtn.addEventListener('click', () => {
+        sfx.playClick();
+        const idx = ARENAS.findIndex(a => a.id === config.arena);
+        config.arena = ARENAS[(idx + 1) % ARENAS.length].id;
+        renderMenuUI();
+      });
     }
 
     renderMenuUI();
