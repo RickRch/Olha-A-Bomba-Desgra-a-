@@ -94,6 +94,7 @@ function buildLobbySlots(room) {
 
 // ==================== ROTAS HTTP & PWA ====================
 app.use('/personagens', express.static(path.join(__dirname, 'personagens')));
+app.use('/arenas_semi3d', express.static(path.join(__dirname, 'arenas_semi3d')));
 
 app.get('/manifest.json', (req, res) => {
   const manifestPath = path.join(__dirname, 'manifest.json');

@@ -822,18 +822,18 @@
   ];
 
   const ARENAS = [
-    { id: 'picnic', icon: '🪗', name: 'Arraiá', floor1: '#fde68a', floor2: '#fcd34d', wall: '#9a3412', soft: '#f97316' },
-    { id: 'olinda', icon: '🎭', name: 'Olinda', floor1: '#fbcfe8', floor2: '#f9a8d4', wall: '#7e22ce', soft: '#0ea5e9', effect: 'confetti' },
-    { id: 'forro', icon: '🔥', name: 'Forró', floor1: '#fed7aa', floor2: '#fdba74', wall: '#7c2d12', soft: '#dc2626', effect: 'bonfire' },
-    { id: 'cangaco', icon: '🏜️', name: 'Cangaço', floor1: '#fef08a', floor2: '#fde047', wall: '#854d0e', soft: '#b45309', effect: 'wind' },
-    { id: 'park', icon: '🏖️', name: 'Praia', floor1: '#fef08a', floor2: '#fde047', wall: '#0284c7', soft: '#fb7185' },
-    { id: 'bathroom', icon: '🛁', name: 'Banheiro', floor1: '#bae6fd', floor2: '#7dd3fc', wall: '#0369a1', soft: '#38bdf8', effect: 'bubbles' },
-    { id: 'polar', icon: '❄️', name: 'Serra Fria', floor1: '#e0f2fe', floor2: '#bae6fd', wall: '#1d4ed8', soft: '#93c5fd', effect: 'ice' },
-    { id: 'castle', icon: '🏰', name: 'Castelo', floor1: '#cbd5e1', floor2: '#94a3b8', wall: '#334155', soft: '#a855f7', effect: 'portals' },
-    { id: 'farm', icon: '🚜', name: 'Roça', floor1: '#bef264', floor2: '#a3e635', wall: '#854d0e', soft: '#d97706', effect: 'portals' },
-    { id: 'garden', icon: '🍍', name: 'Feira Livre', floor1: '#bbf7d0', floor2: '#86efac', wall: '#15803d', soft: '#fb7185' },
-    { id: 'city', icon: '🌴', name: 'Calçadão', floor1: '#e2e8f0', floor2: '#cbd5e1', wall: '#1e293b', soft: '#64748b' },
-    { id: 'space', icon: '🚀', name: 'Espaço', floor1: '#312e81', floor2: '#1e1b4b', wall: '#4338ca', soft: '#818cf8' }
+    { id: 'picnic', folder: 'arraia', icon: '🪗', name: 'Arraiá', bg: '#ffe0a3', floor1: '#fde68a', floor2: '#fcd34d', wall: '#9a3412', soft: '#f97316' },
+    { id: 'olinda', folder: 'olinda', icon: '🎭', name: 'Olinda', bg: '#fff0c2', floor1: '#fbcfe8', floor2: '#f9a8d4', wall: '#7e22ce', soft: '#0ea5e9', effect: 'confetti' },
+    { id: 'forro', folder: 'forro', icon: '🔥', name: 'Forró', bg: '#ffd9a0', floor1: '#fed7aa', floor2: '#fdba74', wall: '#7c2d12', soft: '#dc2626', effect: 'bonfire' },
+    { id: 'cangaco', folder: 'cangaco', icon: '🏜️', name: 'Cangaço', bg: '#f6d9a8', floor1: '#fef08a', floor2: '#fde047', wall: '#854d0e', soft: '#b45309', effect: 'wind' },
+    { id: 'park', folder: 'praia', icon: '🏖️', name: 'Praia', bg: '#7fd6f5', floor1: '#fef08a', floor2: '#fde047', wall: '#0284c7', soft: '#fb7185' },
+    { id: 'bathroom', folder: 'banheiro', icon: '🛁', name: 'Banheiro', bg: '#cfeeff', floor1: '#bae6fd', floor2: '#7dd3fc', wall: '#0369a1', soft: '#38bdf8', effect: 'bubbles' },
+    { id: 'polar', folder: 'serra', icon: '❄️', name: 'Serra Fria', bg: '#dff4ff', floor1: '#e0f2fe', floor2: '#bae6fd', wall: '#1d4ed8', soft: '#93c5fd', effect: 'ice' },
+    { id: 'castle', folder: 'castelo', icon: '🏰', name: 'Castelo', bg: '#2b2d48', floor1: '#cbd5e1', floor2: '#94a3b8', wall: '#334155', soft: '#a855f7', effect: 'portals' },
+    { id: 'farm', folder: 'roca', icon: '🚜', name: 'Roça', bg: '#c9f0a0', floor1: '#bef264', floor2: '#a3e635', wall: '#854d0e', soft: '#d97706', effect: 'portals' },
+    { id: 'garden', folder: 'feira', icon: '🍍', name: 'Feira Livre', bg: '#ffd9a0', floor1: '#bbf7d0', floor2: '#86efac', wall: '#15803d', soft: '#fb7185' },
+    { id: 'city', folder: 'calcadao', icon: '🌴', name: 'Calçadão', bg: '#9be0ff', floor1: '#e2e8f0', floor2: '#cbd5e1', wall: '#1e293b', soft: '#64748b' },
+    { id: 'space', folder: 'espaco', icon: '🚀', name: 'Espaço', bg: '#0b0d2e', floor1: '#312e81', floor2: '#1e1b4b', wall: '#4338ca', soft: '#818cf8' }
   ];
 
   const POWERUP_TYPES = [
@@ -843,8 +843,8 @@
     { type: 'shield', icon: '🛡️', bg: '#60a5fa', label: 'ESCUDO!' },
     { type: 'kick', icon: '👟', bg: '#a78bfa', label: 'CHUTE!' },
     { type: 'glove', icon: '🧤', bg: '#f472b6', label: 'LUVA!' },
-    { type: 'remote', icon: '📡', bg: '#34d399', label: 'REMOTO!' },
-    { type: 'pierce', icon: '💥', bg: '#fb7185', label: 'PERFURANTE!' },
+    { type: 'remote', icon: '📡', bg: '#34d399', label: 'REMOTA!' },
+    { type: 'pierce', icon: '💥', bg: '#fb7185', label: 'PERFURAR!' },
     { type: 'vehicle', icon: '🛹', bg: '#2dd4bf', label: 'SKATE!' },
     { type: 'flamethrower', icon: '🔫', bg: '#f43f5e', label: 'CHAMAS!' },
     { type: 'laser', icon: '⚡', bg: '#38bdf8', label: 'LASER!' },
@@ -852,11 +852,19 @@
     { type: 'skull', icon: '💀', bg: '#581c87', label: 'MALDIÇÃO!' }
   ];
 
+  function getArenaSheets(arenaObj) {
+    const folder = (arenaObj && arenaObj.folder) || 'arraia';
+    return {
+      floors: loadCachedImg(`arenas_semi3d/${folder}/floors.png`),
+      blocks: loadCachedImg(`arenas_semi3d/${folder}/blocks.png`)
+    };
+  }
+
   // ==================== 2. PROGRESSO LOCAL, TROFÉUS & LOJA ====================
-  const STATS_KEY = 'olha_bomba_stats_v3';
-  const NICK_KEY = 'olha_bomba_nick_v1';
-  const SERVER_URL_KEY = 'olha_bomba_server_url_v1';
-  const TUTORIAL_SEEN_KEY = 'olha_bomba_tut_v1';
+  const STATS_KEY = 'bombit6_stats_v3';
+  const NICK_KEY = 'bombit6_nick_v1';
+  const SERVER_URL_KEY = 'bombit6_server_url_v1';
+  const TUTORIAL_SEEN_KEY = 'bombit6_tutorial_v3';
 
   let userStats = { wins: 0, kills: 0, coins: 0, unlockedTitles: ['none'], equippedTitle: 'none' };
   try {
@@ -877,10 +885,10 @@
   }
 
   const TROPHIES = [
-    { id: 'win1', icon: '🥇', title: 'Cabra Macho / Arretada', desc: 'Vença 1 partida.', check: () => userStats.wins >= 1 },
-    { id: 'wins3', icon: '😇', title: 'Santo da Arena', desc: 'Vença 3 partidas (Libera Auréola).', check: () => userStats.wins >= 3 },
-    { id: 'kills10', icon: '🥷', title: 'Lampião Explosivo', desc: 'Elimine 10 oponentes (Libera Ninja).', check: () => userStats.kills >= 10 },
-    { id: 'coins15', icon: '💰', title: 'Rei do Cangaço', desc: 'Colete 15 moedas no total.', check: () => userStats.coins >= 15 }
+    { id: 'win1', icon: '🥇', title: 'Primeira Vitória', desc: 'Vença 1 partida.', check: () => userStats.wins >= 1 },
+    { id: 'wins3', icon: '😇', title: 'Cabra Arretado', desc: 'Vença 3 partidas (Libera Auréola).', check: () => userStats.wins >= 3 },
+    { id: 'kills10', icon: '🥷', title: 'Mestre da Pólvora', desc: 'Elimine 10 inimigos (Libera Ninja).', check: () => userStats.kills >= 10 },
+    { id: 'coins15', icon: '💰', title: 'Caçador de Ouro', desc: 'Colete 15 moedas no total.', check: () => userStats.coins >= 15 }
   ];
 
   function isAccessoryUnlocked(item) {
@@ -892,9 +900,7 @@
   function getMyNickname() {
     const inp = document.getElementById('nicknameInput');
     const val = (inp ? inp.value : '').trim().substring(0, 12);
-    if (val) return val;
-    const char = CAST[config.custom[0].charIdx] || CAST[0];
-    return char.name;
+    return val || 'Cabra da Peste';
   }
 
   // ==================== 3. ÁUDIO WEB API + VOZ SINTETIZADA ====================
@@ -911,18 +917,6 @@
         if (AC) this.ctx = new AC();
       }
       if (this.ctx && this.ctx.state === 'suspended') this.ctx.resume().catch(() => {});
-    },
-    speak(text) {
-      if (!this.voiceEnabled || typeof window.speechSynthesis === 'undefined') return;
-      try {
-        window.speechSynthesis.cancel();
-        const u = new SpeechSynthesisUtterance(text);
-        u.lang = 'pt-BR';
-        u.rate = 1.18;
-        u.pitch = 1.15;
-        u.volume = 0.85;
-        window.speechSynthesis.speak(u);
-      } catch (e) {}
     },
     tone(freq, dur, type, vol, endFreq) {
       if (!this.enabled) return;
@@ -941,24 +935,39 @@
       osc.start(now);
       osc.stop(now + dur);
     },
+    speak(phrase) {
+      if (!this.voiceEnabled || !('speechSynthesis' in window)) return;
+      try {
+        window.speechSynthesis.cancel();
+        const u = new SpeechSynthesisUtterance(phrase);
+        u.lang = 'pt-BR';
+        u.rate = 1.25;
+        u.pitch = 1.2;
+        u.volume = 0.7;
+        window.speechSynthesis.speak(u);
+      } catch (e) {}
+    },
     playClick() { this.tone(540, 0.05, 'triangle', 0.07, 720); },
-    playBeep() { this.tone(660, 0.09, 'triangle', 0.09, 740); },
-    playGo() { this.tone(880, 0.18, 'triangle', 0.12, 1220); },
     playPlaceBomb() { this.tone(240, 0.09, 'sine', 0.1, 140); },
     playExplosion() { this.tone(130, 0.25, 'sawtooth', 0.14, 35); },
     playPowerup() { this.tone(520, 0.12, 'triangle', 0.09, 880); },
     playCoin() { this.tone(880, 0.1, 'sine', 0.09, 1320); },
     playHit() { this.tone(200, 0.2, 'sawtooth', 0.12, 70); },
     playKick() { this.tone(320, 0.08, 'square', 0.08, 480); },
-    playThrow() { this.tone(280, 0.14, 'sine', 0.09, 640); },
-    playSkill() { [440, 660, 880].forEach((f, i) => setTimeout(() => this.tone(f, 0.09, 'triangle', 0.09), i * 45)); },
+    playThrow() { this.tone(360, 0.14, 'sine', 0.09, 760); },
+    playSkill() {
+      this.tone(440, 0.09, 'triangle', 0.1, 660);
+      setTimeout(() => this.tone(660, 0.14, 'triangle', 0.1, 990), 80);
+    },
     playSpecial() { this.tone(420, 0.16, 'sawtooth', 0.1, 190); },
     playLaser() { this.tone(960, 0.16, 'square', 0.09, 260); },
     playTeleport() { this.tone(360, 0.18, 'sine', 0.09, 980); },
     playBubble() { this.tone(460, 0.14, 'sine', 0.09, 720); },
     playSuddenDeath() { this.tone(180, 0.35, 'sawtooth', 0.12, 95); },
+    playBeep() { this.tone(523, 0.09, 'triangle', 0.09, 523); },
+    playGo() { this.tone(784, 0.22, 'triangle', 0.12, 1046); },
     playCombo() {
-      [587, 784, 1046].forEach((f, i) => setTimeout(() => this.tone(f, 0.12, 'square', 0.09), i * 80));
+      [587, 740, 880, 1174].forEach((f, i) => setTimeout(() => this.tone(f, 0.11, 'triangle', 0.1), i * 65));
     },
     playWin() {
       [523, 659, 784, 1046].forEach((f, i) => setTimeout(() => this.tone(f, 0.16, 'triangle', 0.1), i * 110));
@@ -969,13 +978,13 @@
     startMusic() {
       this.stopMusic();
       if (!this.musicEnabled) return;
-      const melody = [392, 440, 494, 587, 587, 494, 523, 523, 392, 440, 494, 587, 587, 523, 494, 392];
+      const melody = [330, 392, 440, 392, 523, 494, 440, 392, 349, 440, 392, 330, 294, 330, 392, 262];
       this.musicInterval = setInterval(() => {
         if (!this.musicEnabled || gameState !== 'playing') return;
         const f = melody[this.noteIdx % melody.length];
         this.noteIdx++;
-        this.tone(f, 0.12, 'triangle', 0.032);
-      }, 200);
+        this.tone(f, 0.12, 'triangle', 0.03);
+      }, 210);
     },
     stopMusic() {
       if (this.musicInterval) {
@@ -986,6 +995,30 @@
   };
 
   // ==================== 4. CONFIGURAÇÃO E ESTADO GLOBAL ====================
+  function createDefaultCustom(idx) {
+    const presets = [
+      { charIdx: 0, faceIdx: 1, head: 'cap', faceAcc: 'none', arms: 'watch', feet: 'sneakers', bombSkin: 'classic' },
+      { charIdx: 1, faceIdx: 5, head: 'bow', faceAcc: 'glasses', arms: 'bracelet', feet: 'boots', bombSkin: 'pimenta' },
+      { charIdx: 2, faceIdx: 0, head: 'headphones', faceAcc: 'none', arms: 'boxinggloves', feet: 'rollerskates', bombSkin: 'classic' },
+      { charIdx: 3, faceIdx: 1, head: 'crown', faceAcc: 'none', arms: 'smartdevice', feet: 'shoes', bombSkin: 'caju' }
+    ];
+    return { ...presets[idx % presets.length] };
+  }
+
+  function normalizeCustom(raw, fallbackIdx) {
+    const base = createDefaultCustom(fallbackIdx || 0);
+    if (!raw || typeof raw !== 'object') return base;
+    if (typeof raw.charIdx === 'number') base.charIdx = Math.abs(raw.charIdx) % CAST.length;
+    else if (typeof raw.colorIdx === 'number') base.charIdx = Math.abs(raw.colorIdx) % CAST.length;
+    if (typeof raw.faceIdx === 'number') base.faceIdx = Math.abs(raw.faceIdx) % FACES.length;
+    if (raw.head) base.head = raw.head;
+    if (raw.faceAcc) base.faceAcc = raw.faceAcc;
+    if (raw.arms) base.arms = raw.arms;
+    if (raw.feet) base.feet = raw.feet;
+    if (raw.bombSkin) base.bombSkin = raw.bombSkin;
+    return base;
+  }
+
   const config = {
     humanPlayers: 1,
     difficulty: 'normal',
@@ -1000,27 +1033,8 @@
       hardcore1Life: false,
       speed2x: false
     },
-    custom: [
-      { charIdx: 0, faceIdx: 1, head: 'cap', faceAcc: 'none', arms: 'watch', feet: 'sneakers', bombSkin: 'classic' },
-      { charIdx: 1, faceIdx: 5, head: 'bow', faceAcc: 'glasses', arms: 'bracelet', feet: 'boots', bombSkin: 'pimenta' }
-    ]
+    custom: [createDefaultCustom(0), createDefaultCustom(1)]
   };
-
-  function normalizeCustom(c, fallbackChar) {
-    const src = c || {};
-    const charIdx = typeof src.charIdx === 'number'
-      ? (src.charIdx % CAST.length)
-      : (typeof src.colorIdx === 'number' ? (src.colorIdx % CAST.length) : (fallbackChar || 0));
-    return {
-      charIdx,
-      faceIdx: typeof src.faceIdx === 'number' ? src.faceIdx : 0,
-      head: src.head || 'none',
-      faceAcc: src.faceAcc || 'none',
-      arms: src.arms || 'none',
-      feet: src.feet || 'none',
-      bombSkin: src.bombSkin || 'classic'
-    };
-  }
 
   let gameState = 'menu';
   let currentArena = ARENAS[0];
@@ -3652,15 +3666,11 @@
       winner = players.find(p => p.score >= 10) || (timeLeft <= 0 ? [...players].sort((a, b) => b.score - a.score)[0] : null);
     } else if (config.mode === 'greenzone') {
       winner = players.find(p => p.score >= 25) || (timeLeft <= 0 ? [...players].sort((a, b) => b.score - a.score)[0] : null);
-    } else if (config.mode === 'infection') {
-      const humansLeft = alive.filter(p => !p.isZombie);
-      if (humansLeft.length === 0) winner = alive.find(p => p.isZombie) || players[1];
-      else if (timeLeft <= 0) winner = humansLeft[0];
     } else if (config.mode === 'team2v2') {
-      const blueAlive = alive.filter(p => p.team === 'blue');
-      const pinkAlive = alive.filter(p => p.team === 'pink');
-      if (blueAlive.length === 0 && pinkAlive.length > 0) winner = pinkAlive[0];
-      else if (pinkAlive.length === 0 && blueAlive.length > 0) winner = blueAlive[0];
+      const blueAlive = alive.some(p => p.team === 'blue');
+      const pinkAlive = alive.some(p => p.team === 'pink');
+      if (!blueAlive && pinkAlive) winner = alive.find(p => p.team === 'pink');
+      else if (!pinkAlive && blueAlive) winner = alive.find(p => p.team === 'blue');
       else if (timeLeft <= 0) winner = alive[0] || null;
     } else {
       if (alive.length <= 1) winner = alive[0] || null;
@@ -3669,43 +3679,46 @@
 
     if (winner || alive.length === 0) {
       gameState = 'gameover';
-      const activeP = players.filter(p => p.name !== 'Vazio');
-      const mvpPlayer = [...activeP].sort((a, b) => (b.score * 100 + Math.max(0, b.lives) * 25) - (a.score * 100 + Math.max(0, a.lives) * 25))[0];
-      const summary = activeP.map(p => {
-        const isMvp = mvpPlayer && p.id === mvpPlayer.id;
+      const activeList = players.filter(p => p.name !== 'Vazio');
+      const mvpPlayer = [...activeList].sort((a, b) => (b.score * 10 + b.lives) - (a.score * 10 + a.lives))[0];
+      const mvpId = mvpPlayer ? mvpPlayer.id : -1;
+
+      const summary = activeList.map(p => {
+        const isMvp = p.id === mvpId;
         return `${isMvp ? '👑 <b>[MVP]</b> ' : ''}${p.name}: ❤️${Math.max(0, p.lives)} • ⭐${Math.floor(p.score)}`;
       });
       const awards = buildFunnyAwards();
-      if (mvpPlayer) {
-        awards.unshift(`👑 <b>MVP da Rodada:</b> ${mvpPlayer.name} (${Math.floor(mvpPlayer.score)} pts)`);
-        if (mvpPlayer.id === 0) {
-          userStats.coins += 3;
-          saveUserStats();
-        }
-      }
+      let seriesChamp = null;
 
       if (winner) {
-        if (seriesActive && winner.id >= 0 && winner.id < 4) {
+        if (seriesActive) {
           seriesScores[winner.id] = (seriesScores[winner.id] || 0) + 1;
+          if (seriesScores[winner.id] >= 3) seriesChamp = winner;
         }
         const humanWon = winner.isHuman;
-        const winChar = CAST[winner.custom.charIdx] || CAST[0];
-        if (winner.id === 0) { userStats.wins++; userStats.coins += 2; saveUserStats(); }
+        const mySlotIdx = MP.active ? MP.mySlot : 0;
+        const iAmMvp = mvpId === mySlotIdx;
+        if (winner.id === mySlotIdx) { userStats.wins++; userStats.coins += 2; saveUserStats(); }
+        if (iAmMvp) { userStats.coins += 3; saveUserStats(); }
         triggerSfx(humanWon ? 'win' : 'lose');
-        if (humanWon) sfx.speak(winner.name + ' amassou!');
+        const hero = CAST[winner.custom.charIdx] || CAST[0];
 
-        const seriesChamp = seriesActive && seriesScores[winner.id] >= 3;
-        const podiumOrder = [...activeP].sort((a, b) => (seriesScores[b.id] || 0) - (seriesScores[a.id] || 0) || b.score - a.score).slice(0, 3);
+        const podium = seriesChamp
+          ? [...activeList]
+              .map(p => ({ name: p.name, wins: seriesScores[p.id] || 0 }))
+              .sort((a, b) => b.wins - a.wins)
+              .slice(0, 3)
+          : null;
 
         lastWinnerInfo = {
-          emoji: seriesChamp ? '👑' : (humanWon ? '🏆' : winChar.badge),
-          title: seriesChamp ? `CAMPEÃO DO TORNEIO: ${winner.name.toUpperCase()}!` : `${winner.name} AMASSOU!`,
-          subtitle: `Olha bomba, desgraça! ${winChar.name} dominou a arena ${currentArena.name}!`,
+          emoji: seriesChamp ? '👑' : (humanWon ? '🏆' : hero.badge),
+          title: seriesChamp ? `CAMPEÃO MD3: ${seriesChamp.name}!` : (winner.name + ' AMASSOU!'),
+          subtitle: `${hero.quote} (${currentArena.name})${iAmMvp ? ' • +3 🪙 Bônus MVP!' : ''}`,
           stats: summary,
           awards,
+          podium,
           seriesActive,
-          seriesChamp,
-          podium: seriesChamp ? podiumOrder.map(p => ({ name: p.name, wins: seriesScores[p.id] || 0, custom: p.custom })) : null
+          seriesChamp: !!seriesChamp
         };
         if (MP.active && MP.role === 'host' && MP.socket && MP.socket.connected && humanWon) {
           MP.socket.emit('report_win', { name: winner.name });
@@ -3718,7 +3731,8 @@
           subtitle: 'Olha bomba, desgraça! Ninguém sobrou inteiro!',
           stats: summary,
           awards,
-          seriesActive
+          seriesActive,
+          seriesChamp: false
         };
       }
       showGameOverOverlay(lastWinnerInfo);
@@ -3728,7 +3742,7 @@
     }
   }
 
-  // ==================== 11. RENDERIZAÇÃO NO CANVAS ====================
+  // ==================== 11. RENDERIZAÇÃO NO CANVAS (SPRITES SEMI-3D) ====================
   const canvas = document.getElementById('gameCanvas');
   const ctx = canvas.getContext('2d');
   const darkCanvas = document.createElement('canvas');
@@ -3736,80 +3750,93 @@
   darkCanvas.height = canvas.height;
   const darkCtx = darkCanvas.getContext('2d');
 
+  function drawArenaBlockSprite(sheets, spriteIdx, c, r) {
+    const x0 = c * TILE_SIZE;
+    const y0 = r * TILE_SIZE;
+    const drawH = Math.round(TILE_SIZE * (88 / 64));
+    const offY = Math.round(TILE_SIZE * (-24 / 64));
+
+    if (sheets.blocks && sheets.blocks.loaded && !sheets.blocks.failed && sheets.blocks.img.width > 0) {
+      ctx.drawImage(
+        sheets.blocks.img,
+        spriteIdx * 64, 0, 64, 88,
+        x0, y0 + offY, TILE_SIZE, drawH
+      );
+      return true;
+    }
+    return false;
+  }
+
   function renderGame() {
     if (gameState === 'menu') return;
 
+    const sheets = getArenaSheets(currentArena);
+    const hasFloorsSheet = sheets.floors && sheets.floors.loaded && !sheets.floors.failed && sheets.floors.img.width > 0;
+
     ctx.save();
     if (screenShake > 0.2) {
-      ctx.translate((Math.random() - 0.5) * screenShake, (Math.random() - 0.5) * screenShake);
+      const sx = (Math.random() - 0.5) * screenShake * 2;
+      const sy = (Math.random() - 0.5) * screenShake * 2;
+      ctx.translate(sx, sy);
     }
 
+    // Fundo base da arena (cor oficial do manifest.json)
+    ctx.fillStyle = currentArena.bg || currentArena.floor1;
+    ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+    // 1. Chão Semi-3D (floors.png: floor_0, floor_1, floor_2)
     for (let r = 0; r < ROWS; r++) {
       for (let c = 0; c < COLS; c++) {
-        ctx.fillStyle = (r + c) % 2 === 0 ? currentArena.floor1 : currentArena.floor2;
-        ctx.fillRect(c * TILE_SIZE, r * TILE_SIZE, TILE_SIZE, TILE_SIZE);
-      }
-    }
-
-    for (const z of greenZones) {
-      ctx.fillStyle = 'rgba(34, 197, 94, 0.45)';
-      ctx.fillRect(z.c * TILE_SIZE + 3, z.r * TILE_SIZE + 3, TILE_SIZE - 6, TILE_SIZE - 6);
-      ctx.strokeStyle = '#15803d';
-      ctx.lineWidth = 2.5;
-      ctx.strokeRect(z.c * TILE_SIZE + 3, z.r * TILE_SIZE + 3, TILE_SIZE - 6, TILE_SIZE - 6);
-    }
-
-    for (const pt of portals) {
-      const px = (pt.c + 0.5) * TILE_SIZE;
-      const py = (pt.r + 0.5) * TILE_SIZE;
-      ctx.save();
-      ctx.strokeStyle = '#a855f7';
-      ctx.fillStyle = 'rgba(168, 85, 247, 0.35)';
-      ctx.lineWidth = 3;
-      ctx.beginPath();
-      ctx.arc(px, py, 16 + Math.sin(Date.now() * 0.008) * 3, 0, Math.PI * 2);
-      ctx.fill();
-      ctx.stroke();
-      ctx.restore();
-    }
-
-    for (let r = 0; r < ROWS; r++) {
-      for (let c = 0; c < COLS; c++) {
-        const tile = grid[r] ? grid[r][c] : 0;
-        if (tile === 1) {
-          ctx.fillStyle = currentArena.wall;
-          ctx.strokeStyle = '#1e1b4b';
-          ctx.lineWidth = 2.5;
-          ctx.beginPath();
-          ctx.roundRect(c * TILE_SIZE + 2, r * TILE_SIZE + 2, TILE_SIZE - 4, TILE_SIZE - 4, 8);
-          ctx.fill();
-          ctx.stroke();
-          ctx.fillStyle = 'rgba(255,255,255,0.16)';
-          ctx.fillRect(c * TILE_SIZE + 6, r * TILE_SIZE + 6, TILE_SIZE - 12, 8);
-        } else if (tile === 2) {
-          ctx.fillStyle = currentArena.soft;
-          ctx.strokeStyle = '#1e1b4b';
-          ctx.lineWidth = 2.2;
-          ctx.beginPath();
-          ctx.roundRect(c * TILE_SIZE + 4, r * TILE_SIZE + 4, TILE_SIZE - 8, TILE_SIZE - 8, 8);
-          ctx.fill();
-          ctx.stroke();
-          ctx.strokeStyle = 'rgba(30,27,75,0.28)';
-          ctx.beginPath();
-          ctx.moveTo(c * TILE_SIZE + 10, r * TILE_SIZE + 25);
-          ctx.lineTo(c * TILE_SIZE + 40, r * TILE_SIZE + 25);
-          ctx.stroke();
+        const x0 = c * TILE_SIZE;
+        const y0 = r * TILE_SIZE;
+        if (hasFloorsSheet) {
+          const hash = (r * 7 + c * 13) % 10;
+          const floorVariant = hash === 0 ? 2 : ((r + c) % 2);
+          ctx.drawImage(
+            sheets.floors.img,
+            floorVariant * 64, 0, 64, 64,
+            x0, y0, TILE_SIZE, TILE_SIZE
+          );
+        } else {
+          ctx.fillStyle = (r + c) % 2 === 0 ? currentArena.floor1 : currentArena.floor2;
+          ctx.fillRect(x0, y0, TILE_SIZE, TILE_SIZE);
         }
       }
     }
 
-    for (const cx of cactiObstacles) {
-      ctx.font = '32px Fredoka, sans-serif';
-      ctx.textAlign = 'center';
-      ctx.textBaseline = 'middle';
-      ctx.fillText('🌵', (cx.c + 0.5) * TILE_SIZE, (cx.r + 0.5) * TILE_SIZE);
+    // 2. Zonas Verdes
+    for (const z of greenZones) {
+      const zx = z.c * TILE_SIZE + 3;
+      const zy = z.r * TILE_SIZE + 3;
+      const zs = TILE_SIZE - 6;
+      ctx.fillStyle = 'rgba(34, 197, 94, 0.48)';
+      ctx.beginPath();
+      ctx.roundRect(zx, zy, zs, zs, 8);
+      ctx.fill();
+      ctx.strokeStyle = '#15803d';
+      ctx.lineWidth = 2.5;
+      ctx.stroke();
     }
 
+    // 3. Portais 3D giratórios
+    for (const pt of portals) {
+      const px = (pt.c + 0.5) * TILE_SIZE;
+      const py = (pt.r + 0.5) * TILE_SIZE;
+      const t = Date.now() * 0.006;
+      ctx.save();
+      ctx.fillStyle = 'rgba(88, 28, 135, 0.45)';
+      ctx.beginPath();
+      ctx.ellipse(px, py + 4, 20, 14, 0, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.strokeStyle = '#c084fc';
+      ctx.lineWidth = 3;
+      ctx.beginPath();
+      ctx.ellipse(px, py, 16 + Math.sin(t) * 2.5, 11 + Math.cos(t) * 2, 0, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.restore();
+    }
+
+    // 4. Alvos de Meteoro, Power-ups e Moedas no chão
     for (const mt of meteorTargets) {
       const mx = (mt.c + 0.5) * TILE_SIZE;
       const my = (mt.r + 0.5) * TILE_SIZE;
@@ -3853,47 +3880,183 @@
       ctx.fillText('💰', cx, cy + 1);
     }
 
+    // 5. Renderização Y-Sorted (linha por linha de cima para baixo, conforme manifest.json!)
     const allBombs = [...bombs, ...MP.localPredictedBombs];
-    for (const b of allBombs) {
-      const pulse = 1 + Math.sin(Date.now() * 0.018) * 0.1;
-      ctx.save();
-      ctx.translate(b.x, b.y);
-      ctx.scale(pulse, pulse);
-      if (b.isMine) {
-        ctx.fillStyle = '#ef4444';
-        ctx.strokeStyle = '#1e1b4b';
-        ctx.lineWidth = 2;
-        ctx.beginPath(); ctx.arc(0, 0, 11, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
-      } else if (b.isHoming) {
-        ctx.font = '26px Fredoka, sans-serif';
-        ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-        ctx.fillText('💖', 0, 0);
-      } else if (b.skin && b.skin !== 'classic') {
-        const sk = BOMB_SKINS.find(x => x.id === b.skin);
-        ctx.font = '26px Fredoka, sans-serif';
-        ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-        ctx.fillText(sk ? sk.icon : '💣', 0, 0);
-      } else {
-        ctx.fillStyle = b.isBubble ? '#0284c7' : '#1e1b4b';
-        ctx.beginPath(); ctx.arc(0, 2, 15, 0, Math.PI * 2); ctx.fill();
-        ctx.fillStyle = 'rgba(255,255,255,0.3)';
-        ctx.beginPath(); ctx.arc(-5, -3, 4.5, 0, Math.PI * 2); ctx.fill();
-        ctx.strokeStyle = '#facc15'; ctx.lineWidth = 3;
-        ctx.beginPath(); ctx.moveTo(4, -12); ctx.lineTo(10, -19); ctx.stroke();
-        ctx.fillStyle = '#f97316';
-        ctx.beginPath(); ctx.arc(11, -20, 4, 0, Math.PI * 2); ctx.fill();
+    const mySlotIdx = MP.active ? MP.mySlot : 0;
+
+    for (let r = 0; r < ROWS; r++) {
+      // 5a. Paredes e Caixotes Semi-3D da linha r
+      for (let c = 0; c < COLS; c++) {
+        const tile = grid[r] ? grid[r][c] : 0;
+        const x0 = c * TILE_SIZE;
+        const y0 = r * TILE_SIZE;
+
+        if (tile === 1) {
+          const wallVariant = (r + c) % 2; // wall_0 ou wall_1
+          if (!drawArenaBlockSprite(sheets, wallVariant, c, r)) {
+            ctx.fillStyle = currentArena.wall;
+            ctx.strokeStyle = '#1e1b4b';
+            ctx.lineWidth = 2.4;
+            ctx.beginPath();
+            ctx.roundRect(x0 + 2, y0 - 3, TILE_SIZE - 4, TILE_SIZE - 4, 9);
+            ctx.fill();
+            ctx.stroke();
+          }
+        } else if (tile === 2) {
+          const crateVariant = 2 + ((r * 3 + c * 5) % 5); // crate_0 .. crate_4
+          if (!drawArenaBlockSprite(sheets, crateVariant, c, r)) {
+            ctx.fillStyle = currentArena.soft;
+            ctx.strokeStyle = '#1e1b4b';
+            ctx.lineWidth = 2.2;
+            ctx.beginPath();
+            ctx.roundRect(x0 + 4, y0, TILE_SIZE - 8, TILE_SIZE - 8, 8);
+            ctx.fill();
+            ctx.stroke();
+          }
+        }
       }
-      ctx.restore();
+
+      // 5b. Cactos na linha r
+      for (const cx of cactiObstacles) {
+        if (cx.r !== r) continue;
+        ctx.font = '32px Fredoka, sans-serif';
+        ctx.textAlign = 'center';
+        ctx.textBaseline = 'middle';
+        ctx.fillText('🌵', (cx.c + 0.5) * TILE_SIZE, (cx.r + 0.5) * TILE_SIZE);
+      }
+
+      // 5c. Bombas na linha r
+      for (const b of allBombs) {
+        const br = Math.floor(b.y / TILE_SIZE);
+        if (br !== r) continue;
+        const pulse = 1 + Math.sin(Date.now() * 0.018) * 0.1;
+        ctx.save();
+        ctx.translate(b.x, b.y);
+        ctx.scale(pulse, pulse);
+        if (b.isMine) {
+          ctx.fillStyle = '#ef4444';
+          ctx.strokeStyle = '#1e1b4b';
+          ctx.lineWidth = 2;
+          ctx.beginPath(); ctx.arc(0, 0, 11, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+        } else if (b.isHoming) {
+          ctx.font = '26px Fredoka, sans-serif';
+          ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+          ctx.fillText('💖', 0, 0);
+        } else {
+          ctx.fillStyle = 'rgba(15, 23, 42, 0.35)';
+          ctx.beginPath();
+          ctx.ellipse(2, 13, 14, 5, 0, 0, Math.PI * 2);
+          ctx.fill();
+
+          const skinIcon = (BOMB_SKINS.find(s => s.id === b.skin) || BOMB_SKINS[0]).icon;
+          if (b.skin && b.skin !== 'classic') {
+            ctx.font = '26px Fredoka, sans-serif';
+            ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+            ctx.fillText(skinIcon, 0, 1);
+          } else {
+            const bGrad = ctx.createRadialGradient(-5, -5, 2, 0, 2, 16);
+            bGrad.addColorStop(0, b.isRemote ? '#34d399' : '#475569');
+            bGrad.addColorStop(0.55, b.isRemote ? '#059669' : '#1e1b4b');
+            bGrad.addColorStop(1, '#090d16');
+            ctx.fillStyle = bGrad;
+            ctx.beginPath(); ctx.arc(0, 2, 15, 0, Math.PI * 2); ctx.fill();
+
+            ctx.fillStyle = 'rgba(255,255,255,0.42)';
+            ctx.beginPath(); ctx.arc(-5, -4, 4.5, 0, Math.PI * 2); ctx.fill();
+
+            ctx.strokeStyle = '#facc15';
+            ctx.lineWidth = 3;
+            ctx.beginPath(); ctx.moveTo(4, -12); ctx.lineTo(10, -19); ctx.stroke();
+
+            ctx.fillStyle = b.timer < 0.7 ? '#ef4444' : '#f97316';
+            ctx.beginPath(); ctx.arc(11, -20, 4.2, 0, Math.PI * 2); ctx.fill();
+          }
+        }
+        ctx.restore();
+      }
+
+      // 5d. Jogadores na linha r (para os blocos da frente cobrirem os pés corretamente!)
+      const rowPlayers = players
+        .map((p, idx) => ({ p, idx }))
+        .filter(({ p }) => (p.alive || p.isGhost) && Math.floor(p.y / TILE_SIZE) === r)
+        .sort((a, b) => a.p.y - b.p.y);
+
+      for (const { p, idx } of rowPlayers) {
+        if (idx === mySlotIdx && countdownTimer > 0) {
+          const pulseR = 26 + Math.sin(Date.now() * 0.014) * 5;
+          ctx.save();
+          ctx.strokeStyle = '#facc15';
+          ctx.lineWidth = 3.5;
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, pulseR, 0, Math.PI * 2);
+          ctx.stroke();
+          ctx.font = 'bold 12px Fredoka, sans-serif';
+          ctx.textAlign = 'center';
+          ctx.fillStyle = '#facc15';
+          ctx.strokeStyle = '#1e1b4b';
+          ctx.lineWidth = 3;
+          ctx.strokeText('VOCÊ ▼', p.x, p.y - 34);
+          ctx.fillText('VOCÊ ▼', p.x, p.y - 34);
+          ctx.restore();
+        }
+
+        drawCharacterSprite(
+          ctx, p.x, p.y, 17,
+          p.custom,
+          {
+            ghost: !!p.isGhost,
+            zombie: !!p.isZombie,
+            hotPotato: hotPotatoHolderId === p.id,
+            shield: p.shield,
+            invuln: p.invuln > 0,
+            walkPhase: p.walkPhase,
+            weapon: p.weapon,
+            vehicle: p.vehicle,
+            trapped: p.trapped > 0,
+            cursed: !!p.curse,
+            emote: p.emote
+          }
+        );
+
+        ctx.font = 'bold 11px Fredoka, sans-serif';
+        ctx.textAlign = 'center';
+        ctx.fillStyle = p.isGhost ? '#7dd3fc' : (p.team === 'blue' ? '#38bdf8' : (p.team === 'pink' ? '#f472b6' : '#ffffff'));
+        ctx.strokeStyle = '#1e1b4b';
+        ctx.lineWidth = 3;
+        ctx.strokeText(p.name, p.x, p.y + 30);
+        ctx.fillText(p.name, p.x, p.y + 30);
+        if (p.title) {
+          ctx.font = 'bold 9px Fredoka, sans-serif';
+          ctx.fillStyle = '#fde047';
+          ctx.strokeText(p.title, p.x, p.y + 40);
+          ctx.fillText(p.title, p.x, p.y + 40);
+        }
+      }
     }
 
+    // 6. Explosões Volumétricas 3D + Ondas de Choque
     for (const ex of explosions) {
       const alpha = Math.min(1, ex.life * 2.5);
+      const cx = (ex.c + 0.5) * TILE_SIZE;
+      const cy = (ex.r + 0.5) * TILE_SIZE;
+      const rad = (TILE_SIZE * 0.48) * (0.85 + Math.sin(Date.now() * 0.03) * 0.12);
       ctx.save();
       ctx.globalAlpha = alpha;
-      ctx.fillStyle = ex.isBubble ? '#38bdf8' : '#f97316';
-      ctx.fillRect(ex.c * TILE_SIZE + 2, ex.r * TILE_SIZE + 2, TILE_SIZE - 4, TILE_SIZE - 4);
-      ctx.fillStyle = ex.isBubble ? '#e0f2fe' : '#fef08a';
-      ctx.fillRect(ex.c * TILE_SIZE + 10, ex.r * TILE_SIZE + 10, TILE_SIZE - 20, TILE_SIZE - 20);
+      const grad = ctx.createRadialGradient(cx - 4, cy - 5, 3, cx, cy, rad);
+      if (ex.isBubble) {
+        grad.addColorStop(0, '#ffffff');
+        grad.addColorStop(0.45, '#7dd3fc');
+        grad.addColorStop(1, 'rgba(2, 132, 199, 0.85)');
+      } else {
+        grad.addColorStop(0, '#ffffff');
+        grad.addColorStop(0.35, '#fde047');
+        grad.addColorStop(0.72, '#f97316');
+        grad.addColorStop(1, 'rgba(220, 38, 38, 0.85)');
+      }
+      ctx.fillStyle = grad;
+      ctx.beginPath();
+      ctx.arc(cx, cy, rad, 0, Math.PI * 2);
+      ctx.fill();
       ctx.restore();
     }
     for (const sw of shockwaves) {
@@ -3907,6 +4070,7 @@
       ctx.restore();
     }
 
+    // 7. Bolhas
     for (const bb of bubbles) {
       ctx.fillStyle = 'rgba(56, 189, 248, 0.4)';
       ctx.strokeStyle = '#ffffff';
@@ -3917,61 +4081,7 @@
       ctx.stroke();
     }
 
-    const mySlotIdx = MP.active ? MP.mySlot : 0;
-    for (let idx = 0; idx < players.length; idx++) {
-      const p = players[idx];
-      if (!p.alive && !p.isGhost) continue;
-
-      if (idx === mySlotIdx && countdownTimer > 0) {
-        const pulseR = 26 + Math.sin(Date.now() * 0.014) * 5;
-        ctx.save();
-        ctx.strokeStyle = '#facc15';
-        ctx.lineWidth = 3.5;
-        ctx.beginPath();
-        ctx.arc(p.x, p.y, pulseR, 0, Math.PI * 2);
-        ctx.stroke();
-        ctx.font = 'bold 12px Fredoka, sans-serif';
-        ctx.textAlign = 'center';
-        ctx.fillStyle = '#facc15';
-        ctx.strokeStyle = '#1e1b4b';
-        ctx.lineWidth = 3;
-        ctx.strokeText('VOCÊ ▼', p.x, p.y - 34);
-        ctx.fillText('VOCÊ ▼', p.x, p.y - 34);
-        ctx.restore();
-      }
-
-      drawCharacterSprite(
-        ctx, p.x, p.y, 17,
-        p.custom,
-        {
-          ghost: !!p.isGhost,
-          zombie: !!p.isZombie,
-          hotPotato: hotPotatoHolderId === p.id,
-          shield: p.shield,
-          invuln: p.invuln > 0,
-          walkPhase: p.walkPhase,
-          weapon: p.weapon,
-          vehicle: p.vehicle,
-          trapped: p.trapped > 0,
-          cursed: !!p.curse,
-          emote: p.emote
-        }
-      );
-      ctx.font = 'bold 11px Fredoka, sans-serif';
-      ctx.textAlign = 'center';
-      ctx.fillStyle = p.team === 'blue' ? '#7dd3fc' : (p.team === 'pink' ? '#f9a8d4' : '#ffffff');
-      ctx.strokeStyle = '#1e1b4b';
-      ctx.lineWidth = 3;
-      ctx.strokeText(p.name, p.x, p.y + 30);
-      ctx.fillText(p.name, p.x, p.y + 30);
-      if (p.title) {
-        ctx.font = 'bold 9px Fredoka, sans-serif';
-        ctx.fillStyle = '#fde047';
-        ctx.strokeText(p.title, p.x, p.y + 41);
-        ctx.fillText(p.title, p.x, p.y + 41);
-      }
-    }
-
+    // 8. Partículas e Textos Flutuantes
     for (const pt of particles) {
       ctx.save();
       ctx.globalAlpha = Math.max(0, pt.life / pt.maxLife);

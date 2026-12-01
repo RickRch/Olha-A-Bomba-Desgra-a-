@@ -1,0 +1,542 @@
+{
+ "arraia": {
+  "name": "Arraiá",
+  "bg": "#ffe0a3",
+  "cell": 64,
+  "floors": {
+   "sheet": "floors.png",
+   "size": [
+    64,
+    64
+   ],
+   "order": [
+    "floor_0",
+    "floor_1",
+    "floor_2",
+    "env"
+   ]
+  },
+  "blocks": {
+   "sheet": "blocks.png",
+   "size": [
+    64,
+    88
+   ],
+   "draw_offset_y": -24,
+   "order": [
+    "wall_0",
+    "wall_1",
+    "crate_0",
+    "crate_1",
+    "crate_2",
+    "crate_3",
+    "crate_4",
+    "deco_0",
+    "deco_1",
+    "deco_2"
+   ],
+   "note": "desenhe cada sprite em (x*64, y*64-24), linha por linha de cima para baixo"
+  },
+  "variants": {
+   "wall": 2,
+   "crate": 5,
+   "floor": 3,
+   "deco": 3
+  }
+ },
+ "olinda": {
+  "name": "Olinda",
+  "bg": "#fff0c2",
+  "cell": 64,
+  "floors": {
+   "sheet": "floors.png",
+   "size": [
+    64,
+    64
+   ],
+   "order": [
+    "floor_0",
+    "floor_1",
+    "floor_2",
+    "env"
+   ]
+  },
+  "blocks": {
+   "sheet": "blocks.png",
+   "size": [
+    64,
+    88
+   ],
+   "draw_offset_y": -24,
+   "order": [
+    "wall_0",
+    "wall_1",
+    "crate_0",
+    "crate_1",
+    "crate_2",
+    "crate_3",
+    "crate_4",
+    "deco_0",
+    "deco_1",
+    "deco_2"
+   ],
+   "note": "desenhe cada sprite em (x*64, y*64-24), linha por linha de cima para baixo"
+  },
+  "variants": {
+   "wall": 2,
+   "crate": 5,
+   "floor": 3,
+   "deco": 3
+  }
+ },
+ "forro": {
+  "name": "Forró",
+  "bg": "#ffd9a0",
+  "cell": 64,
+  "floors": {
+   "sheet": "floors.png",
+   "size": [
+    64,
+    64
+   ],
+   "order": [
+    "floor_0",
+    "floor_1",
+    "floor_2",
+    "env"
+   ]
+  },
+  "blocks": {
+   "sheet": "blocks.png",
+   "size": [
+    64,
+    88
+   ],
+   "draw_offset_y": -24,
+   "order": [
+    "wall_0",
+    "wall_1",
+    "crate_0",
+    "crate_1",
+    "crate_2",
+    "crate_3",
+    "crate_4",
+    "deco_0",
+    "deco_1",
+    "deco_2"
+   ],
+   "note": "desenhe cada sprite em (x*64, y*64-24), linha por linha de cima para baixo"
+  },
+  "variants": {
+   "wall": 2,
+   "crate": 5,
+   "floor": 3,
+   "deco": 3
+  }
+ },
+ "cangaco": {
+  "name": "Cangaço",
+  "bg": "#f6d9a8",
+  "cell": 64,
+  "floors": {
+   "sheet": "floors.png",
+   "size": [
+    64,
+    64
+   ],
+   "order": [
+    "floor_0",
+    "floor_1",
+    "floor_2",
+    "env"
+   ]
+  },
+  "blocks": {
+   "sheet": "blocks.png",
+   "size": [
+    64,
+    88
+   ],
+   "draw_offset_y": -24,
+   "order": [
+    "wall_0",
+    "wall_1",
+    "crate_0",
+    "crate_1",
+    "crate_2",
+    "crate_3",
+    "crate_4",
+    "deco_0",
+    "deco_1",
+    "deco_2"
+   ],
+   "note": "desenhe cada sprite em (x*64, y*64-24), linha por linha de cima para baixo"
+  },
+  "variants": {
+   "wall": 2,
+   "crate": 5,
+   "floor": 3,
+   "deco": 3
+  }
+ },
+ "praia": {
+  "name": "Praia",
+  "bg": "#7fd6f5",
+  "cell": 64,
+  "floors": {
+   "sheet": "floors.png",
+   "size": [
+    64,
+    64
+   ],
+   "order": [
+    "floor_0",
+    "floor_1",
+    "floor_2",
+    "env"
+   ]
+  },
+  "blocks": {
+   "sheet": "blocks.png",
+   "size": [
+    64,
+    88
+   ],
+   "draw_offset_y": -24,
+   "order": [
+    "wall_0",
+    "wall_1",
+    "crate_0",
+    "crate_1",
+    "crate_2",
+    "crate_3",
+    "crate_4",
+    "deco_0",
+    "deco_1",
+    "deco_2"
+   ],
+   "note": "desenhe cada sprite em (x*64, y*64-24), linha por linha de cima para baixo"
+  },
+  "variants": {
+   "wall": 2,
+   "crate": 5,
+   "floor": 3,
+   "deco": 3
+  }
+ },
+ "banheiro": {
+  "name": "Banheiro",
+  "bg": "#cfeeff",
+  "cell": 64,
+  "floors": {
+   "sheet": "floors.png",
+   "size": [
+    64,
+    64
+   ],
+   "order": [
+    "floor_0",
+    "floor_1",
+    "floor_2",
+    "env"
+   ]
+  },
+  "blocks": {
+   "sheet": "blocks.png",
+   "size": [
+    64,
+    88
+   ],
+   "draw_offset_y": -24,
+   "order": [
+    "wall_0",
+    "wall_1",
+    "crate_0",
+    "crate_1",
+    "crate_2",
+    "crate_3",
+    "crate_4",
+    "deco_0",
+    "deco_1",
+    "deco_2"
+   ],
+   "note": "desenhe cada sprite em (x*64, y*64-24), linha por linha de cima para baixo"
+  },
+  "variants": {
+   "wall": 2,
+   "crate": 5,
+   "floor": 3,
+   "deco": 3
+  }
+ },
+ "serra": {
+  "name": "Serra Fria",
+  "bg": "#dff4ff",
+  "cell": 64,
+  "floors": {
+   "sheet": "floors.png",
+   "size": [
+    64,
+    64
+   ],
+   "order": [
+    "floor_0",
+    "floor_1",
+    "floor_2",
+    "env"
+   ]
+  },
+  "blocks": {
+   "sheet": "blocks.png",
+   "size": [
+    64,
+    88
+   ],
+   "draw_offset_y": -24,
+   "order": [
+    "wall_0",
+    "wall_1",
+    "crate_0",
+    "crate_1",
+    "crate_2",
+    "crate_3",
+    "crate_4",
+    "deco_0",
+    "deco_1",
+    "deco_2"
+   ],
+   "note": "desenhe cada sprite em (x*64, y*64-24), linha por linha de cima para baixo"
+  },
+  "variants": {
+   "wall": 2,
+   "crate": 5,
+   "floor": 3,
+   "deco": 3
+  }
+ },
+ "castelo": {
+  "name": "Castelo",
+  "bg": "#2b2d48",
+  "cell": 64,
+  "floors": {
+   "sheet": "floors.png",
+   "size": [
+    64,
+    64
+   ],
+   "order": [
+    "floor_0",
+    "floor_1",
+    "floor_2",
+    "env"
+   ]
+  },
+  "blocks": {
+   "sheet": "blocks.png",
+   "size": [
+    64,
+    88
+   ],
+   "draw_offset_y": -24,
+   "order": [
+    "wall_0",
+    "wall_1",
+    "crate_0",
+    "crate_1",
+    "crate_2",
+    "crate_3",
+    "crate_4",
+    "deco_0",
+    "deco_1",
+    "deco_2"
+   ],
+   "note": "desenhe cada sprite em (x*64, y*64-24), linha por linha de cima para baixo"
+  },
+  "variants": {
+   "wall": 2,
+   "crate": 5,
+   "floor": 3,
+   "deco": 3
+  }
+ },
+ "roca": {
+  "name": "Roça",
+  "bg": "#c9f0a0",
+  "cell": 64,
+  "floors": {
+   "sheet": "floors.png",
+   "size": [
+    64,
+    64
+   ],
+   "order": [
+    "floor_0",
+    "floor_1",
+    "floor_2",
+    "env"
+   ]
+  },
+  "blocks": {
+   "sheet": "blocks.png",
+   "size": [
+    64,
+    88
+   ],
+   "draw_offset_y": -24,
+   "order": [
+    "wall_0",
+    "wall_1",
+    "crate_0",
+    "crate_1",
+    "crate_2",
+    "crate_3",
+    "crate_4",
+    "deco_0",
+    "deco_1",
+    "deco_2"
+   ],
+   "note": "desenhe cada sprite em (x*64, y*64-24), linha por linha de cima para baixo"
+  },
+  "variants": {
+   "wall": 2,
+   "crate": 5,
+   "floor": 3,
+   "deco": 3
+  }
+ },
+ "feira": {
+  "name": "Feira Livre",
+  "bg": "#ffd9a0",
+  "cell": 64,
+  "floors": {
+   "sheet": "floors.png",
+   "size": [
+    64,
+    64
+   ],
+   "order": [
+    "floor_0",
+    "floor_1",
+    "floor_2",
+    "env"
+   ]
+  },
+  "blocks": {
+   "sheet": "blocks.png",
+   "size": [
+    64,
+    88
+   ],
+   "draw_offset_y": -24,
+   "order": [
+    "wall_0",
+    "wall_1",
+    "crate_0",
+    "crate_1",
+    "crate_2",
+    "crate_3",
+    "crate_4",
+    "deco_0",
+    "deco_1",
+    "deco_2"
+   ],
+   "note": "desenhe cada sprite em (x*64, y*64-24), linha por linha de cima para baixo"
+  },
+  "variants": {
+   "wall": 2,
+   "crate": 5,
+   "floor": 3,
+   "deco": 3
+  }
+ },
+ "calcadao": {
+  "name": "Calçadão",
+  "bg": "#9be0ff",
+  "cell": 64,
+  "floors": {
+   "sheet": "floors.png",
+   "size": [
+    64,
+    64
+   ],
+   "order": [
+    "floor_0",
+    "floor_1",
+    "floor_2",
+    "env"
+   ]
+  },
+  "blocks": {
+   "sheet": "blocks.png",
+   "size": [
+    64,
+    88
+   ],
+   "draw_offset_y": -24,
+   "order": [
+    "wall_0",
+    "wall_1",
+    "crate_0",
+    "crate_1",
+    "crate_2",
+    "crate_3",
+    "crate_4",
+    "deco_0",
+    "deco_1",
+    "deco_2"
+   ],
+   "note": "desenhe cada sprite em (x*64, y*64-24), linha por linha de cima para baixo"
+  },
+  "variants": {
+   "wall": 2,
+   "crate": 5,
+   "floor": 3,
+   "deco": 3
+  }
+ },
+ "espaco": {
+  "name": "Espaço",
+  "bg": "#0b0d2e",
+  "cell": 64,
+  "floors": {
+   "sheet": "floors.png",
+   "size": [
+    64,
+    64
+   ],
+   "order": [
+    "floor_0",
+    "floor_1",
+    "floor_2",
+    "env"
+   ]
+  },
+  "blocks": {
+   "sheet": "blocks.png",
+   "size": [
+    64,
+    88
+   ],
+   "draw_offset_y": -24,
+   "order": [
+    "wall_0",
+    "wall_1",
+    "crate_0",
+    "crate_1",
+    "crate_2",
+    "crate_3",
+    "crate_4",
+    "deco_0",
+    "deco_1",
+    "deco_2"
+   ],
+   "note": "desenhe cada sprite em (x*64, y*64-24), linha por linha de cima para baixo"
+  },
+  "variants": {
+   "wall": 2,
+   "crate": 5,
+   "floor": 3,
+   "deco": 3
+  }
+ }
+}
